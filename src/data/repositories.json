@@ -7933,5 +7933,20 @@
     "repositoryId": 7475320,
     "attemptedAt": "2026-12-06T15:41:08.993Z",
     "status": "ok"
+  },
+  "biblio": {
+    "defaultBranch": "main",
+    "createdAt": "2026-12-06T19:25:38Z",
+    "pushedAt": "2026-12-06T21:43:14Z",
+    "lastCommitAt": "2026-12-06T21:43:12Z",
+    "stars": 0,
+    "license": "MIT",
+    "language": "Python",
+    "checkedAt": "2026-12-06T22:14:11.334Z",
+    "source": "https://github.com/thomasetienne/biblio",
+    "canonicalSource": "https://github.com/thomasetienne/biblio",
+    "repositoryId": 1486143628,
+    "attemptedAt": "2026-12-06T22:14:10.688Z",
+    "status": "ok"
   }
 }
