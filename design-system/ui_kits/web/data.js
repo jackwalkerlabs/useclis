@@ -10584,6 +10584,29 @@ window.USECLIS_DATA = {
       "stars": 609,
       "license": "BSD-3-Clause",
       "checkedAt": "2026-12-06T15:41:09.232Z"
+    },
+    {
+      "slug": "biblio",
+      "name": "Biblio",
+      "repo": "thomasetienne/biblio",
+      "category": "Files & documents",
+      "command": "biblio",
+      "useCase": "Find ebook editions",
+      "description": "Search the live Anna’s Archive catalog for EPUB and PDF books by title, author or ISBN. Biblio verifies downloaded files and can retry a matching edition.",
+      "agentUse": "Read search results as JSON and select a file by its checksum. Use the README’s Gutenberg EPUB to test a download in a scratch directory.",
+      "features": [
+        "JSON search results",
+        "ISBN lookup",
+        "Checksum verification",
+        "Same-edition fallback"
+      ],
+      "example": "biblio search \"Pride and Prejudice Jane Austen\" --ext epub --lang en --limit 5 --json",
+      "featured": false,
+      "website": "https://github.com/thomasetienne/biblio",
+      "docs": "https://github.com/thomasetienne/biblio#try-it",
+      "stars": 0,
+      "license": "MIT",
+      "checkedAt": "2026-12-06T22:14:11.334Z"
     }
   ],
   "categories": [
