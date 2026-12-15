@@ -6,14 +6,14 @@
       "package": "agent-browser",
       "source": "npm",
       "url": "https://www.npmjs.com/package/agent-browser",
-      "attemptedAt": "2026-12-13T21:35:22.315Z",
+      "attemptedAt": "2026-12-15T01:42:27.308Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:22.546Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:27.973Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 12575475,
-        "90d": 31540567,
-        "365d": 60643340
+        "30d": 12469014,
+        "90d": 31564882,
+        "365d": 60942538
       },
       "total": null
     }
@@ -25,14 +25,14 @@
       "package": "@openai/codex",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@openai/codex",
-      "attemptedAt": "2026-12-13T21:35:22.546Z",
+      "attemptedAt": "2026-12-15T01:42:27.973Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:22.647Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:28.425Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 121338443,
-        "90d": 342598615,
-        "365d": 871373436
+        "30d": 120521732,
+        "90d": 342657420,
+        "365d": 874786640
       },
       "total": null
     }
@@ -44,14 +44,14 @@
       "package": "@google/gemini-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@google/gemini-cli",
-      "attemptedAt": "2026-12-13T21:35:22.647Z",
+      "attemptedAt": "2026-12-15T01:42:28.425Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:22.955Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:28.851Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 2366658,
-        "90d": 6313278,
-        "365d": 29131415
+        "30d": 2358947,
+        "90d": 6311260,
+        "365d": 29145695
       },
       "total": null
     }
@@ -63,14 +63,14 @@
       "package": "@playwright/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@playwright/cli",
-      "attemptedAt": "2026-12-13T21:35:22.955Z",
+      "attemptedAt": "2026-12-15T01:42:28.851Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.125Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:29.280Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 7955819,
-        "90d": 20572479,
-        "365d": 37011389
+        "30d": 7860000,
+        "90d": 20574071,
+        "365d": 37202070
       },
       "total": null
     }
@@ -82,14 +82,14 @@
       "package": "wrangler",
       "source": "npm",
       "url": "https://www.npmjs.com/package/wrangler",
-      "attemptedAt": "2026-12-13T21:35:23.125Z",
+      "attemptedAt": "2026-12-15T01:42:29.280Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.181Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:29.620Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 216234174,
-        "90d": 511737586,
-        "365d": 954850801
+        "30d": 215022014,
+        "90d": 513904212,
+        "365d": 960704652
       },
       "total": null
     }
@@ -101,14 +101,14 @@
       "package": "vercel",
       "source": "npm",
       "url": "https://www.npmjs.com/package/vercel",
-      "attemptedAt": "2026-12-13T21:35:23.181Z",
+      "attemptedAt": "2026-12-15T01:42:29.620Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.301Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:29.892Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 24413330,
-        "90d": 71423780,
-        "365d": 167365572
+        "30d": 23884019,
+        "90d": 71228633,
+        "365d": 167747192
       },
       "total": null
     }
@@ -120,14 +120,14 @@
       "package": "supabase",
       "source": "npm",
       "url": "https://www.npmjs.com/package/supabase",
-      "attemptedAt": "2026-12-13T21:35:23.301Z",
+      "attemptedAt": "2026-12-15T01:42:29.892Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.566Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:30.227Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 37929518,
-        "90d": 97649823,
-        "365d": 166798819
+        "30d": 37503735,
+        "90d": 97862068,
+        "365d": 167700497
       },
       "total": null
     }
@@ -139,14 +139,14 @@
       "package": "@ast-grep/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@ast-grep/cli",
-      "attemptedAt": "2026-12-13T21:35:23.566Z",
+      "attemptedAt": "2026-12-15T01:42:30.227Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.796Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:30.814Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 13842986,
-        "90d": 34023690,
-        "365d": 57047166
+        "30d": 13707893,
+        "90d": 34136167,
+        "365d": 57385265
       },
       "total": null
     }
@@ -158,14 +158,14 @@
       "package": "pnpm",
       "source": "npm",
       "url": "https://www.npmjs.com/package/pnpm",
-      "attemptedAt": "2026-12-13T21:35:23.796Z",
+      "attemptedAt": "2026-12-15T01:42:30.814Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.879Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:31.059Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 1536428822,
-        "90d": 3905294152,
-        "365d": 7497549004
+        "30d": 1514777751,
+        "90d": 3904872881,
+        "365d": 7527520306
       },
       "total": null
     }
@@ -177,14 +177,14 @@
       "package": "@biomejs/biome",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@biomejs/biome",
-      "attemptedAt": "2026-12-13T21:35:23.879Z",
+      "attemptedAt": "2026-12-15T01:42:31.059Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:23.986Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:31.503Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 128028065,
-        "90d": 322927187,
-        "365d": 650420565
+        "30d": 126363509,
+        "90d": 322869893,
+        "365d": 652974878
       },
       "total": null
     }
@@ -196,14 +196,14 @@
       "package": "repomix",
       "source": "npm",
       "url": "https://www.npmjs.com/package/repomix",
-      "attemptedAt": "2026-12-13T21:35:23.986Z",
+      "attemptedAt": "2026-12-15T01:42:31.503Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.115Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:31.746Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 819879,
-        "90d": 1803237,
-        "365d": 4260022
+        "30d": 834997,
+        "90d": 1824809,
+        "365d": 4294271
       },
       "total": null
     }
@@ -215,14 +215,14 @@
       "package": "netlify-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/netlify-cli",
-      "attemptedAt": "2026-12-13T21:35:24.115Z",
+      "attemptedAt": "2026-12-15T01:42:31.746Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.306Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:31.974Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 2132010,
-        "90d": 6297134,
-        "365d": 16429302
+        "30d": 2089697,
+        "90d": 6272729,
+        "365d": 16462060
       },
       "total": null
     }
@@ -234,14 +234,14 @@
       "package": "firebase-tools",
       "source": "npm",
       "url": "https://www.npmjs.com/package/firebase-tools",
-      "attemptedAt": "2026-12-13T21:35:24.306Z",
+      "attemptedAt": "2026-12-15T01:42:31.974Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.591Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:32.326Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 22418728,
-        "90d": 58735497,
-        "365d": 127995869
+        "30d": 22142842,
+        "90d": 58751303,
+        "365d": 128490217
       },
       "total": null
     }
@@ -253,14 +253,14 @@
       "package": "@shopify/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@shopify/cli",
-      "attemptedAt": "2026-12-13T21:35:24.591Z",
+      "attemptedAt": "2026-12-15T01:42:32.326Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.693Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:32.825Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 4071760,
-        "90d": 11093966,
-        "365d": 24161660
+        "30d": 3994230,
+        "90d": 11065636,
+        "365d": 24227886
       },
       "total": null
     }
@@ -272,14 +272,14 @@
       "package": "@salesforce/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@salesforce/cli",
-      "attemptedAt": "2026-12-13T21:35:24.693Z",
+      "attemptedAt": "2026-12-15T01:42:32.825Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.863Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:33.124Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 2453731,
-        "90d": 6755825,
-        "365d": 20034636
+        "30d": 2399023,
+        "90d": 6728264,
+        "365d": 20061226
       },
       "total": null
     }
@@ -291,14 +291,14 @@
       "package": "@pnp/cli-microsoft365",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@pnp/cli-microsoft365",
-      "attemptedAt": "2026-12-13T21:35:24.863Z",
+      "attemptedAt": "2026-12-15T01:42:33.124Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:24.997Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:33.577Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 147715,
-        "90d": 480338,
-        "365d": 1200504
+        "30d": 146243,
+        "90d": 460218,
+        "365d": 1203108
       },
       "total": null
     }
@@ -310,14 +310,14 @@
       "package": "twilio-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/twilio-cli",
-      "attemptedAt": "2026-12-13T21:35:24.997Z",
+      "attemptedAt": "2026-12-15T01:42:33.577Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:25.097Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:33.943Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 126077,
-        "90d": 230286,
-        "365d": 547153
+        "30d": 134417,
+        "90d": 238045,
+        "365d": 557213
       },
       "total": null
     }
@@ -329,14 +329,14 @@
       "package": "contentful-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/contentful-cli",
-      "attemptedAt": "2026-12-13T21:35:25.097Z",
+      "attemptedAt": "2026-12-15T01:42:33.943Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:25.323Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:34.395Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 371870,
-        "90d": 1244286,
-        "365d": 4248303
+        "30d": 361970,
+        "90d": 1228195,
+        "365d": 4249590
       },
       "total": null
     }
@@ -348,14 +348,14 @@
       "package": "@bitwarden/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@bitwarden/cli",
-      "attemptedAt": "2026-12-13T21:35:25.323Z",
+      "attemptedAt": "2026-12-15T01:42:34.395Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:25.649Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:34.645Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 446088,
-        "90d": 1156891,
-        "365d": 3085850
+        "30d": 441258,
+        "90d": 1155543,
+        "365d": 3093815
       },
       "total": null
     }
@@ -367,14 +367,14 @@
       "package": "lighthouse",
       "source": "npm",
       "url": "https://www.npmjs.com/package/lighthouse",
-      "attemptedAt": "2026-12-13T21:35:25.649Z",
+      "attemptedAt": "2026-12-15T01:42:34.646Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:25.786Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:35.056Z",
+      "end": "2026-12-13",
       "counts": {
-        "30d": 35432722,
-        "90d": 90933800,
-        "365d": 208999032
+        "30d": 35026932,
+        "90d": 90851684,
+        "365d": 209663025
       },
       "total": null
     }
@@ -386,7 +386,7 @@
       "package": "@axe-core/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@axe-core/cli",
-      "attemptedAt": "2026-12-13T21:35:25.787Z",
+      "attemptedAt": "2026-12-15T01:42:35.056Z",
       "status": "error",
       "checkedAt": "2026-12-10T22:44:03.350Z",
       "end": "2026-12-09",
@@ -405,7 +405,7 @@
       "package": "rulesync",
       "source": "npm",
       "url": "https://www.npmjs.com/package/rulesync",
-      "attemptedAt": "2026-12-13T21:35:25.856Z",
+      "attemptedAt": "2026-12-15T01:42:35.167Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:45.553Z",
       "end": "2026-10-11",
@@ -424,7 +424,7 @@
       "package": "acpx",
       "source": "npm",
       "url": "https://www.npmjs.com/package/acpx",
-      "attemptedAt": "2026-12-13T21:35:25.925Z",
+      "attemptedAt": "2026-12-15T01:42:35.282Z",
       "status": "error",
       "checkedAt": "2026-10-30T12:59:01.243Z",
       "end": "2026-10-28",
@@ -443,7 +443,7 @@
       "package": "heroku",
       "source": "npm",
       "url": "https://www.npmjs.com/package/heroku",
-      "attemptedAt": "2026-12-13T21:35:25.991Z",
+      "attemptedAt": "2026-12-15T01:42:35.400Z",
       "status": "error",
       "checkedAt": "2026-11-23T18:12:01.184Z",
       "end": "2026-11-22",
@@ -462,7 +462,7 @@
       "package": "n8n",
       "source": "npm",
       "url": "https://www.npmjs.com/package/n8n",
-      "attemptedAt": "2026-12-13T21:35:26.020Z",
+      "attemptedAt": "2026-12-15T01:42:35.507Z",
       "status": "error",
       "checkedAt": "2026-11-10T15:00:04.330Z",
       "end": "2026-11-09",
@@ -481,7 +481,7 @@
       "package": "appwrite-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/appwrite-cli",
-      "attemptedAt": "2026-12-13T21:35:26.080Z",
+      "attemptedAt": "2026-12-15T01:42:35.623Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:47.621Z",
       "end": "2026-10-11",
@@ -500,7 +500,7 @@
       "package": "mongosh",
       "source": "npm",
       "url": "https://www.npmjs.com/package/mongosh",
-      "attemptedAt": "2026-12-13T21:35:26.150Z",
+      "attemptedAt": "2026-12-15T01:42:35.730Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:48.114Z",
       "end": "2026-10-11",
@@ -519,7 +519,7 @@
       "package": "@devcontainers/cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@devcontainers/cli",
-      "attemptedAt": "2026-12-13T21:35:26.225Z",
+      "attemptedAt": "2026-12-15T01:42:35.832Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:48.623Z",
       "end": "2026-10-11",
@@ -538,7 +538,7 @@
       "package": "eslint",
       "source": "npm",
       "url": "https://www.npmjs.com/package/eslint",
-      "attemptedAt": "2026-12-13T21:35:26.304Z",
+      "attemptedAt": "2026-12-15T01:42:35.947Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:49.147Z",
       "end": "2026-10-11",
@@ -557,7 +557,7 @@
       "package": "prettier",
       "source": "npm",
       "url": "https://www.npmjs.com/package/prettier",
-      "attemptedAt": "2026-12-13T21:35:26.332Z",
+      "attemptedAt": "2026-12-15T01:42:36.070Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:49.552Z",
       "end": "2026-10-11",
@@ -576,7 +576,7 @@
       "package": "npm",
       "source": "npm",
       "url": "https://www.npmjs.com/package/npm",
-      "attemptedAt": "2026-12-13T21:35:26.362Z",
+      "attemptedAt": "2026-12-15T01:42:36.097Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:49.979Z",
       "end": "2026-10-11",
@@ -595,7 +595,7 @@
       "package": "@marp-team/marp-cli",
       "source": "npm",
       "url": "https://www.npmjs.com/package/@marp-team/marp-cli",
-      "attemptedAt": "2026-12-13T21:35:26.394Z",
+      "attemptedAt": "2026-12-15T01:42:36.126Z",
       "status": "error",
       "checkedAt": "2026-10-13T14:16:50.817Z",
       "end": "2026-10-11",
@@ -614,13 +614,13 @@
       "package": "aider-chat",
       "source": "pypi",
       "url": "https://pypi.org/project/aider-chat/",
-      "attemptedAt": "2026-12-13T21:35:26.464Z",
+      "attemptedAt": "2026-12-15T01:42:36.244Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:26.924Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:36.448Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 271551,
-        "90d": 872765,
+        "30d": 259731,
+        "90d": 866233,
         "365d": null
       },
       "total": null
@@ -633,13 +633,13 @@
       "package": "llm",
       "source": "pypi",
       "url": "https://pypi.org/project/llm/",
-      "attemptedAt": "2026-12-13T21:35:26.924Z",
+      "attemptedAt": "2026-12-15T01:42:36.448Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.084Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:36.579Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 759159,
-        "90d": 1806601,
+        "30d": 788643,
+        "90d": 1843504,
         "365d": null
       },
       "total": null
@@ -652,13 +652,13 @@
       "package": "httpie",
       "source": "pypi",
       "url": "https://pypi.org/project/httpie/",
-      "attemptedAt": "2026-12-13T21:35:27.084Z",
+      "attemptedAt": "2026-12-15T01:42:36.579Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.190Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:36.677Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 754719,
-        "90d": 2063337,
+        "30d": 762436,
+        "90d": 2058533,
         "365d": null
       },
       "total": null
@@ -671,13 +671,13 @@
       "package": "uv",
       "source": "pypi",
       "url": "https://pypi.org/project/uv/",
-      "attemptedAt": "2026-12-13T21:35:27.190Z",
+      "attemptedAt": "2026-12-15T01:42:36.677Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.344Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:36.775Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 204185452,
-        "90d": 515702723,
+        "30d": 202747768,
+        "90d": 518975271,
         "365d": null
       },
       "total": null
@@ -690,13 +690,13 @@
       "package": "ruff",
       "source": "pypi",
       "url": "https://pypi.org/project/ruff/",
-      "attemptedAt": "2026-12-13T21:35:27.345Z",
+      "attemptedAt": "2026-12-15T01:42:36.776Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.499Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:36.877Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 462421755,
-        "90d": 1210666982,
+        "30d": 466258708,
+        "90d": 1217795335,
         "365d": null
       },
       "total": null
@@ -709,13 +709,13 @@
       "package": "semgrep",
       "source": "pypi",
       "url": "https://pypi.org/project/semgrep/",
-      "attemptedAt": "2026-12-13T21:35:27.499Z",
+      "attemptedAt": "2026-12-15T01:42:36.877Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.628Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.056Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 24597387,
-        "90d": 67380821,
+        "30d": 24613855,
+        "90d": 67558992,
         "365d": null
       },
       "total": null
@@ -728,13 +728,13 @@
       "package": "shot-scraper",
       "source": "pypi",
       "url": "https://pypi.org/project/shot-scraper/",
-      "attemptedAt": "2026-12-13T21:35:27.628Z",
+      "attemptedAt": "2026-12-15T01:42:37.056Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.772Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.300Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 308825,
-        "90d": 1519605,
+        "30d": 267653,
+        "90d": 1499729,
         "365d": null
       },
       "total": null
@@ -747,13 +747,13 @@
       "package": "awscli",
       "source": "pypi",
       "url": "https://pypi.org/project/awscli/",
-      "attemptedAt": "2026-12-13T21:35:27.772Z",
+      "attemptedAt": "2026-12-15T01:42:37.300Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:27.954Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.376Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 85399367,
-        "90d": 259032606,
+        "30d": 85372213,
+        "90d": 257911262,
         "365d": null
       },
       "total": null
@@ -766,13 +766,13 @@
       "package": "azure-cli",
       "source": "pypi",
       "url": "https://pypi.org/project/azure-cli/",
-      "attemptedAt": "2026-12-13T21:35:27.954Z",
+      "attemptedAt": "2026-12-15T01:42:37.376Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.049Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.410Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 2433613,
-        "90d": 7682905,
+        "30d": 2455863,
+        "90d": 7610011,
         "365d": null
       },
       "total": null
@@ -785,13 +785,13 @@
       "package": "ansible-core",
       "source": "pypi",
       "url": "https://pypi.org/project/ansible-core/",
-      "attemptedAt": "2026-12-13T21:35:28.049Z",
+      "attemptedAt": "2026-12-15T01:42:37.410Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.148Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.470Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 20174938,
-        "90d": 51200487,
+        "30d": 20396538,
+        "90d": 51592017,
         "365d": null
       },
       "total": null
@@ -804,13 +804,13 @@
       "package": "sqlite-utils",
       "source": "pypi",
       "url": "https://pypi.org/project/sqlite-utils/",
-      "attemptedAt": "2026-12-13T21:35:28.148Z",
+      "attemptedAt": "2026-12-15T01:42:37.470Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.310Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.510Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 1405449,
-        "90d": 3405279,
+        "30d": 1441234,
+        "90d": 3451311,
         "365d": null
       },
       "total": null
@@ -823,13 +823,13 @@
       "package": "dbt-core",
       "source": "pypi",
       "url": "https://pypi.org/project/dbt-core/",
-      "attemptedAt": "2026-12-13T21:35:28.310Z",
+      "attemptedAt": "2026-12-15T01:42:37.510Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.410Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.549Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 24579277,
-        "90d": 72061626,
+        "30d": 24554974,
+        "90d": 71798451,
         "365d": null
       },
       "total": null
@@ -842,13 +842,13 @@
       "package": "sqlfluff",
       "source": "pypi",
       "url": "https://pypi.org/project/sqlfluff/",
-      "attemptedAt": "2026-12-13T21:35:28.410Z",
+      "attemptedAt": "2026-12-15T01:42:37.549Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.511Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.622Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 11564081,
-        "90d": 33244479,
+        "30d": 11589604,
+        "90d": 33113962,
         "365d": null
       },
       "total": null
@@ -861,13 +861,13 @@
       "package": "yt-dlp",
       "source": "pypi",
       "url": "https://pypi.org/project/yt-dlp/",
-      "attemptedAt": "2026-12-13T21:35:28.511Z",
+      "attemptedAt": "2026-12-15T01:42:37.622Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.611Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.675Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 23137617,
-        "90d": 57783750,
+        "30d": 23526579,
+        "90d": 58673452,
         "365d": null
       },
       "total": null
@@ -880,13 +880,13 @@
       "package": "ocrmypdf",
       "source": "pypi",
       "url": "https://pypi.org/project/ocrmypdf/",
-      "attemptedAt": "2026-12-13T21:35:28.611Z",
+      "attemptedAt": "2026-12-15T01:42:37.675Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.739Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:37.836Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 1302987,
-        "90d": 3513977,
+        "30d": 1312161,
+        "90d": 3495455,
         "365d": null
       },
       "total": null
@@ -899,13 +899,13 @@
       "package": "khal",
       "source": "pypi",
       "url": "https://pypi.org/project/khal/",
-      "attemptedAt": "2026-12-13T21:35:28.739Z",
+      "attemptedAt": "2026-12-15T01:42:37.836Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:28.958Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:38.147Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 3947,
-        "90d": 13265,
+        "30d": 4078,
+        "90d": 13491,
         "365d": null
       },
       "total": null
@@ -918,13 +918,13 @@
       "package": "gcalcli",
       "source": "pypi",
       "url": "https://pypi.org/project/gcalcli/",
-      "attemptedAt": "2026-12-13T21:35:28.958Z",
+      "attemptedAt": "2026-12-15T01:42:38.147Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:29.207Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:38.614Z",
+      "end": "2026-12-14",
       "counts": {
         "30d": 2381,
-        "90d": 12538,
+        "90d": 12419,
         "365d": null
       },
       "total": null
@@ -937,13 +937,13 @@
       "package": "buku",
       "source": "pypi",
       "url": "https://pypi.org/project/buku/",
-      "attemptedAt": "2026-12-13T21:35:29.207Z",
+      "attemptedAt": "2026-12-15T01:42:38.614Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:29.401Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:39.039Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 523,
-        "90d": 2174,
+        "30d": 533,
+        "90d": 2144,
         "365d": null
       },
       "total": null
@@ -956,13 +956,13 @@
       "package": "snowflake-cli",
       "source": "pypi",
       "url": "https://pypi.org/project/snowflake-cli/",
-      "attemptedAt": "2026-12-13T21:35:29.401Z",
+      "attemptedAt": "2026-12-15T01:42:39.039Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:29.492Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:39.070Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 1019782,
-        "90d": 2797599,
+        "30d": 1026339,
+        "90d": 2801546,
         "365d": null
       },
       "total": null
@@ -975,13 +975,13 @@
       "package": "mycli",
       "source": "pypi",
       "url": "https://pypi.org/project/mycli/",
-      "attemptedAt": "2026-12-13T21:35:29.493Z",
+      "attemptedAt": "2026-12-15T01:42:39.070Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:29.680Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:39.493Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 84773,
-        "90d": 246220,
+        "30d": 85844,
+        "90d": 246110,
         "365d": null
       },
       "total": null
@@ -994,13 +994,13 @@
       "package": "litecli",
       "source": "pypi",
       "url": "https://pypi.org/project/litecli/",
-      "attemptedAt": "2026-12-13T21:35:29.680Z",
+      "attemptedAt": "2026-12-15T01:42:39.493Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:29.868Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:39.636Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 65047,
-        "90d": 173450,
+        "30d": 67168,
+        "90d": 174802,
         "365d": null
       },
       "total": null
@@ -1013,13 +1013,13 @@
       "package": "csvkit",
       "source": "pypi",
       "url": "https://pypi.org/project/csvkit/",
-      "attemptedAt": "2026-12-13T21:35:29.868Z",
+      "attemptedAt": "2026-12-15T01:42:39.636Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.120Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.064Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 391088,
-        "90d": 885967,
+        "30d": 408312,
+        "90d": 901314,
         "365d": null
       },
       "total": null
@@ -1032,13 +1032,13 @@
       "package": "poetry",
       "source": "pypi",
       "url": "https://pypi.org/project/poetry/",
-      "attemptedAt": "2026-12-13T21:35:30.120Z",
+      "attemptedAt": "2026-12-15T01:42:40.064Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.277Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.099Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 43131533,
-        "90d": 130787655,
+        "30d": 43456377,
+        "90d": 130252718,
         "365d": null
       },
       "total": null
@@ -1051,13 +1051,13 @@
       "package": "pipx",
       "source": "pypi",
       "url": "https://pypi.org/project/pipx/",
-      "attemptedAt": "2026-12-13T21:35:30.277Z",
+      "attemptedAt": "2026-12-15T01:42:40.099Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.368Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.149Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 3689122,
-        "90d": 11565119,
+        "30d": 3630590,
+        "90d": 11446730,
         "365d": null
       },
       "total": null
@@ -1070,13 +1070,13 @@
       "package": "docling",
       "source": "pypi",
       "url": "https://pypi.org/project/docling/",
-      "attemptedAt": "2026-12-13T21:35:30.368Z",
+      "attemptedAt": "2026-12-15T01:42:40.149Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.458Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.184Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 4632982,
-        "90d": 11815233,
+        "30d": 4620023,
+        "90d": 11868044,
         "365d": null
       },
       "total": null
@@ -1089,13 +1089,13 @@
       "package": "markitdown",
       "source": "pypi",
       "url": "https://pypi.org/project/markitdown/",
-      "attemptedAt": "2026-12-13T21:35:30.458Z",
+      "attemptedAt": "2026-12-15T01:42:40.184Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.555Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.226Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 30985215,
-        "90d": 64188743,
+        "30d": 32434572,
+        "90d": 65446630,
         "365d": null
       },
       "total": null
@@ -1108,13 +1108,13 @@
       "package": "mkdocs",
       "source": "pypi",
       "url": "https://pypi.org/project/mkdocs/",
-      "attemptedAt": "2026-12-13T21:35:30.555Z",
+      "attemptedAt": "2026-12-15T01:42:40.226Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:30.660Z",
-      "end": "2026-12-12",
+      "checkedAt": "2026-12-15T01:42:40.315Z",
+      "end": "2026-12-14",
       "counts": {
-        "30d": 17384658,
-        "90d": 49506621,
+        "30d": 17366789,
+        "90d": 49497156,
         "365d": null
       },
       "total": null
@@ -1127,16 +1127,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/cli/cli/releases",
-      "attemptedAt": "2026-12-13T21:35:30.660Z",
+      "attemptedAt": "2026-12-15T01:42:40.315Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:34.164Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:43.856Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 169608747,
+      "total": 170516091,
       "assetCount": 3819,
       "releaseCount": 215
     }
@@ -1148,16 +1148,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/BurntSushi/ripgrep/releases",
-      "attemptedAt": "2026-12-13T21:35:34.164Z",
+      "attemptedAt": "2026-12-15T01:42:43.856Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:34.693Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:44.483Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 81669863,
+      "total": 82218409,
       "assetCount": 509,
       "releaseCount": 64
     }
@@ -1169,16 +1169,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/jqlang/jq/releases",
-      "attemptedAt": "2026-12-13T21:35:34.693Z",
+      "attemptedAt": "2026-12-15T01:42:44.483Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:35.059Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:44.898Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 311791961,
+      "total": 312288597,
       "assetCount": 141,
       "releaseCount": 9
     }
@@ -1190,16 +1190,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/sharkdp/fd/releases",
-      "attemptedAt": "2026-12-13T21:35:35.060Z",
+      "attemptedAt": "2026-12-15T01:42:44.898Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:35.650Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:45.485Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 15417934,
+      "total": 15566957,
       "assetCount": 627,
       "releaseCount": 38
     }
@@ -1211,16 +1211,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/sharkdp/bat/releases",
-      "attemptedAt": "2026-12-13T21:35:35.650Z",
+      "attemptedAt": "2026-12-15T01:42:45.485Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:36.120Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:45.978Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 4385137,
+      "total": 4400259,
       "assetCount": 553,
       "releaseCount": 44
     }
@@ -1232,16 +1232,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/sharkdp/hyperfine/releases",
-      "attemptedAt": "2026-12-13T21:35:36.120Z",
+      "attemptedAt": "2026-12-15T01:42:45.978Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:36.625Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:46.467Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 2913876,
+      "total": 2921831,
       "assetCount": 361,
       "releaseCount": 27
     }
@@ -1253,16 +1253,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/casey/just/releases",
-      "attemptedAt": "2026-12-13T21:35:36.625Z",
+      "attemptedAt": "2026-12-15T01:42:46.467Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:37.752Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:47.628Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 78927296,
+      "total": 79356811,
       "assetCount": 662,
       "releaseCount": 94
     }
@@ -1274,16 +1274,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/typst/typst/releases",
-      "attemptedAt": "2026-12-13T21:35:37.752Z",
+      "attemptedAt": "2026-12-15T01:42:47.628Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:38.167Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:48.097Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 7951814,
+      "total": 8037693,
       "assetCount": 132,
       "releaseCount": 20
     }
@@ -1295,16 +1295,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/svenstaro/miniserve/releases",
-      "attemptedAt": "2026-12-13T21:35:38.167Z",
+      "attemptedAt": "2026-12-15T01:42:48.097Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:38.707Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:48.661Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 2577577,
+      "total": 2579910,
       "assetCount": 251,
       "releaseCount": 18
     }
@@ -1316,16 +1316,16 @@
       "package": null,
       "source": "github",
       "url": "https://github.com/mikefarah/yq/releases",
-      "attemptedAt": "2026-12-13T21:35:38.707Z",
+      "attemptedAt": "2026-12-15T01:42:48.661Z",
       "status": "ok",
-      "checkedAt": "2026-12-13T21:35:42.488Z",
-      "end": "2026-12-13",
+      "checkedAt": "2026-12-15T01:42:52.452Z",
+      "end": "2026-12-15",
       "counts": {
         "30d": null,
         "90d": null,
         "365d": null
       },
-      "total": 392529880,
+      "total": 393517816,
       "assetCount": 6296,
       "releaseCount": 149
     }
