@@ -19,9 +19,9 @@ window.USECLIS_DATA = {
       "featured": true,
       "website": "https://github.com/cli/cli#readme",
       "docs": "https://cli.github.com/manual/",
-      "stars": 47569,
+      "stars": 47582,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:17:54.939Z"
+      "checkedAt": "2026-12-16T17:12:34.536Z"
     },
     {
       "slug": "agent-browser",
@@ -41,9 +41,9 @@ window.USECLIS_DATA = {
       "featured": true,
       "website": "https://github.com/vercel-labs/agent-browser#readme",
       "docs": "https://github.com/vercel-labs/agent-browser#readme",
-      "stars": 56352,
+      "stars": 56389,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:55.569Z"
+      "checkedAt": "2026-12-16T17:12:35.203Z"
     },
     {
       "slug": "ripgrep",
@@ -63,9 +63,9 @@ window.USECLIS_DATA = {
       "featured": true,
       "website": "https://github.com/BurntSushi/ripgrep#readme",
       "docs": "https://github.com/BurntSushi/ripgrep#readme",
-      "stars": 71017,
+      "stars": 71046,
       "license": "Unlicense",
-      "checkedAt": "2026-12-16T02:17:55.837Z"
+      "checkedAt": "2026-12-16T17:12:35.549Z"
     },
     {
       "slug": "jq",
@@ -85,9 +85,9 @@ window.USECLIS_DATA = {
       "featured": true,
       "website": "https://github.com/jqlang/jq#readme",
       "docs": "https://jqlang.org/manual/",
-      "stars": 36602,
+      "stars": 36605,
       "license": null,
-      "checkedAt": "2026-12-16T02:17:56.119Z"
+      "checkedAt": "2026-12-16T17:12:35.873Z"
     },
     {
       "slug": "codex",
@@ -107,9 +107,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/openai/codex#readme",
       "docs": "https://github.com/openai/codex#readme",
-      "stars": 138674,
+      "stars": 138782,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:56.684Z"
+      "checkedAt": "2026-12-16T17:12:36.440Z"
     },
     {
       "slug": "gemini-cli",
@@ -129,9 +129,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/google-gemini/gemini-cli#readme",
       "docs": "https://github.com/google-gemini/gemini-cli#readme",
-      "stars": 110011,
+      "stars": 110036,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:57.178Z"
+      "checkedAt": "2026-12-16T17:12:37.004Z"
     },
     {
       "slug": "aider",
@@ -151,9 +151,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/Aider-AI/aider#readme",
       "docs": "https://github.com/Aider-AI/aider#readme",
-      "stars": 50479,
+      "stars": 50486,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:57.411Z"
+      "checkedAt": "2026-12-16T17:12:37.384Z"
     },
     {
       "slug": "opencode",
@@ -173,9 +173,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/anomalyco/opencode#readme",
       "docs": "https://github.com/anomalyco/opencode#readme",
-      "stars": 233369,
+      "stars": 233540,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:17:58.133Z"
+      "checkedAt": "2026-12-16T17:12:37.852Z"
     },
     {
       "slug": "llm",
@@ -197,7 +197,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/simonw/llm#readme",
       "stars": 12957,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:58.397Z"
+      "checkedAt": "2026-12-16T17:12:38.201Z"
     },
     {
       "slug": "playwright-cli",
@@ -217,9 +217,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/microsoft/playwright-cli#readme",
       "docs": "https://github.com/microsoft/playwright-cli#readme",
-      "stars": 16043,
+      "stars": 16061,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:17:58.729Z"
+      "checkedAt": "2026-12-16T17:12:38.769Z"
     },
     {
       "slug": "browser-harness",
@@ -239,9 +239,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/browser-use/browser-harness#readme",
       "docs": "https://github.com/browser-use/browser-harness#readme",
-      "stars": 19505,
+      "stars": 19513,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:17:59.085Z"
+      "checkedAt": "2026-12-16T17:12:39.100Z"
     },
     {
       "slug": "git",
@@ -261,9 +261,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/git/git#readme",
       "docs": "https://github.com/git/git#readme",
-      "stars": 64785,
+      "stars": 64792,
       "license": null,
-      "checkedAt": "2026-12-16T02:17:59.612Z"
+      "checkedAt": "2026-12-16T17:12:39.697Z"
     },
     {
       "slug": "git-town",
@@ -285,7 +285,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/git-town/git-town#readme",
       "stars": 3415,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:00.101Z"
+      "checkedAt": "2026-12-16T17:12:40.527Z"
     },
     {
       "slug": "wrangler",
@@ -307,7 +307,7 @@ window.USECLIS_DATA = {
       "docs": "https://developers.cloudflare.com/workers/wrangler/",
       "stars": 4818,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:00.809Z"
+      "checkedAt": "2026-12-16T17:12:41.050Z"
     },
     {
       "slug": "vercel-cli",
@@ -327,9 +327,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/vercel/vercel#readme",
       "docs": "https://github.com/vercel/vercel#readme",
-      "stars": 16777,
+      "stars": 16778,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:01.335Z"
+      "checkedAt": "2026-12-16T17:12:41.517Z"
     },
     {
       "slug": "supabase-cli",
@@ -349,9 +349,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/supabase/cli#readme",
       "docs": "https://github.com/supabase/cli#readme",
-      "stars": 2484,
+      "stars": 2483,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:01.827Z"
+      "checkedAt": "2026-12-16T17:12:42.077Z"
     },
     {
       "slug": "docker-cli",
@@ -371,9 +371,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/docker/cli#readme",
       "docs": "https://docs.docker.com/reference/cli/docker/",
-      "stars": 6172,
+      "stars": 6174,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:02.140Z"
+      "checkedAt": "2026-12-16T17:12:42.680Z"
     },
     {
       "slug": "kubectl",
@@ -393,9 +393,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/kubernetes/kubectl#readme",
       "docs": "https://github.com/kubernetes/kubectl#readme",
-      "stars": 3384,
+      "stars": 3385,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:02.414Z"
+      "checkedAt": "2026-12-16T17:12:43.066Z"
     },
     {
       "slug": "fd",
@@ -415,9 +415,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/sharkdp/fd#readme",
       "docs": "https://github.com/sharkdp/fd#readme",
-      "stars": 45391,
+      "stars": 45400,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:02.767Z"
+      "checkedAt": "2026-12-16T17:12:43.432Z"
     },
     {
       "slug": "ast-grep",
@@ -437,9 +437,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/ast-grep/ast-grep#readme",
       "docs": "https://github.com/ast-grep/ast-grep#readme",
-      "stars": 17101,
+      "stars": 17105,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:03.020Z"
+      "checkedAt": "2026-12-16T17:12:43.759Z"
     },
     {
       "slug": "scc",
@@ -461,7 +461,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/boyter/scc#readme",
       "stars": 8949,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:03.556Z"
+      "checkedAt": "2026-12-16T17:12:44.392Z"
     },
     {
       "slug": "yq",
@@ -481,9 +481,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/mikefarah/yq#readme",
       "docs": "https://github.com/mikefarah/yq#readme",
-      "stars": 16465,
+      "stars": 16468,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:04.110Z"
+      "checkedAt": "2026-12-16T17:12:44.838Z"
     },
     {
       "slug": "httpie",
@@ -503,9 +503,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/httpie/cli#readme",
       "docs": "https://github.com/httpie/cli#readme",
-      "stars": 38759,
+      "stars": 38757,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:18:04.472Z"
+      "checkedAt": "2026-12-16T17:12:45.234Z"
     },
     {
       "slug": "curl",
@@ -525,9 +525,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/curl/curl#readme",
       "docs": "https://github.com/curl/curl#readme",
-      "stars": 43833,
+      "stars": 43836,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:05.193Z"
+      "checkedAt": "2026-12-16T17:12:45.852Z"
     },
     {
       "slug": "uv",
@@ -547,9 +547,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/astral-sh/uv#readme",
       "docs": "https://github.com/astral-sh/uv#readme",
-      "stars": 93282,
+      "stars": 93313,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:05.686Z"
+      "checkedAt": "2026-12-16T17:12:46.398Z"
     },
     {
       "slug": "pnpm",
@@ -569,9 +569,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/pnpm/pnpm#readme",
       "docs": "https://github.com/pnpm/pnpm#readme",
-      "stars": 37270,
+      "stars": 37273,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:06.188Z"
+      "checkedAt": "2026-12-16T17:12:47.010Z"
     },
     {
       "slug": "bun",
@@ -591,9 +591,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/oven-sh/bun#readme",
       "docs": "https://github.com/oven-sh/bun#readme",
-      "stars": 97313,
+      "stars": 97322,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:06.768Z"
+      "checkedAt": "2026-12-16T17:12:47.597Z"
     },
     {
       "slug": "mise",
@@ -613,9 +613,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/jdx/mise#readme",
       "docs": "https://github.com/jdx/mise#readme",
-      "stars": 37087,
+      "stars": 37114,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:07.258Z"
+      "checkedAt": "2026-12-16T17:12:48.103Z"
     },
     {
       "slug": "ruff",
@@ -635,9 +635,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/astral-sh/ruff#readme",
       "docs": "https://docs.astral.sh/ruff/",
-      "stars": 51932,
+      "stars": 51944,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:07.803Z"
+      "checkedAt": "2026-12-16T17:12:48.911Z"
     },
     {
       "slug": "biome",
@@ -657,9 +657,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/biomejs/biome#readme",
       "docs": "https://github.com/biomejs/biome#readme",
-      "stars": 26371,
+      "stars": 26377,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:08.286Z"
+      "checkedAt": "2026-12-16T17:12:49.507Z"
     },
     {
       "slug": "semgrep",
@@ -679,9 +679,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/semgrep/semgrep#readme",
       "docs": "https://github.com/semgrep/semgrep#readme",
-      "stars": 18350,
+      "stars": 18361,
       "license": "LGPL-2.1",
-      "checkedAt": "2026-12-16T02:18:08.842Z"
+      "checkedAt": "2026-12-16T17:12:50.015Z"
     },
     {
       "slug": "gitleaks",
@@ -701,9 +701,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/gitleaks/gitleaks#readme",
       "docs": "https://github.com/gitleaks/gitleaks#readme",
-      "stars": 31837,
+      "stars": 31858,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:09.277Z"
+      "checkedAt": "2026-12-16T17:12:50.562Z"
     },
     {
       "slug": "rclone",
@@ -723,9 +723,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/rclone/rclone#readme",
       "docs": "https://github.com/rclone/rclone#readme",
-      "stars": 61713,
+      "stars": 61727,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:09.676Z"
+      "checkedAt": "2026-12-16T17:12:51.076Z"
     },
     {
       "slug": "pandoc",
@@ -745,9 +745,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/jgm/pandoc#readme",
       "docs": "https://github.com/jgm/pandoc#readme",
-      "stars": 47298,
+      "stars": 47306,
       "license": "GPL-2.0",
-      "checkedAt": "2026-12-16T02:18:10.239Z"
+      "checkedAt": "2026-12-16T17:12:51.566Z"
     },
     {
       "slug": "bat",
@@ -767,9 +767,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/sharkdp/bat#readme",
       "docs": "https://github.com/sharkdp/bat#readme",
-      "stars": 61803,
+      "stars": 61810,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:10.762Z"
+      "checkedAt": "2026-12-16T17:12:52.204Z"
     },
     {
       "slug": "glow",
@@ -789,9 +789,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/charmbracelet/glow#readme",
       "docs": "https://github.com/charmbracelet/glow#readme",
-      "stars": 28446,
+      "stars": 28448,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:11.052Z"
+      "checkedAt": "2026-12-16T17:12:52.547Z"
     },
     {
       "slug": "firecrawl-cli",
@@ -811,9 +811,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/firecrawl/cli#readme",
       "docs": "https://github.com/firecrawl/cli#readme",
-      "stars": 708,
+      "stars": 709,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:11.573Z"
+      "checkedAt": "2026-12-16T17:12:52.918Z"
     },
     {
       "slug": "peekaboo",
@@ -833,9 +833,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/openclaw/Peekaboo#readme",
       "docs": "https://github.com/openclaw/Peekaboo#readme",
-      "stars": 5626,
+      "stars": 5633,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:11.849Z"
+      "checkedAt": "2026-12-16T17:12:53.215Z"
     },
     {
       "slug": "qmd",
@@ -855,9 +855,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/tobi/qmd#readme",
       "docs": "https://github.com/tobi/qmd#readme",
-      "stars": 32080,
+      "stars": 32091,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:12.173Z"
+      "checkedAt": "2026-12-16T17:12:53.533Z"
     },
     {
       "slug": "mcporter",
@@ -877,9 +877,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/openclaw/mcporter#readme",
       "docs": "https://github.com/openclaw/mcporter#readme",
-      "stars": 5169,
+      "stars": 5171,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:12.748Z"
+      "checkedAt": "2026-12-16T17:12:54.036Z"
     },
     {
       "slug": "repomix",
@@ -899,9 +899,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/yamadashy/repomix#readme",
       "docs": "https://github.com/yamadashy/repomix#readme",
-      "stars": 29939,
+      "stars": 29958,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:13.281Z"
+      "checkedAt": "2026-12-16T17:12:54.582Z"
     },
     {
       "slug": "summarize",
@@ -921,9 +921,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/steipete/summarize#readme",
       "docs": "https://github.com/steipete/summarize#readme",
-      "stars": 6910,
+      "stars": 6911,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:13.740Z"
+      "checkedAt": "2026-12-16T17:12:55.217Z"
     },
     {
       "slug": "shot-scraper",
@@ -943,9 +943,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/simonw/shot-scraper#readme",
       "docs": "https://github.com/simonw/shot-scraper#readme",
-      "stars": 2636,
+      "stars": 2640,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:14.080Z"
+      "checkedAt": "2026-12-16T17:12:55.681Z"
     },
     {
       "slug": "google-workspace-cli",
@@ -965,9 +965,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/googleworkspace/cli#readme",
       "docs": "https://github.com/googleworkspace/cli#readme",
-      "stars": 32788,
+      "stars": 32796,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:14.663Z"
+      "checkedAt": "2026-12-16T17:12:56.027Z"
     },
     {
       "slug": "gogcli",
@@ -989,7 +989,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/openclaw/gogcli#readme",
       "stars": 8661,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:14.960Z"
+      "checkedAt": "2026-12-16T17:12:56.479Z"
     },
     {
       "slug": "linear-cli",
@@ -1011,7 +1011,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/schpet/linear-cli#readme",
       "stars": 1088,
       "license": "ISC",
-      "checkedAt": "2026-12-16T02:18:15.452Z"
+      "checkedAt": "2026-12-16T17:12:56.792Z"
     },
     {
       "slug": "beads",
@@ -1031,9 +1031,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/gastownhall/beads#readme",
       "docs": "https://github.com/gastownhall/beads#readme",
-      "stars": 29671,
+      "stars": 29679,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:16.119Z"
+      "checkedAt": "2026-12-16T17:12:57.447Z"
     },
     {
       "slug": "himalaya",
@@ -1053,9 +1053,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/pimalaya/himalaya#readme",
       "docs": "https://github.com/pimalaya/himalaya#readme",
-      "stars": 7861,
+      "stars": 7866,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:16.520Z"
+      "checkedAt": "2026-12-16T17:12:57.920Z"
     },
     {
       "slug": "remindctl",
@@ -1077,7 +1077,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/openclaw/remindctl#readme",
       "stars": 439,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:17.178Z"
+      "checkedAt": "2026-12-16T17:12:58.466Z"
     },
     {
       "slug": "imsg",
@@ -1097,9 +1097,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/openclaw/imsg#readme",
       "docs": "https://github.com/openclaw/imsg#readme",
-      "stars": 1436,
+      "stars": 1437,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:17.521Z"
+      "checkedAt": "2026-12-16T17:12:58.764Z"
     },
     {
       "slug": "wacli",
@@ -1119,9 +1119,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/openclaw/wacli#readme",
       "docs": "https://github.com/openclaw/wacli#readme",
-      "stars": 2996,
+      "stars": 2997,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:17.776Z"
+      "checkedAt": "2026-12-16T17:12:59.175Z"
     },
     {
       "slug": "sonoscli",
@@ -1143,7 +1143,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/sonoscli#readme",
       "stars": 195,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:18.030Z"
+      "checkedAt": "2026-12-16T17:12:59.560Z"
     },
     {
       "slug": "goplaces",
@@ -1165,7 +1165,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/openclaw/goplaces#readme",
       "stars": 268,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:18.556Z"
+      "checkedAt": "2026-12-16T17:12:59.953Z"
     },
     {
       "slug": "railway-cli",
@@ -1185,9 +1185,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/railwayapp/cli#readme",
       "docs": "https://github.com/railwayapp/cli#readme",
-      "stars": 638,
+      "stars": 637,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:19.095Z"
+      "checkedAt": "2026-12-16T17:13:00.709Z"
     },
     {
       "slug": "aws-cli",
@@ -1207,9 +1207,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/aws/aws-cli#readme",
       "docs": "https://github.com/aws/aws-cli#readme",
-      "stars": 17423,
+      "stars": 17425,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:19.728Z"
+      "checkedAt": "2026-12-16T17:13:01.468Z"
     },
     {
       "slug": "azure-cli",
@@ -1229,9 +1229,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/Azure/azure-cli#readme",
       "docs": "https://github.com/Azure/azure-cli#readme",
-      "stars": 4679,
+      "stars": 4681,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:20.244Z"
+      "checkedAt": "2026-12-16T17:13:02.392Z"
     },
     {
       "slug": "doctl",
@@ -1253,7 +1253,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/digitalocean/doctl#readme",
       "stars": 3459,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:20.800Z"
+      "checkedAt": "2026-12-16T17:13:02.973Z"
     },
     {
       "slug": "hcloud",
@@ -1275,7 +1275,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/hetznercloud/cli#readme",
       "stars": 1895,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:21.353Z"
+      "checkedAt": "2026-12-16T17:13:03.852Z"
     },
     {
       "slug": "scaleway-cli",
@@ -1297,7 +1297,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/scaleway/scaleway-cli#readme",
       "stars": 1035,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:21.960Z"
+      "checkedAt": "2026-12-16T17:13:04.461Z"
     },
     {
       "slug": "linode-cli",
@@ -1317,9 +1317,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/linode/linode-cli#readme",
       "docs": "https://github.com/linode/linode-cli#readme",
-      "stars": 446,
+      "stars": 448,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:18:22.467Z"
+      "checkedAt": "2026-12-16T17:13:04.976Z"
     },
     {
       "slug": "ovhcloud-cli",
@@ -1341,7 +1341,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ovh/ovhcloud-cli#readme",
       "stars": 242,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:23.141Z"
+      "checkedAt": "2026-12-16T17:13:05.330Z"
     },
     {
       "slug": "netlify-cli",
@@ -1363,7 +1363,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/netlify/cli#readme",
       "stars": 1939,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:23.714Z"
+      "checkedAt": "2026-12-16T17:13:05.958Z"
     },
     {
       "slug": "render-cli",
@@ -1385,7 +1385,7 @@ window.USECLIS_DATA = {
       "docs": "https://render.com/docs/cli",
       "stars": 142,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:24.278Z"
+      "checkedAt": "2026-12-16T17:13:06.418Z"
     },
     {
       "slug": "firebase-cli",
@@ -1407,7 +1407,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/firebase/firebase-tools#readme",
       "stars": 4504,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:24.759Z"
+      "checkedAt": "2026-12-16T17:13:07.127Z"
     },
     {
       "slug": "neonctl",
@@ -1427,9 +1427,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/neondatabase/neonctl#readme",
       "docs": "https://github.com/neondatabase/neonctl#readme",
-      "stars": 122,
+      "stars": 123,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:25.154Z"
+      "checkedAt": "2026-12-16T17:13:07.455Z"
     },
     {
       "slug": "ecctl",
@@ -1451,7 +1451,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/elastic/ecctl#readme",
       "stars": 58,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:25.573Z"
+      "checkedAt": "2026-12-16T17:13:07.876Z"
     },
     {
       "slug": "stripe-cli",
@@ -1471,9 +1471,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/stripe/stripe-cli#readme",
       "docs": "https://github.com/stripe/stripe-cli#readme",
-      "stars": 2249,
+      "stars": 2250,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:26.065Z"
+      "checkedAt": "2026-12-16T17:13:08.226Z"
     },
     {
       "slug": "wp-cli",
@@ -1493,9 +1493,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/wp-cli/wp-cli#readme",
       "docs": "https://github.com/wp-cli/wp-cli#readme",
-      "stars": 5187,
+      "stars": 5190,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:26.331Z"
+      "checkedAt": "2026-12-16T17:13:08.568Z"
     },
     {
       "slug": "shopify-cli",
@@ -1515,9 +1515,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/Shopify/cli#readme",
       "docs": "https://github.com/Shopify/cli#readme",
-      "stars": 788,
+      "stars": 790,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:27.027Z"
+      "checkedAt": "2026-12-16T17:13:09.168Z"
     },
     {
       "slug": "salesforce-cli",
@@ -1539,7 +1539,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/salesforcecli/cli#readme",
       "stars": 189,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:27.586Z"
+      "checkedAt": "2026-12-16T17:13:09.980Z"
     },
     {
       "slug": "microsoft-365-cli",
@@ -1559,9 +1559,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/pnp/cli-microsoft365#readme",
       "docs": "https://github.com/pnp/cli-microsoft365#readme",
-      "stars": 1498,
+      "stars": 1497,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:27.849Z"
+      "checkedAt": "2026-12-16T17:13:10.462Z"
     },
     {
       "slug": "twilio-cli",
@@ -1583,7 +1583,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/twilio/twilio-cli#readme",
       "stars": 194,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:28.615Z"
+      "checkedAt": "2026-12-16T17:13:10.932Z"
     },
     {
       "slug": "algolia-cli",
@@ -1605,7 +1605,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/algolia/cli#readme",
       "stars": 110,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:29.419Z"
+      "checkedAt": "2026-12-16T17:13:11.721Z"
     },
     {
       "slug": "contentful-cli",
@@ -1627,7 +1627,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/contentful/contentful-cli#readme",
       "stars": 363,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:30.094Z"
+      "checkedAt": "2026-12-16T17:13:12.228Z"
     },
     {
       "slug": "sanity-cli",
@@ -1649,7 +1649,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sanity-io/cli#readme",
       "stars": 11,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:30.868Z"
+      "checkedAt": "2026-12-16T17:13:12.991Z"
     },
     {
       "slug": "podman",
@@ -1669,9 +1669,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/podman-container-tools/podman#readme",
       "docs": "https://github.com/podman-container-tools/podman#readme",
-      "stars": 33526,
+      "stars": 33528,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:31.533Z"
+      "checkedAt": "2026-12-16T17:13:13.588Z"
     },
     {
       "slug": "helm",
@@ -1691,9 +1691,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/helm/helm#readme",
       "docs": "https://github.com/helm/helm#readme",
-      "stars": 30780,
+      "stars": 30784,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:32.179Z"
+      "checkedAt": "2026-12-16T17:13:13.969Z"
     },
     {
       "slug": "opentofu",
@@ -1713,9 +1713,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/opentofu/opentofu#readme",
       "docs": "https://github.com/opentofu/opentofu#readme",
-      "stars": 31239,
+      "stars": 31254,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:18:32.807Z"
+      "checkedAt": "2026-12-16T17:13:14.677Z"
     },
     {
       "slug": "pulumi",
@@ -1735,9 +1735,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/pulumi/pulumi#readme",
       "docs": "https://github.com/pulumi/pulumi#readme",
-      "stars": 26007,
+      "stars": 26009,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:33.551Z"
+      "checkedAt": "2026-12-16T17:13:15.290Z"
     },
     {
       "slug": "ansible",
@@ -1757,9 +1757,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/ansible/ansible#readme",
       "docs": "https://github.com/ansible/ansible#readme",
-      "stars": 71746,
+      "stars": 71756,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:18:34.089Z"
+      "checkedAt": "2026-12-16T17:13:15.586Z"
     },
     {
       "slug": "argocd",
@@ -1779,9 +1779,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/argoproj/argo-cd#readme",
       "docs": "https://github.com/argoproj/argo-cd#readme",
-      "stars": 24822,
+      "stars": 24831,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:34.685Z"
+      "checkedAt": "2026-12-16T17:13:16.198Z"
     },
     {
       "slug": "flux-cli",
@@ -1801,9 +1801,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/fluxcd/flux2#readme",
       "docs": "https://github.com/fluxcd/flux2#readme",
-      "stars": 8802,
+      "stars": 8807,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:35.134Z"
+      "checkedAt": "2026-12-16T17:13:16.558Z"
     },
     {
       "slug": "kind",
@@ -1823,9 +1823,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/kubernetes-sigs/kind#readme",
       "docs": "https://github.com/kubernetes-sigs/kind#readme",
-      "stars": 15690,
+      "stars": 15695,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:35.835Z"
+      "checkedAt": "2026-12-16T17:13:16.926Z"
     },
     {
       "slug": "minikube",
@@ -1847,7 +1847,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kubernetes/minikube#readme",
       "stars": 32307,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:36.328Z"
+      "checkedAt": "2026-12-16T17:13:17.350Z"
     },
     {
       "slug": "sops",
@@ -1867,9 +1867,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/getsops/sops#readme",
       "docs": "https://github.com/getsops/sops#readme",
-      "stars": 24062,
+      "stars": 24070,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:18:36.609Z"
+      "checkedAt": "2026-12-16T17:13:17.679Z"
     },
     {
       "slug": "age",
@@ -1889,9 +1889,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/FiloSottile/age#readme",
       "docs": "https://github.com/FiloSottile/age#readme",
-      "stars": 24916,
+      "stars": 24924,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:18:36.987Z"
+      "checkedAt": "2026-12-16T17:13:18.127Z"
     },
     {
       "slug": "bitwarden-cli",
@@ -1911,9 +1911,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/bitwarden/clients#readme",
       "docs": "https://bitwarden.com/help/cli/",
-      "stars": 14447,
+      "stars": 14449,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:37.461Z"
+      "checkedAt": "2026-12-16T17:13:18.683Z"
     },
     {
       "slug": "doppler-cli",
@@ -1935,7 +1935,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/DopplerHQ/cli#readme",
       "stars": 411,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:37.896Z"
+      "checkedAt": "2026-12-16T17:13:19.074Z"
     },
     {
       "slug": "infisical-cli",
@@ -1957,7 +1957,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Infisical/cli#readme",
       "stars": 110,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:38.685Z"
+      "checkedAt": "2026-12-16T17:13:19.894Z"
     },
     {
       "slug": "trivy",
@@ -1977,9 +1977,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/aquasecurity/trivy#readme",
       "docs": "https://github.com/aquasecurity/trivy#readme",
-      "stars": 40272,
+      "stars": 40379,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:39.349Z"
+      "checkedAt": "2026-12-16T17:13:20.634Z"
     },
     {
       "slug": "syft",
@@ -1999,9 +1999,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/anchore/syft#readme",
       "docs": "https://github.com/anchore/syft#readme",
-      "stars": 10068,
+      "stars": 10071,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:40.008Z"
+      "checkedAt": "2026-12-16T17:13:21.363Z"
     },
     {
       "slug": "grype",
@@ -2021,9 +2021,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/anchore/grype#readme",
       "docs": "https://github.com/anchore/grype#readme",
-      "stars": 13471,
+      "stars": 13474,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:40.517Z"
+      "checkedAt": "2026-12-16T17:13:22.002Z"
     },
     {
       "slug": "trufflehog",
@@ -2043,9 +2043,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/trufflesecurity/trufflehog#readme",
       "docs": "https://github.com/trufflesecurity/trufflehog#readme",
-      "stars": 30079,
+      "stars": 30088,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:18:41.076Z"
+      "checkedAt": "2026-12-16T17:13:22.579Z"
     },
     {
       "slug": "cosign",
@@ -2065,9 +2065,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/sigstore/cosign#readme",
       "docs": "https://github.com/sigstore/cosign#readme",
-      "stars": 6527,
+      "stars": 6531,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:41.630Z"
+      "checkedAt": "2026-12-16T17:13:23.267Z"
     },
     {
       "slug": "snyk-cli",
@@ -2089,7 +2089,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/snyk/cli#readme",
       "stars": 5725,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:42.252Z"
+      "checkedAt": "2026-12-16T17:13:24.045Z"
     },
     {
       "slug": "sentry-cli",
@@ -2111,7 +2111,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/getsentry/cli/tree/main/packages/cli#readme",
       "stars": 124,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:42.543Z"
+      "checkedAt": "2026-12-16T17:13:24.355Z"
     },
     {
       "slug": "k6",
@@ -2131,9 +2131,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/grafana/k6#readme",
       "docs": "https://github.com/grafana/k6#readme",
-      "stars": 32564,
+      "stars": 32567,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:18:43.062Z"
+      "checkedAt": "2026-12-16T17:13:24.696Z"
     },
     {
       "slug": "lighthouse",
@@ -2153,9 +2153,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/GoogleChrome/lighthouse#readme",
       "docs": "https://github.com/GoogleChrome/lighthouse#readme",
-      "stars": 31376,
+      "stars": 31382,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:43.579Z"
+      "checkedAt": "2026-12-16T17:13:25.047Z"
     },
     {
       "slug": "axe-cli",
@@ -2175,9 +2175,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/dequelabs/axe-core-npm#readme",
       "docs": "https://github.com/dequelabs/axe-core-npm/tree/develop/packages/cli#readme",
-      "stars": 743,
+      "stars": 744,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:18:44.095Z"
+      "checkedAt": "2026-12-16T17:13:25.386Z"
     },
     {
       "slug": "duckdb-cli",
@@ -2197,9 +2197,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/duckdb/duckdb#readme",
       "docs": "https://github.com/duckdb/duckdb#readme",
-      "stars": 43994,
+      "stars": 44022,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:44.621Z"
+      "checkedAt": "2026-12-16T17:13:26.079Z"
     },
     {
       "slug": "sqlite-utils",
@@ -2219,9 +2219,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/simonw/sqlite-utils#readme",
       "docs": "https://github.com/simonw/sqlite-utils#readme",
-      "stars": 2291,
+      "stars": 2292,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:44.968Z"
+      "checkedAt": "2026-12-16T17:13:26.383Z"
     },
     {
       "slug": "dbt-core",
@@ -2241,9 +2241,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/dbt-labs/dbt-core#readme",
       "docs": "https://github.com/dbt-labs/dbt-core#readme",
-      "stars": 14294,
+      "stars": 14297,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:45.735Z"
+      "checkedAt": "2026-12-16T17:13:27.250Z"
     },
     {
       "slug": "sqlfluff",
@@ -2263,9 +2263,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/sqlfluff/sqlfluff#readme",
       "docs": "https://github.com/sqlfluff/sqlfluff#readme",
-      "stars": 10063,
+      "stars": 10062,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:46.341Z"
+      "checkedAt": "2026-12-16T17:13:28.106Z"
     },
     {
       "slug": "golang-migrate",
@@ -2287,7 +2287,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/golang-migrate/migrate#readme",
       "stars": 19170,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:46.770Z"
+      "checkedAt": "2026-12-16T17:13:28.477Z"
     },
     {
       "slug": "atlas",
@@ -2307,9 +2307,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/ariga/atlas#readme",
       "docs": "https://github.com/ariga/atlas#readme",
-      "stars": 8875,
+      "stars": 8877,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:47.151Z"
+      "checkedAt": "2026-12-16T17:13:28.882Z"
     },
     {
       "slug": "miller",
@@ -2331,7 +2331,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/johnkerl/miller#readme",
       "stars": 10074,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:47.792Z"
+      "checkedAt": "2026-12-16T17:13:29.439Z"
     },
     {
       "slug": "dolt",
@@ -2351,9 +2351,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/dolthub/dolt#readme",
       "docs": "https://github.com/dolthub/dolt#readme",
-      "stars": 25138,
+      "stars": 25146,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:48.404Z"
+      "checkedAt": "2026-12-16T17:13:30.054Z"
     },
     {
       "slug": "yt-dlp",
@@ -2373,9 +2373,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/yt-dlp/yt-dlp#readme",
       "docs": "https://github.com/yt-dlp/yt-dlp#readme",
-      "stars": 215831,
+      "stars": 216008,
       "license": "Unlicense",
-      "checkedAt": "2026-12-16T02:18:48.808Z"
+      "checkedAt": "2026-12-16T17:13:30.352Z"
     },
     {
       "slug": "ffmpeg",
@@ -2395,9 +2395,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/FFmpeg/FFmpeg#readme",
       "docs": "https://github.com/FFmpeg/FFmpeg#readme",
-      "stars": 69566,
+      "stars": 69626,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:49.447Z"
+      "checkedAt": "2026-12-16T17:13:30.900Z"
     },
     {
       "slug": "imagemagick",
@@ -2417,9 +2417,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/ImageMagick/ImageMagick#readme",
       "docs": "https://github.com/ImageMagick/ImageMagick#readme",
-      "stars": 18099,
+      "stars": 18101,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:50.280Z"
+      "checkedAt": "2026-12-16T17:13:31.596Z"
     },
     {
       "slug": "tesseract",
@@ -2439,9 +2439,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/tesseract-ocr/tesseract#readme",
       "docs": "https://github.com/tesseract-ocr/tesseract#readme",
-      "stars": 77936,
+      "stars": 77946,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:50.551Z"
+      "checkedAt": "2026-12-16T17:13:32.434Z"
     },
     {
       "slug": "ocrmypdf",
@@ -2461,9 +2461,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/ocrmypdf/OCRmyPDF#readme",
       "docs": "https://github.com/ocrmypdf/OCRmyPDF#readme",
-      "stars": 35576,
+      "stars": 35573,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:18:50.918Z"
+      "checkedAt": "2026-12-16T17:13:32.869Z"
     },
     {
       "slug": "qpdf",
@@ -2483,9 +2483,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/qpdf/qpdf#readme",
       "docs": "https://github.com/qpdf/qpdf#readme",
-      "stars": 5665,
+      "stars": 5668,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:51.515Z"
+      "checkedAt": "2026-12-16T17:13:33.426Z"
     },
     {
       "slug": "restic",
@@ -2505,9 +2505,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/restic/restic#readme",
       "docs": "https://github.com/restic/restic#readme",
-      "stars": 37889,
+      "stars": 37911,
       "license": "BSD-2-Clause",
-      "checkedAt": "2026-12-16T02:18:51.902Z"
+      "checkedAt": "2026-12-16T17:13:33.710Z"
     },
     {
       "slug": "just",
@@ -2527,9 +2527,9 @@ window.USECLIS_DATA = {
       "featured": false,
       "website": "https://github.com/casey/just#readme",
       "docs": "https://github.com/casey/just#readme",
-      "stars": 37110,
+      "stars": 37117,
       "license": "CC0-1.0",
-      "checkedAt": "2026-12-16T02:18:52.745Z"
+      "checkedAt": "2026-12-16T17:13:34.012Z"
     },
     {
       "slug": "blucli",
@@ -2548,9 +2548,9 @@ window.USECLIS_DATA = {
       "example": "blu devices",
       "website": "https://github.com/steipete/blucli#readme",
       "docs": "https://github.com/steipete/blucli#readme",
-      "stars": 48,
+      "stars": 49,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:53.199Z"
+      "checkedAt": "2026-12-16T17:13:34.486Z"
     },
     {
       "slug": "eightctl",
@@ -2571,7 +2571,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/eightctl#readme",
       "stars": 109,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:53.540Z"
+      "checkedAt": "2026-12-16T17:13:34.779Z"
     },
     {
       "slug": "gifgrep",
@@ -2592,7 +2592,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/gifgrep#readme",
       "stars": 141,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:53.795Z"
+      "checkedAt": "2026-12-16T17:13:35.089Z"
     },
     {
       "slug": "camsnap",
@@ -2613,7 +2613,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/camsnap#readme",
       "stars": 153,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:54.050Z"
+      "checkedAt": "2026-12-16T17:13:35.410Z"
     },
     {
       "slug": "ordercli",
@@ -2634,7 +2634,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/ordercli#readme",
       "stars": 89,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:54.316Z"
+      "checkedAt": "2026-12-16T17:13:35.695Z"
     },
     {
       "slug": "openhue-cli",
@@ -2655,7 +2655,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/openhue/openhue-cli#readme",
       "stars": 165,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:54.832Z"
+      "checkedAt": "2026-12-16T17:13:36.045Z"
     },
     {
       "slug": "sag",
@@ -2676,7 +2676,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/steipete/sag#readme",
       "stars": 590,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:55.327Z"
+      "checkedAt": "2026-12-16T17:13:36.549Z"
     },
     {
       "slug": "twitter-cli",
@@ -2695,9 +2695,9 @@ window.USECLIS_DATA = {
       "example": "twitter feed",
       "website": "https://github.com/public-clis/twitter-cli#readme",
       "docs": "https://github.com/public-clis/twitter-cli#readme",
-      "stars": 3077,
+      "stars": 3081,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:55.811Z"
+      "checkedAt": "2026-12-16T17:13:37.167Z"
     },
     {
       "slug": "bilibili-cli",
@@ -2716,9 +2716,9 @@ window.USECLIS_DATA = {
       "example": "bili --help",
       "website": "https://github.com/public-clis/bilibili-cli#readme",
       "docs": "https://github.com/public-clis/bilibili-cli#readme",
-      "stars": 1199,
+      "stars": 1202,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:18:56.385Z"
+      "checkedAt": "2026-12-16T17:13:37.712Z"
     },
     {
       "slug": "rdt-cli",
@@ -2737,9 +2737,9 @@ window.USECLIS_DATA = {
       "example": "rdt status",
       "website": "https://github.com/public-clis/rdt-cli#readme",
       "docs": "https://github.com/public-clis/rdt-cli#readme",
-      "stars": 549,
+      "stars": 550,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:56.838Z"
+      "checkedAt": "2026-12-16T17:13:38.189Z"
     },
     {
       "slug": "xiaohongshu-cli",
@@ -2758,9 +2758,9 @@ window.USECLIS_DATA = {
       "example": "xhs --help",
       "website": "https://github.com/jackwener/xiaohongshu-cli#readme",
       "docs": "https://github.com/jackwener/xiaohongshu-cli#readme",
-      "stars": 2787,
+      "stars": 2791,
       "license": null,
-      "checkedAt": "2026-12-16T02:18:57.171Z"
+      "checkedAt": "2026-12-16T17:13:38.531Z"
     },
     {
       "slug": "notesmd-cli",
@@ -2781,7 +2781,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Yakitrak/notesmd-cli#readme",
       "stars": 1618,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:57.485Z"
+      "checkedAt": "2026-12-16T17:13:38.853Z"
     },
     {
       "slug": "jira-cli",
@@ -2800,9 +2800,9 @@ window.USECLIS_DATA = {
       "example": "jira issue list",
       "website": "https://github.com/ankitpokhrel/jira-cli#readme",
       "docs": "https://github.com/ankitpokhrel/jira-cli#readme",
-      "stars": 6111,
+      "stars": 6112,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:57.771Z"
+      "checkedAt": "2026-12-16T17:13:39.262Z"
     },
     {
       "slug": "todoist-cli",
@@ -2823,7 +2823,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sachaos/todoist#readme",
       "stars": 1728,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:58.128Z"
+      "checkedAt": "2026-12-16T17:13:39.657Z"
     },
     {
       "slug": "taskwarrior",
@@ -2842,9 +2842,9 @@ window.USECLIS_DATA = {
       "example": "task list",
       "website": "https://github.com/GothenburgBitFactory/taskwarrior#readme",
       "docs": "https://github.com/GothenburgBitFactory/taskwarrior#readme",
-      "stars": 6206,
+      "stars": 6209,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:58.898Z"
+      "checkedAt": "2026-12-16T17:13:40.218Z"
     },
     {
       "slug": "khal",
@@ -2865,7 +2865,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/pimutils/khal#readme",
       "stars": 3106,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:59.420Z"
+      "checkedAt": "2026-12-16T17:13:40.705Z"
     },
     {
       "slug": "gcalcli",
@@ -2886,7 +2886,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/insanum/gcalcli#readme",
       "stars": 3792,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:18:59.847Z"
+      "checkedAt": "2026-12-16T17:13:41.318Z"
     },
     {
       "slug": "vdirsyncer",
@@ -2905,9 +2905,9 @@ window.USECLIS_DATA = {
       "example": "vdirsyncer --help",
       "website": "https://github.com/pimutils/vdirsyncer#readme",
       "docs": "https://github.com/pimutils/vdirsyncer#readme",
-      "stars": 1929,
+      "stars": 1930,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:00.246Z"
+      "checkedAt": "2026-12-16T17:13:41.918Z"
     },
     {
       "slug": "buku",
@@ -2926,9 +2926,9 @@ window.USECLIS_DATA = {
       "example": "buku --help",
       "website": "https://github.com/jarun/buku#readme",
       "docs": "https://github.com/jarun/buku#readme",
-      "stars": 7266,
+      "stars": 7267,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:19:00.566Z"
+      "checkedAt": "2026-12-16T17:13:42.250Z"
     },
     {
       "slug": "nb",
@@ -2947,9 +2947,9 @@ window.USECLIS_DATA = {
       "example": "nb list",
       "website": "https://github.com/xwmx/nb#readme",
       "docs": "https://github.com/xwmx/nb#readme",
-      "stars": 8506,
+      "stars": 8507,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:19:00.871Z"
+      "checkedAt": "2026-12-16T17:13:42.595Z"
     },
     {
       "slug": "vibe-notion",
@@ -2970,7 +2970,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/devxoul/vibe-notion#readme",
       "stars": 64,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:01.201Z"
+      "checkedAt": "2026-12-16T17:13:43.197Z"
     },
     {
       "slug": "opencli",
@@ -2989,9 +2989,9 @@ window.USECLIS_DATA = {
       "example": "opencli list",
       "website": "https://github.com/jackwener/OpenCLI#readme",
       "docs": "https://github.com/jackwener/OpenCLI#readme",
-      "stars": 33501,
+      "stars": 33541,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:01.903Z"
+      "checkedAt": "2026-12-16T17:13:44.099Z"
     },
     {
       "slug": "rulesync",
@@ -3010,9 +3010,9 @@ window.USECLIS_DATA = {
       "example": "rulesync --help",
       "website": "https://github.com/dyoshikawa/rulesync#readme",
       "docs": "https://github.com/dyoshikawa/rulesync#readme",
-      "stars": 1730,
+      "stars": 1733,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:02.410Z"
+      "checkedAt": "2026-12-16T17:13:44.703Z"
     },
     {
       "slug": "acpx",
@@ -3031,9 +3031,9 @@ window.USECLIS_DATA = {
       "example": "acpx --help",
       "website": "https://github.com/openclaw/acpx#readme",
       "docs": "https://github.com/openclaw/acpx#readme",
-      "stars": 3537,
+      "stars": 3541,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:03.129Z"
+      "checkedAt": "2026-12-16T17:13:45.391Z"
     },
     {
       "slug": "discord-cli",
@@ -3052,9 +3052,9 @@ window.USECLIS_DATA = {
       "example": "discord search \"rust\" -c general --json",
       "website": "https://github.com/jackwener/discord-cli#readme",
       "docs": "https://github.com/jackwener/discord-cli#readme",
-      "stars": 146,
+      "stars": 147,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:03.412Z"
+      "checkedAt": "2026-12-16T17:13:45.767Z"
     },
     {
       "slug": "tg-cli",
@@ -3075,7 +3075,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jackwener/tg-cli#readme",
       "stars": 305,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:03.718Z"
+      "checkedAt": "2026-12-16T17:13:46.048Z"
     },
     {
       "slug": "agent-slack",
@@ -3096,7 +3096,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/stablyai/agent-slack#readme",
       "stars": 597,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:04.004Z"
+      "checkedAt": "2026-12-16T17:13:46.400Z"
     },
     {
       "slug": "auth0-cli",
@@ -3117,7 +3117,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/auth0/auth0-cli#readme",
       "stars": 348,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:04.533Z"
+      "checkedAt": "2026-12-16T17:13:47.278Z"
     },
     {
       "slug": "okta-cli",
@@ -3138,7 +3138,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/okta/okta-cli#readme",
       "stars": 111,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:04.857Z"
+      "checkedAt": "2026-12-16T17:13:47.622Z"
     },
     {
       "slug": "tailscale-cli",
@@ -3157,9 +3157,9 @@ window.USECLIS_DATA = {
       "example": "tailscale status",
       "website": "https://github.com/tailscale/tailscale#readme",
       "docs": "https://github.com/tailscale/tailscale#readme",
-      "stars": 40861,
+      "stars": 40924,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:05.622Z"
+      "checkedAt": "2026-12-16T17:13:48.371Z"
     },
     {
       "slug": "cloudflared",
@@ -3178,9 +3178,9 @@ window.USECLIS_DATA = {
       "example": "cloudflared --help",
       "website": "https://github.com/cloudflare/cloudflared#readme",
       "docs": "https://github.com/cloudflare/cloudflared#readme",
-      "stars": 17019,
+      "stars": 17028,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:06.134Z"
+      "checkedAt": "2026-12-16T17:13:48.949Z"
     },
     {
       "slug": "heroku-cli",
@@ -3201,7 +3201,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/heroku/cli#readme",
       "stars": 887,
       "license": "ISC",
-      "checkedAt": "2026-12-16T02:19:06.689Z"
+      "checkedAt": "2026-12-16T17:13:49.590Z"
     },
     {
       "slug": "flyctl",
@@ -3222,7 +3222,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/superfly/flyctl#readme",
       "stars": 1730,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:07.327Z"
+      "checkedAt": "2026-12-16T17:13:50.269Z"
     },
     {
       "slug": "fastly-cli",
@@ -3241,9 +3241,9 @@ window.USECLIS_DATA = {
       "example": "fastly --help",
       "website": "https://github.com/fastly/cli#readme",
       "docs": "https://github.com/fastly/cli#readme",
-      "stars": 170,
+      "stars": 171,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:07.801Z"
+      "checkedAt": "2026-12-16T17:13:51.038Z"
     },
     {
       "slug": "akamai-cli",
@@ -3264,7 +3264,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/akamai/cli#readme",
       "stars": 235,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:08.103Z"
+      "checkedAt": "2026-12-16T17:13:51.351Z"
     },
     {
       "slug": "deck",
@@ -3283,9 +3283,9 @@ window.USECLIS_DATA = {
       "example": "deck --help",
       "website": "https://github.com/Kong/deck#readme",
       "docs": "https://github.com/Kong/deck#readme",
-      "stars": 507,
+      "stars": 508,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:08.638Z"
+      "checkedAt": "2026-12-16T17:13:52.038Z"
     },
     {
       "slug": "temporal-cli",
@@ -3306,7 +3306,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/temporalio/cli#readme",
       "stars": 393,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:09.205Z"
+      "checkedAt": "2026-12-16T17:13:52.339Z"
     },
     {
       "slug": "nats-cli",
@@ -3327,7 +3327,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/nats-io/natscli#readme",
       "stars": 840,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:09.901Z"
+      "checkedAt": "2026-12-16T17:13:52.936Z"
     },
     {
       "slug": "n8n-cli",
@@ -3346,9 +3346,9 @@ window.USECLIS_DATA = {
       "example": "n8n --help",
       "website": "https://github.com/n8n-io/n8n#readme",
       "docs": "https://github.com/n8n-io/n8n#readme",
-      "stars": 214269,
+      "stars": 214344,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:10.487Z"
+      "checkedAt": "2026-12-16T17:13:53.629Z"
     },
     {
       "slug": "appwrite-cli",
@@ -3369,7 +3369,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/appwrite/sdk-for-cli#readme",
       "stars": 105,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:10.873Z"
+      "checkedAt": "2026-12-16T17:13:54.024Z"
     },
     {
       "slug": "psql",
@@ -3388,9 +3388,9 @@ window.USECLIS_DATA = {
       "example": "psql --help",
       "website": "https://github.com/postgres/postgres#readme",
       "docs": "https://www.postgresql.org/docs/current/app-psql.html",
-      "stars": 23207,
+      "stars": 23212,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:11.425Z"
+      "checkedAt": "2026-12-16T17:13:54.518Z"
     },
     {
       "slug": "redis-cli",
@@ -3409,9 +3409,9 @@ window.USECLIS_DATA = {
       "example": "redis-cli --help",
       "website": "https://github.com/redis/redis#readme",
       "docs": "https://redis.io/docs/latest/develop/tools/cli/",
-      "stars": 77982,
+      "stars": 77996,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:11.989Z"
+      "checkedAt": "2026-12-16T17:13:54.938Z"
     },
     {
       "slug": "mongosh",
@@ -3432,7 +3432,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mongodb-js/mongosh#readme",
       "stars": 403,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:12.551Z"
+      "checkedAt": "2026-12-16T17:13:55.645Z"
     },
     {
       "slug": "mongodb-atlas-cli",
@@ -3453,7 +3453,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mongodb/mongodb-atlas-cli#readme",
       "stars": 190,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:13.281Z"
+      "checkedAt": "2026-12-16T17:13:56.281Z"
     },
     {
       "slug": "snowflake-cli",
@@ -3474,7 +3474,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/snowflakedb/snowflake-cli#readme",
       "stars": 273,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:13.911Z"
+      "checkedAt": "2026-12-16T17:13:56.896Z"
     },
     {
       "slug": "databricks-cli",
@@ -3493,9 +3493,9 @@ window.USECLIS_DATA = {
       "example": "databricks --help",
       "website": "https://github.com/databricks/cli#readme",
       "docs": "https://github.com/databricks/cli#readme",
-      "stars": 439,
+      "stars": 440,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:14.575Z"
+      "checkedAt": "2026-12-16T17:13:57.577Z"
     },
     {
       "slug": "confluent-cli",
@@ -3516,7 +3516,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/confluentinc/cli#readme",
       "stars": 83,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:15.361Z"
+      "checkedAt": "2026-12-16T17:13:57.933Z"
     },
     {
       "slug": "clickhouse-client",
@@ -3535,9 +3535,9 @@ window.USECLIS_DATA = {
       "example": "clickhouse client --help",
       "website": "https://github.com/ClickHouse/ClickHouse#readme",
       "docs": "https://clickhouse.com/docs/concepts/features/interfaces/client",
-      "stars": 51543,
+      "stars": 51558,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:15.899Z"
+      "checkedAt": "2026-12-16T17:13:58.546Z"
     },
     {
       "slug": "influx-cli",
@@ -3558,7 +3558,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/influxdata/influx-cli#readme",
       "stars": 75,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:16.186Z"
+      "checkedAt": "2026-12-16T17:13:58.900Z"
     },
     {
       "slug": "usql",
@@ -3577,9 +3577,9 @@ window.USECLIS_DATA = {
       "example": "usql --help",
       "website": "https://github.com/xo/usql#readme",
       "docs": "https://github.com/xo/usql#readme",
-      "stars": 10204,
+      "stars": 10208,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:16.806Z"
+      "checkedAt": "2026-12-16T17:13:59.382Z"
     },
     {
       "slug": "pgcli",
@@ -3598,9 +3598,9 @@ window.USECLIS_DATA = {
       "example": "pgcli --help",
       "website": "https://github.com/dbcli/pgcli#readme",
       "docs": "https://github.com/dbcli/pgcli#readme",
-      "stars": 13464,
+      "stars": 13465,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:17.396Z"
+      "checkedAt": "2026-12-16T17:13:59.930Z"
     },
     {
       "slug": "mycli",
@@ -3619,9 +3619,9 @@ window.USECLIS_DATA = {
       "example": "mycli --help",
       "website": "https://github.com/dbcli/mycli#readme",
       "docs": "https://github.com/dbcli/mycli#readme",
-      "stars": 12012,
+      "stars": 12014,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:17.988Z"
+      "checkedAt": "2026-12-16T17:14:00.431Z"
     },
     {
       "slug": "litecli",
@@ -3640,9 +3640,9 @@ window.USECLIS_DATA = {
       "example": "litecli --help",
       "website": "https://github.com/dbcli/litecli#readme",
       "docs": "https://github.com/dbcli/litecli#readme",
-      "stars": 3319,
+      "stars": 3320,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:18.309Z"
+      "checkedAt": "2026-12-16T17:14:00.767Z"
     },
     {
       "slug": "csvkit",
@@ -3661,9 +3661,9 @@ window.USECLIS_DATA = {
       "example": "csvcut --help",
       "website": "https://github.com/wireservice/csvkit#readme",
       "docs": "https://github.com/wireservice/csvkit#readme",
-      "stars": 6420,
+      "stars": 6421,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:18.622Z"
+      "checkedAt": "2026-12-16T17:14:01.122Z"
     },
     {
       "slug": "qsv",
@@ -3682,9 +3682,9 @@ window.USECLIS_DATA = {
       "example": "qsv --help",
       "website": "https://github.com/dathere/qsv#readme",
       "docs": "https://github.com/dathere/qsv#readme",
-      "stars": 3929,
+      "stars": 3928,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:19.324Z"
+      "checkedAt": "2026-12-16T17:14:01.851Z"
     },
     {
       "slug": "jujutsu",
@@ -3703,9 +3703,9 @@ window.USECLIS_DATA = {
       "example": "jj status",
       "website": "https://github.com/jj-vcs/jj#readme",
       "docs": "https://github.com/jj-vcs/jj#readme",
-      "stars": 32907,
+      "stars": 32918,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:19.978Z"
+      "checkedAt": "2026-12-16T17:14:02.708Z"
     },
     {
       "slug": "git-lfs",
@@ -3724,9 +3724,9 @@ window.USECLIS_DATA = {
       "example": "git lfs ls-files",
       "website": "https://github.com/git-lfs/git-lfs#readme",
       "docs": "https://github.com/git-lfs/git-lfs#readme",
-      "stars": 14667,
+      "stars": 14668,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:20.407Z"
+      "checkedAt": "2026-12-16T17:14:03.386Z"
     },
     {
       "slug": "goreleaser",
@@ -3745,9 +3745,9 @@ window.USECLIS_DATA = {
       "example": "goreleaser --help",
       "website": "https://github.com/goreleaser/goreleaser#readme",
       "docs": "https://github.com/goreleaser/goreleaser#readme",
-      "stars": 16224,
+      "stars": 16226,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:21.168Z"
+      "checkedAt": "2026-12-16T17:14:03.937Z"
     },
     {
       "slug": "act",
@@ -3766,9 +3766,9 @@ window.USECLIS_DATA = {
       "example": "act --list",
       "website": "https://github.com/nektos/act#readme",
       "docs": "https://github.com/nektos/act#readme",
-      "stars": 72948,
+      "stars": 72954,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:21.593Z"
+      "checkedAt": "2026-12-16T17:14:04.408Z"
     },
     {
       "slug": "dagger-cli",
@@ -3787,9 +3787,9 @@ window.USECLIS_DATA = {
       "example": "dagger --help",
       "website": "https://github.com/dagger/dagger#readme",
       "docs": "https://github.com/dagger/dagger#readme",
-      "stars": 16699,
+      "stars": 16702,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:22.227Z"
+      "checkedAt": "2026-12-16T17:14:04.953Z"
     },
     {
       "slug": "dev-container-cli",
@@ -3810,7 +3810,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/devcontainers/cli#readme",
       "stars": 3060,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:22.949Z"
+      "checkedAt": "2026-12-16T17:14:05.738Z"
     },
     {
       "slug": "devspace",
@@ -3831,7 +3831,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/devspace-sh/devspace#readme",
       "stars": 5257,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:23.395Z"
+      "checkedAt": "2026-12-16T17:14:06.412Z"
     },
     {
       "slug": "garden",
@@ -3852,7 +3852,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/garden-io/garden#readme",
       "stars": 3623,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:19:23.849Z"
+      "checkedAt": "2026-12-16T17:14:07.052Z"
     },
     {
       "slug": "k3d",
@@ -3871,9 +3871,9 @@ window.USECLIS_DATA = {
       "example": "k3d cluster list",
       "website": "https://github.com/k3d-io/k3d#readme",
       "docs": "https://github.com/k3d-io/k3d#readme",
-      "stars": 6647,
+      "stars": 6651,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:24.258Z"
+      "checkedAt": "2026-12-16T17:14:07.482Z"
     },
     {
       "slug": "skaffold",
@@ -3892,9 +3892,9 @@ window.USECLIS_DATA = {
       "example": "skaffold --help",
       "website": "https://github.com/GoogleContainerTools/skaffold#readme",
       "docs": "https://github.com/GoogleContainerTools/skaffold#readme",
-      "stars": 15938,
+      "stars": 15939,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:24.690Z"
+      "checkedAt": "2026-12-16T17:14:08.020Z"
     },
     {
       "slug": "kustomize",
@@ -3915,7 +3915,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kubernetes-sigs/kustomize#readme",
       "stars": 12236,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:25.395Z"
+      "checkedAt": "2026-12-16T17:14:08.443Z"
     },
     {
       "slug": "helmfile",
@@ -3934,9 +3934,9 @@ window.USECLIS_DATA = {
       "example": "helmfile --help",
       "website": "https://github.com/helmfile/helmfile#readme",
       "docs": "https://github.com/helmfile/helmfile#readme",
-      "stars": 5247,
+      "stars": 5248,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:25.902Z"
+      "checkedAt": "2026-12-16T17:14:09.182Z"
     },
     {
       "slug": "kubectx",
@@ -3955,9 +3955,9 @@ window.USECLIS_DATA = {
       "example": "kubectx",
       "website": "https://github.com/ahmetb/kubectx#readme",
       "docs": "https://github.com/ahmetb/kubectx#readme",
-      "stars": 20222,
+      "stars": 20223,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:26.324Z"
+      "checkedAt": "2026-12-16T17:14:09.695Z"
     },
     {
       "slug": "stern",
@@ -3976,9 +3976,9 @@ window.USECLIS_DATA = {
       "example": "stern --help",
       "website": "https://github.com/stern/stern#readme",
       "docs": "https://github.com/stern/stern#readme",
-      "stars": 4943,
+      "stars": 4944,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:26.655Z"
+      "checkedAt": "2026-12-16T17:14:10.004Z"
     },
     {
       "slug": "eslint",
@@ -3997,9 +3997,9 @@ window.USECLIS_DATA = {
       "example": "eslint --help",
       "website": "https://github.com/eslint/eslint#readme",
       "docs": "https://github.com/eslint/eslint#readme",
-      "stars": 27708,
+      "stars": 27710,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:27.344Z"
+      "checkedAt": "2026-12-16T17:14:10.803Z"
     },
     {
       "slug": "prettier",
@@ -4018,9 +4018,9 @@ window.USECLIS_DATA = {
       "example": "prettier --help",
       "website": "https://github.com/prettier/prettier#readme",
       "docs": "https://github.com/prettier/prettier#readme",
-      "stars": 52812,
+      "stars": 52816,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:27.970Z"
+      "checkedAt": "2026-12-16T17:14:11.622Z"
     },
     {
       "slug": "deno",
@@ -4039,9 +4039,9 @@ window.USECLIS_DATA = {
       "example": "deno --help",
       "website": "https://github.com/denoland/deno#readme",
       "docs": "https://github.com/denoland/deno#readme",
-      "stars": 109142,
+      "stars": 109144,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:28.490Z"
+      "checkedAt": "2026-12-16T17:14:11.977Z"
     },
     {
       "slug": "npm",
@@ -4062,7 +4062,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/npm/cli#readme",
       "stars": 10309,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:28.962Z"
+      "checkedAt": "2026-12-16T17:14:12.289Z"
     },
     {
       "slug": "poetry",
@@ -4081,9 +4081,9 @@ window.USECLIS_DATA = {
       "example": "poetry --help",
       "website": "https://github.com/python-poetry/poetry#readme",
       "docs": "https://github.com/python-poetry/poetry#readme",
-      "stars": 34298,
+      "stars": 34302,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:29.318Z"
+      "checkedAt": "2026-12-16T17:14:12.771Z"
     },
     {
       "slug": "pipx",
@@ -4104,7 +4104,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/pypa/pipx#readme",
       "stars": 13071,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:29.940Z"
+      "checkedAt": "2026-12-16T17:14:13.240Z"
     },
     {
       "slug": "task",
@@ -4123,9 +4123,9 @@ window.USECLIS_DATA = {
       "example": "task --list",
       "website": "https://github.com/go-task/task#readme",
       "docs": "https://github.com/go-task/task#readme",
-      "stars": 16474,
+      "stars": 16477,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:30.588Z"
+      "checkedAt": "2026-12-16T17:14:13.737Z"
     },
     {
       "slug": "watchexec",
@@ -4144,9 +4144,9 @@ window.USECLIS_DATA = {
       "example": "watchexec --help",
       "website": "https://github.com/watchexec/watchexec#readme",
       "docs": "https://github.com/watchexec/watchexec#readme",
-      "stars": 7413,
+      "stars": 7416,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:31.247Z"
+      "checkedAt": "2026-12-16T17:14:14.051Z"
     },
     {
       "slug": "hyperfine",
@@ -4165,9 +4165,9 @@ window.USECLIS_DATA = {
       "example": "hyperfine 'sleep 0.3'",
       "website": "https://github.com/sharkdp/hyperfine#readme",
       "docs": "https://github.com/sharkdp/hyperfine#readme",
-      "stars": 29500,
+      "stars": 29501,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:31.692Z"
+      "checkedAt": "2026-12-16T17:14:14.677Z"
     },
     {
       "slug": "mkcert",
@@ -4186,9 +4186,9 @@ window.USECLIS_DATA = {
       "example": "mkcert -help",
       "website": "https://github.com/FiloSottile/mkcert#readme",
       "docs": "https://github.com/FiloSottile/mkcert#readme",
-      "stars": 60062,
+      "stars": 60068,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:19:32.035Z"
+      "checkedAt": "2026-12-16T17:14:15.025Z"
     },
     {
       "slug": "docling-cli",
@@ -4207,9 +4207,9 @@ window.USECLIS_DATA = {
       "example": "docling --help",
       "website": "https://github.com/docling-project/docling#readme",
       "docs": "https://github.com/docling-project/docling#readme",
-      "stars": 72027,
+      "stars": 72049,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:32.534Z"
+      "checkedAt": "2026-12-16T17:14:15.562Z"
     },
     {
       "slug": "markitdown",
@@ -4228,9 +4228,9 @@ window.USECLIS_DATA = {
       "example": "markitdown document.pdf -o document.md",
       "website": "https://github.com/microsoft/markitdown#readme",
       "docs": "https://github.com/microsoft/markitdown#readme",
-      "stars": 202144,
+      "stars": 202287,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:32.799Z"
+      "checkedAt": "2026-12-16T17:14:16.234Z"
     },
     {
       "slug": "hugo",
@@ -4249,9 +4249,9 @@ window.USECLIS_DATA = {
       "example": "hugo --help",
       "website": "https://github.com/gohugoio/hugo#readme",
       "docs": "https://github.com/gohugoio/hugo#readme",
-      "stars": 90738,
+      "stars": 90749,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:33.113Z"
+      "checkedAt": "2026-12-16T17:14:16.759Z"
     },
     {
       "slug": "mkdocs",
@@ -4270,9 +4270,9 @@ window.USECLIS_DATA = {
       "example": "mkdocs --help",
       "website": "https://github.com/mkdocs/mkdocs#readme",
       "docs": "https://github.com/mkdocs/mkdocs#readme",
-      "stars": 22603,
+      "stars": 22604,
       "license": "BSD-2-Clause",
-      "checkedAt": "2026-12-16T02:19:33.553Z"
+      "checkedAt": "2026-12-16T17:14:17.203Z"
     },
     {
       "slug": "asciidoctor",
@@ -4293,7 +4293,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/asciidoctor/asciidoctor#readme",
       "stars": 5228,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:33.837Z"
+      "checkedAt": "2026-12-16T17:14:17.610Z"
     },
     {
       "slug": "quarto-cli",
@@ -4312,9 +4312,9 @@ window.USECLIS_DATA = {
       "example": "quarto --help",
       "website": "https://github.com/quarto-dev/quarto-cli#readme",
       "docs": "https://github.com/quarto-dev/quarto-cli#readme",
-      "stars": 6275,
+      "stars": 6276,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:34.549Z"
+      "checkedAt": "2026-12-16T17:14:18.368Z"
     },
     {
       "slug": "marp-cli",
@@ -4333,9 +4333,9 @@ window.USECLIS_DATA = {
       "example": "marp slide-deck.md -o output.html",
       "website": "https://github.com/marp-team/marp-cli#readme",
       "docs": "https://github.com/marp-team/marp-cli#readme",
-      "stars": 3969,
+      "stars": 3971,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:34.948Z"
+      "checkedAt": "2026-12-16T17:14:18.904Z"
     },
     {
       "slug": "mermaid-cli",
@@ -4354,9 +4354,9 @@ window.USECLIS_DATA = {
       "example": "mmdc -i input.mmd -o output.svg",
       "website": "https://github.com/mermaid-js/mermaid-cli#readme",
       "docs": "https://github.com/mermaid-js/mermaid-cli#readme",
-      "stars": 5228,
+      "stars": 5229,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:35.326Z"
+      "checkedAt": "2026-12-16T17:14:19.248Z"
     },
     {
       "slug": "vips-cli",
@@ -4375,9 +4375,9 @@ window.USECLIS_DATA = {
       "example": "vips --help",
       "website": "https://github.com/libvips/libvips#readme",
       "docs": "https://www.libvips.org/API/current/using-the-cli.html",
-      "stars": 11891,
+      "stars": 11894,
       "license": "LGPL-2.1",
-      "checkedAt": "2026-12-16T02:19:35.909Z"
+      "checkedAt": "2026-12-16T17:14:20.029Z"
     },
     {
       "slug": "exiftool",
@@ -4396,9 +4396,9 @@ window.USECLIS_DATA = {
       "example": "exiftool image.jpg",
       "website": "https://github.com/exiftool/exiftool#readme",
       "docs": "https://github.com/exiftool/exiftool#readme",
-      "stars": 5421,
+      "stars": 5427,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:19:36.367Z"
+      "checkedAt": "2026-12-16T17:14:20.363Z"
     },
     {
       "slug": "whisper-cli",
@@ -4417,9 +4417,9 @@ window.USECLIS_DATA = {
       "example": "whisper-cli -h",
       "website": "https://github.com/ggml-org/whisper.cpp#readme",
       "docs": "https://github.com/ggml-org/whisper.cpp#readme",
-      "stars": 56144,
+      "stars": 56169,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:36.907Z"
+      "checkedAt": "2026-12-16T17:14:20.900Z"
     },
     {
       "slug": "typst",
@@ -4438,9 +4438,9 @@ window.USECLIS_DATA = {
       "example": "typst compile document.typ",
       "website": "https://github.com/typst/typst#readme",
       "docs": "https://github.com/typst/typst#readme",
-      "stars": 57890,
+      "stars": 57904,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:37.204Z"
+      "checkedAt": "2026-12-16T17:14:21.207Z"
     },
     {
       "slug": "mutool",
@@ -4461,7 +4461,7 @@ window.USECLIS_DATA = {
       "docs": "https://mupdf.readthedocs.io/en/latest/tools/index.html",
       "stars": 3097,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:19:37.902Z"
+      "checkedAt": "2026-12-16T17:14:21.955Z"
     },
     {
       "slug": "pdfcpu",
@@ -4480,9 +4480,9 @@ window.USECLIS_DATA = {
       "example": "pdfcpu help",
       "website": "https://github.com/pdfcpu/pdfcpu#readme",
       "docs": "https://github.com/pdfcpu/pdfcpu#readme",
-      "stars": 8948,
+      "stars": 8949,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:38.346Z"
+      "checkedAt": "2026-12-16T17:14:22.408Z"
     },
     {
       "slug": "miniserve",
@@ -4501,9 +4501,9 @@ window.USECLIS_DATA = {
       "example": "miniserve ./public",
       "website": "https://github.com/svenstaro/miniserve#readme",
       "docs": "https://github.com/svenstaro/miniserve#readme",
-      "stars": 8244,
+      "stars": 8245,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:39.072Z"
+      "checkedAt": "2026-12-16T17:14:23.083Z"
     },
     {
       "slug": "openai-codex-security",
@@ -4520,9 +4520,9 @@ window.USECLIS_DATA = {
       "example": "codex-security scan /path/to/directory",
       "website": "https://github.com/openai/codex-security",
       "docs": "https://github.com/openai/codex-security/blob/fa5fe21cd39e5771883d87358d58c6af50db8a97/README.md",
-      "stars": 14752,
+      "stars": 14764,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:39.580Z"
+      "checkedAt": "2026-12-16T17:14:23.793Z"
     },
     {
       "slug": "esengine-deepseek-reasonix",
@@ -4539,9 +4539,9 @@ window.USECLIS_DATA = {
       "example": "reasonix run \"implement the TODOs in main.go\"",
       "website": "https://github.com/esengine/DeepSeek-Reasonix",
       "docs": "https://github.com/esengine/DeepSeek-Reasonix/blob/82a0d3693c8f24c454c04fe18a0f43c5c1b5edf8/README.md",
-      "stars": 35949,
+      "stars": 35945,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:39.807Z"
+      "checkedAt": "2026-12-16T17:14:24.127Z"
     },
     {
       "slug": "sigoden-aichat",
@@ -4560,7 +4560,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sigoden/aichat/blob/82976d349ad97ac9aae0655ad631dace5e2a6385/README.md",
       "stars": 10659,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:40.127Z"
+      "checkedAt": "2026-12-16T17:14:24.436Z"
     },
     {
       "slug": "aliyun-aliyun-cli",
@@ -4577,9 +4577,9 @@ window.USECLIS_DATA = {
       "example": "aliyun ecs DescribeRegions",
       "website": "https://github.com/aliyun/aliyun-cli",
       "docs": "https://github.com/aliyun/aliyun-cli/blob/f1abad5be684af82bdb976da059887b20d10aa65/README.md",
-      "stars": 1163,
+      "stars": 1165,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:40.662Z"
+      "checkedAt": "2026-12-16T17:14:24.741Z"
     },
     {
       "slug": "qwenlm-qwen-code",
@@ -4596,9 +4596,9 @@ window.USECLIS_DATA = {
       "example": "qwen channel start",
       "website": "https://github.com/QwenLM/qwen-code",
       "docs": "https://github.com/QwenLM/qwen-code/blob/69db15e2342b957b453fa247b5fba7d3835fa239/README.md",
-      "stars": 31402,
+      "stars": 31410,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:41.114Z"
+      "checkedAt": "2026-12-16T17:14:25.303Z"
     },
     {
       "slug": "mininglamp-oss-octo-cli",
@@ -4617,7 +4617,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Mininglamp-OSS/octo-cli/blob/47f4c5f0238a962c3dec61be291f4deeca5da494/README.md",
       "stars": 924,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:41.608Z"
+      "checkedAt": "2026-12-16T17:14:25.794Z"
     },
     {
       "slug": "pawamoy-aria2p",
@@ -4636,7 +4636,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/pawamoy/aria2p/blob/d232c8e0da7dff2c8887fd40b03725bc138e4804/README.md",
       "stars": 578,
       "license": "ISC",
-      "checkedAt": "2026-12-16T02:19:41.886Z"
+      "checkedAt": "2026-12-16T17:14:26.411Z"
     },
     {
       "slug": "vinhnx-vtcode",
@@ -4653,9 +4653,9 @@ window.USECLIS_DATA = {
       "example": "vtcode models list",
       "website": "https://github.com/vinhnx/VTCode",
       "docs": "https://github.com/vinhnx/VTCode/blob/9883f173c917c494c7dbe98a86d15cdf5576d074/README.md",
-      "stars": 931,
+      "stars": 932,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:42.511Z"
+      "checkedAt": "2026-12-16T17:14:27.197Z"
     },
     {
       "slug": "gptme-gptme",
@@ -4674,7 +4674,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/gptme/gptme/blob/31a3853900a1621751b119cd9562d2fbcddbe74f/README.md",
       "stars": 4510,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:43.082Z"
+      "checkedAt": "2026-12-16T17:14:28.019Z"
     },
     {
       "slug": "apify-mcpc",
@@ -4693,7 +4693,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/apify/mcpc/blob/ab880f909662893accebe92c2b76408f2dfdf387/README.md",
       "stars": 1135,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:43.891Z"
+      "checkedAt": "2026-12-16T17:14:28.848Z"
     },
     {
       "slug": "papis-papis",
@@ -4712,7 +4712,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/papis/papis/blob/69b90609a18846ae594b7882fd317509bd01547f/README.rst",
       "stars": 1816,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:19:44.167Z"
+      "checkedAt": "2026-12-16T17:14:29.430Z"
     },
     {
       "slug": "mufeedvh-code2prompt",
@@ -4729,9 +4729,9 @@ window.USECLIS_DATA = {
       "example": "code2prompt .",
       "website": "https://github.com/mufeedvh/code2prompt",
       "docs": "https://github.com/mufeedvh/code2prompt/blob/66585136062c04275ddd5a01c5518a4d78c4aa76/README.md",
-      "stars": 7788,
+      "stars": 7787,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:44.689Z"
+      "checkedAt": "2026-12-16T17:14:30.057Z"
     },
     {
       "slug": "can4hou6joeng4-boss-agent-cli",
@@ -4748,9 +4748,9 @@ window.USECLIS_DATA = {
       "example": "boss hr candidates \"Python\" --city 101010100",
       "website": "https://github.com/can4hou6joeng4/boss-agent-cli",
       "docs": "https://github.com/can4hou6joeng4/boss-agent-cli/blob/69e54c4f13a3ab07c1e4315cc061317d34b12c6e/README.md",
-      "stars": 2369,
+      "stars": 2371,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:45.451Z"
+      "checkedAt": "2026-12-16T17:14:30.572Z"
     },
     {
       "slug": "brocode-fblog",
@@ -4769,7 +4769,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/brocode/fblog/blob/7a899abb5f77e63dccb33a9f3208ee23db302920/README.md",
       "stars": 570,
       "license": "WTFPL",
-      "checkedAt": "2026-12-16T02:19:45.743Z"
+      "checkedAt": "2026-12-16T17:14:30.908Z"
     },
     {
       "slug": "davidanson-markdownlint-cli2",
@@ -4786,9 +4786,9 @@ window.USECLIS_DATA = {
       "example": "markdownlint-cli2 --config package.json --configPointer /markdownlint-cli2 \"*.md\"",
       "website": "https://github.com/DavidAnson/markdownlint-cli2",
       "docs": "https://github.com/DavidAnson/markdownlint-cli2/blob/55d5a6c74127a24f4c369611ee0d3e972b7097ab/README.md",
-      "stars": 1006,
+      "stars": 1007,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:46.527Z"
+      "checkedAt": "2026-12-16T17:14:31.742Z"
     },
     {
       "slug": "mozilla-web-ext",
@@ -4805,9 +4805,9 @@ window.USECLIS_DATA = {
       "example": "web-ext build --help",
       "website": "https://github.com/mozilla/web-ext",
       "docs": "https://github.com/mozilla/web-ext/blob/f1fd305c3071ec6cf2806f66de13bcf21e6f053c/README.md",
-      "stars": 3160,
+      "stars": 3159,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:19:47.214Z"
+      "checkedAt": "2026-12-16T17:14:32.476Z"
     },
     {
       "slug": "jeffbski-wait-on",
@@ -4826,7 +4826,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jeffbski/wait-on/blob/30ec1418bf53e4aed39a06cc2806302d758167a7/README.md",
       "stars": 1990,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:47.523Z"
+      "checkedAt": "2026-12-16T17:14:33.240Z"
     },
     {
       "slug": "jacob-bd-gemini-notebook-mcp-cli",
@@ -4843,9 +4843,9 @@ window.USECLIS_DATA = {
       "example": "nlm setup add claude-code",
       "website": "https://github.com/jacob-bd/gemini-notebook-mcp-cli",
       "docs": "https://github.com/jacob-bd/gemini-notebook-mcp-cli/blob/03f7812c243f4d6ff732e2a485e6b9d35540f660/README.md",
-      "stars": 6738,
+      "stars": 6743,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:48.031Z"
+      "checkedAt": "2026-12-16T17:14:33.732Z"
     },
     {
       "slug": "tox-dev-pipdeptree",
@@ -4864,7 +4864,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/tox-dev/pipdeptree/blob/c59bf3c5f2a7fb9d0a0bed924c4adb47e6ad8fb5/README.md",
       "stars": 3042,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:48.838Z"
+      "checkedAt": "2026-12-16T17:14:34.673Z"
     },
     {
       "slug": "openosint-openosint",
@@ -4883,7 +4883,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/OpenOSINT/OpenOSINT/blob/6bfd34b622346983e4bb3410688c0a516cc9397c/README.md",
       "stars": 2098,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:49.378Z"
+      "checkedAt": "2026-12-16T17:14:35.416Z"
     },
     {
       "slug": "rorkai-app-store-connect-cli",
@@ -4900,9 +4900,9 @@ window.USECLIS_DATA = {
       "example": "asc install-skills",
       "website": "https://github.com/rorkai/App-Store-Connect-CLI",
       "docs": "https://github.com/rorkai/App-Store-Connect-CLI/blob/21af85d7d87e364a188bcb9e062522517de4cd6a/README.md",
-      "stars": 8660,
+      "stars": 8666,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:50.068Z"
+      "checkedAt": "2026-12-16T17:14:35.982Z"
     },
     {
       "slug": "q00-ouroboros",
@@ -4919,9 +4919,9 @@ window.USECLIS_DATA = {
       "example": "ooo setup",
       "website": "https://github.com/Q00/ouroboros",
       "docs": "https://github.com/Q00/ouroboros/blob/1c96832803add472b7b1ec6a01d92a266c60cd82/README.md",
-      "stars": 6449,
+      "stars": 6450,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:50.675Z"
+      "checkedAt": "2026-12-16T17:14:36.533Z"
     },
     {
       "slug": "mindmuxai-brain-md",
@@ -4940,7 +4940,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mindmuxai/brain.md/blob/8064f3334cfa465129d42668ba271ef71a53dc71/README.md",
       "stars": 747,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:51.089Z"
+      "checkedAt": "2026-12-16T17:14:37.101Z"
     },
     {
       "slug": "astronomer-astro-cli",
@@ -4959,7 +4959,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/astronomer/astro-cli/blob/25bbf2d1c16a4e01b040738a965177014fc1ff2b/README.md",
       "stars": 466,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:51.836Z"
+      "checkedAt": "2026-12-16T17:14:37.762Z"
     },
     {
       "slug": "wez-atomicparsley",
@@ -4978,7 +4978,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/wez/atomicparsley/blob/1ca825de2b92d0eadf29b2f7d781399796528b7c/README.md",
       "stars": 779,
       "license": "GPL-2.0",
-      "checkedAt": "2026-12-16T02:19:52.089Z"
+      "checkedAt": "2026-12-16T17:14:38.387Z"
     },
     {
       "slug": "letsfg-letsfg",
@@ -4997,7 +4997,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/LetsFG/LetsFG/blob/7023e687c16aa6ecf7e7d9e12b97af09e3626b4c/README.md",
       "stars": 2336,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:52.502Z"
+      "checkedAt": "2026-12-16T17:14:39.151Z"
     },
     {
       "slug": "auriti-labs-geo-optimizer-skill",
@@ -5014,9 +5014,9 @@ window.USECLIS_DATA = {
       "example": "geo audit --url https://yoursite.com",
       "website": "https://github.com/Auriti-Labs/geo-optimizer-skill",
       "docs": "https://github.com/Auriti-Labs/geo-optimizer-skill/blob/463ad7097e8585cb8c9969a03dd12fde78827454/README.md",
-      "stars": 1501,
+      "stars": 1503,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:53.262Z"
+      "checkedAt": "2026-12-16T17:14:39.731Z"
     },
     {
       "slug": "epistates-treemd",
@@ -5033,9 +5033,9 @@ window.USECLIS_DATA = {
       "example": "treemd -l README.md",
       "website": "https://github.com/Epistates/treemd",
       "docs": "https://github.com/Epistates/treemd/blob/adb907df7d7aa94fb8c0c113cd9d33c86eb784d4/README.md",
-      "stars": 753,
+      "stars": 755,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:53.794Z"
+      "checkedAt": "2026-12-16T17:14:40.268Z"
     },
     {
       "slug": "git-bahn-git-graph",
@@ -5052,9 +5052,9 @@ window.USECLIS_DATA = {
       "example": "git-graph --model simple",
       "website": "https://github.com/git-bahn/git-graph",
       "docs": "https://github.com/git-bahn/git-graph/blob/aff556afb1272f12828eb66f47d3ec17c10416e5/README.md",
-      "stars": 1024,
+      "stars": 1026,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:54.190Z"
+      "checkedAt": "2026-12-16T17:14:40.810Z"
     },
     {
       "slug": "kislyuk-yq",
@@ -5073,7 +5073,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kislyuk/yq/blob/ff9fc4b18d0bcbfb7758ff82bf1f36b60020b48a/README.rst",
       "stars": 3009,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:54.655Z"
+      "checkedAt": "2026-12-16T17:14:41.308Z"
     },
     {
       "slug": "rahiel-telegram-send",
@@ -5092,7 +5092,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/rahiel/telegram-send/blob/f5466fc2b8b8b9aaa55dd28fb80b6ae138b578d8/README.md",
       "stars": 1016,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:19:55.088Z"
+      "checkedAt": "2026-12-16T17:14:41.655Z"
     },
     {
       "slug": "cookpete-auto-changelog",
@@ -5111,7 +5111,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/cookpete/auto-changelog/blob/3c33a5b48ee27bc7141c9c7b6471a9f24af6b119/README.md",
       "stars": 1407,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:55.448Z"
+      "checkedAt": "2026-12-16T17:14:42.294Z"
     },
     {
       "slug": "mkb79-audible-cli",
@@ -5130,7 +5130,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mkb79/audible-cli/blob/274539eba80a63ddccb79a9ec4f59b2fe911e232/README.md",
       "stars": 860,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:19:55.767Z"
+      "checkedAt": "2026-12-16T17:14:42.606Z"
     },
     {
       "slug": "acheronfail-repgrep",
@@ -5149,7 +5149,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/acheronfail/repgrep/blob/64d444576a2c15a8c703e5e2bbf11957122498cf/README.md",
       "stars": 551,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:56.134Z"
+      "checkedAt": "2026-12-16T17:14:42.946Z"
     },
     {
       "slug": "geekjourneyx-md2wechat-skill",
@@ -5166,9 +5166,9 @@ window.USECLIS_DATA = {
       "example": "md2wechat inspect article.md --json",
       "website": "https://github.com/geekjourneyx/md2wechat-skill",
       "docs": "https://github.com/geekjourneyx/md2wechat-skill/blob/342cc66b492bd2bcf5039920e3cc52bd44a9bf0e/README.md",
-      "stars": 3846,
+      "stars": 3849,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:56.567Z"
+      "checkedAt": "2026-12-16T17:14:43.248Z"
     },
     {
       "slug": "aws-aws-sam-cli",
@@ -5185,9 +5185,9 @@ window.USECLIS_DATA = {
       "example": "sam init",
       "website": "https://github.com/aws/aws-sam-cli",
       "docs": "https://github.com/aws/aws-sam-cli/blob/5b20d0ec502e167ba37d2f1e8c6aa92c843ede5d/README.md",
-      "stars": 6739,
+      "stars": 6738,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:57.287Z"
+      "checkedAt": "2026-12-16T17:14:44.084Z"
     },
     {
       "slug": "iwe-org-iwe",
@@ -5204,9 +5204,9 @@ window.USECLIS_DATA = {
       "example": "iwe find --fuzzy auth",
       "website": "https://github.com/iwe-org/iwe",
       "docs": "https://github.com/iwe-org/iwe/blob/4fd184731e8a80ca1886cfdfc6eee6d227834068/README.md",
-      "stars": 1884,
+      "stars": 1886,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:19:57.804Z"
+      "checkedAt": "2026-12-16T17:14:44.454Z"
     },
     {
       "slug": "http-party-http-server",
@@ -5225,7 +5225,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/http-party/http-server/blob/0d3b7bb5b6e8a59fd450ae2dca65870009cfcd8b/README.md",
       "stars": 14246,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:58.105Z"
+      "checkedAt": "2026-12-16T17:14:45.108Z"
     },
     {
       "slug": "nikolassv-bartib",
@@ -5244,7 +5244,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/nikolassv/bartib/blob/6b39bc0afb27a4143439604615e645e3050f7d06/README.md",
       "stars": 858,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:19:58.568Z"
+      "checkedAt": "2026-12-16T17:14:45.624Z"
     },
     {
       "slug": "cabal-club-cabal-cli",
@@ -5263,7 +5263,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/cabal-club/cabal-cli/blob/d310fadd1209983f438e5a6b7f93b507c503781e/README.md",
       "stars": 524,
       "license": null,
-      "checkedAt": "2026-12-16T02:19:59.049Z"
+      "checkedAt": "2026-12-16T17:14:45.934Z"
     },
     {
       "slug": "vividvilla-csvtotable",
@@ -5282,7 +5282,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/vividvilla/csvtotable/blob/b523461605af7b8a844c1537371b5d2732945892/README.md",
       "stars": 1193,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:19:59.423Z"
+      "checkedAt": "2026-12-16T17:14:46.408Z"
     },
     {
       "slug": "casey-intermodal",
@@ -5301,7 +5301,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/casey/intermodal/blob/f2dc19537fe389ddf5485fa7a6b7fe14858846fa/README.md",
       "stars": 664,
       "license": "CC0-1.0",
-      "checkedAt": "2026-12-16T02:19:59.739Z"
+      "checkedAt": "2026-12-16T17:14:46.939Z"
     },
     {
       "slug": "motdotla-node-lambda",
@@ -5320,7 +5320,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/motdotla/node-lambda/blob/48b0a35fc779bd0104e5b359f6b4e150d863cee0/README.md",
       "stars": 1350,
       "license": "BSD-2-Clause",
-      "checkedAt": "2026-12-16T02:19:59.994Z"
+      "checkedAt": "2026-12-16T17:14:47.324Z"
     },
     {
       "slug": "alan-turing-institute-clevercsv",
@@ -5339,7 +5339,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/alan-turing-institute/CleverCSV/blob/e80acaa5c324889416a5727ad9929d5b2f8bccb6/README.md",
       "stars": 1344,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:00.910Z"
+      "checkedAt": "2026-12-16T17:14:47.733Z"
     },
     {
       "slug": "rehmatworks-gplaydl",
@@ -5358,7 +5358,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/rehmatworks/gplaydl/blob/7c3d87f20a5f61f6cfa7446683bb4c698bfa2396/readme.md",
       "stars": 720,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:01.264Z"
+      "checkedAt": "2026-12-16T17:14:48.071Z"
     },
     {
       "slug": "nicobailon-surf-cli",
@@ -5377,7 +5377,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/nicobailon/surf-cli/blob/56faa5aec29763de0866e212e5e1fb39a9dd1d79/README.md",
       "stars": 707,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:01.656Z"
+      "checkedAt": "2026-12-16T17:14:48.571Z"
     },
     {
       "slug": "mklement0-fileicon",
@@ -5396,7 +5396,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mklement0/fileicon/blob/361ef41e18fa975a396fb5a8316e78d97a0ee081/README.md",
       "stars": 553,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:01.962Z"
+      "checkedAt": "2026-12-16T17:14:48.867Z"
     },
     {
       "slug": "ruyadorno-ntl",
@@ -5415,7 +5415,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ruyadorno/ntl/blob/7f4126c3a2f6cc77fc36c6e3a93af14122ce22df/README.md",
       "stars": 965,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:02.337Z"
+      "checkedAt": "2026-12-16T17:14:49.299Z"
     },
     {
       "slug": "dat-ecosystem-dat",
@@ -5434,7 +5434,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/dat-ecosystem/dat/blob/14885d660adc01e19c84dc69f2a9ab3990b6584e/README.md",
       "stars": 8214,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:20:02.820Z"
+      "checkedAt": "2026-12-16T17:14:49.795Z"
     },
     {
       "slug": "backblaze-b2-command-line-tool",
@@ -5453,7 +5453,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Backblaze/B2_Command_Line_Tool/blob/87e3e14c1f238b46e554073ac8c8be9511089f0d/README.md",
       "stars": 642,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:03.290Z"
+      "checkedAt": "2026-12-16T17:14:50.302Z"
     },
     {
       "slug": "raphaelmansuy-code2prompt",
@@ -5472,7 +5472,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/raphaelmansuy/code2prompt/blob/1af498e7905b1fc5fdd9ff25156fc64548d5a608/README.md",
       "stars": 885,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:03.694Z"
+      "checkedAt": "2026-12-16T17:14:50.810Z"
     },
     {
       "slug": "parvardegr-sharing",
@@ -5491,7 +5491,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/parvardegr/sharing/blob/e103cc3124227f42ea1e31f138560cbe7c031904/README.md",
       "stars": 1846,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:04.198Z"
+      "checkedAt": "2026-12-16T17:14:51.239Z"
     },
     {
       "slug": "etetoolkit-ete",
@@ -5510,7 +5510,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/etetoolkit/ete/blob/9562dfb6a02795dfda3975be5025f83b8dc884b1/README.md",
       "stars": 888,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:04.648Z"
+      "checkedAt": "2026-12-16T17:14:51.594Z"
     },
     {
       "slug": "automattic-browser-repl",
@@ -5529,7 +5529,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Automattic/browser-repl/blob/df580ef7dac49a8cc74a93342ce877a0f3a65535/Readme.md",
       "stars": 731,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:05.035Z"
+      "checkedAt": "2026-12-16T17:14:52.113Z"
     },
     {
       "slug": "efforg-apkeep",
@@ -5546,9 +5546,9 @@ window.USECLIS_DATA = {
       "example": "apkeep -a com.instagram.android .",
       "website": "https://github.com/EFForg/apkeep",
       "docs": "https://github.com/EFForg/apkeep/blob/0a60a4af03444ae237fa018848623ff9cd8b6119/README.md",
-      "stars": 2289,
+      "stars": 2291,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:05.389Z"
+      "checkedAt": "2026-12-16T17:14:52.461Z"
     },
     {
       "slug": "lavie-runlike",
@@ -5565,9 +5565,9 @@ window.USECLIS_DATA = {
       "example": "runlike YOUR-CONTAINER",
       "website": "https://github.com/lavie/runlike",
       "docs": "https://github.com/lavie/runlike/blob/91e74d35890a2ba831f9d34c9dc8b8135bb95676/README.md",
-      "stars": 2960,
+      "stars": 2961,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:05.853Z"
+      "checkedAt": "2026-12-16T17:14:52.829Z"
     },
     {
       "slug": "seemseam-claude-codex-bridge",
@@ -5586,7 +5586,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/SeemSeam/claude_codex_bridge/blob/20ac0ec58c17375bab2ce3bb75fa2efcc5bd8cf6/README.md",
       "stars": 3651,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:06.294Z"
+      "checkedAt": "2026-12-16T17:14:53.401Z"
     },
     {
       "slug": "ismaelgv-rnr",
@@ -5605,7 +5605,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ismaelgv/rnr/blob/111c425a8110072e7eae08266ac57df0b6f2b664/README.md",
       "stars": 607,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:06.571Z"
+      "checkedAt": "2026-12-16T17:14:53.829Z"
     },
     {
       "slug": "run-llama-semtools",
@@ -5624,7 +5624,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/run-llama/semtools/blob/fe7f6d260fdc0128768fcfea0e8d624d6f304739/README.md",
       "stars": 1894,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:07.435Z"
+      "checkedAt": "2026-12-16T17:14:54.202Z"
     },
     {
       "slug": "fraserxu-electron-pdf",
@@ -5643,7 +5643,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/fraserxu/electron-pdf/blob/77a9ad817fcd7af50473b169680cdec1cbf384f1/README.md",
       "stars": 1292,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:07.892Z"
+      "checkedAt": "2026-12-16T17:14:54.548Z"
     },
     {
       "slug": "chen-zexi-vllm-cli",
@@ -5662,7 +5662,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Chen-zexi/vllm-cli/blob/36356b611f28eea6470557a43e09ace0f4a38533/README.md",
       "stars": 507,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:08.208Z"
+      "checkedAt": "2026-12-16T17:14:55.022Z"
     },
     {
       "slug": "bhouston-mycoder",
@@ -5679,9 +5679,9 @@ window.USECLIS_DATA = {
       "example": "mycoder -i",
       "website": "https://github.com/bhouston/mycoder",
       "docs": "https://github.com/bhouston/mycoder/blob/774e068e5daefab9c18bac898521d238dd12c794/README.md",
-      "stars": 567,
+      "stars": 566,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:08.635Z"
+      "checkedAt": "2026-12-16T17:14:55.564Z"
     },
     {
       "slug": "timvisee-ffsend",
@@ -5700,7 +5700,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/timvisee/ffsend/blob/85aae2f3e83a6c956c1ee7e22b416650e1c04db2/README.md",
       "stars": 7439,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:09.155Z"
+      "checkedAt": "2026-12-16T17:14:55.915Z"
     },
     {
       "slug": "chenhg5-cc-connect",
@@ -5717,9 +5717,9 @@ window.USECLIS_DATA = {
       "example": "cc-connect doctor user-isolation",
       "website": "https://github.com/chenhg5/cc-connect",
       "docs": "https://github.com/chenhg5/cc-connect/blob/757b4df059d537eacb84dd0c955b5e7ede205420/README.md",
-      "stars": 16660,
+      "stars": 16672,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:09.712Z"
+      "checkedAt": "2026-12-16T17:14:56.511Z"
     },
     {
       "slug": "pchalasani-claude-code-tools",
@@ -5736,9 +5736,9 @@ window.USECLIS_DATA = {
       "example": "aichat search \"authentication bug fix\"",
       "website": "https://github.com/pchalasani/claude-code-tools",
       "docs": "https://github.com/pchalasani/claude-code-tools/blob/ee0f3099c05c50141feff2559193c0af1fb81ec7/plugins/aichat/README.md",
-      "stars": 2046,
+      "stars": 2047,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:10.191Z"
+      "checkedAt": "2026-12-16T17:14:56.781Z"
     },
     {
       "slug": "bgreenwell-xleak",
@@ -5757,7 +5757,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/bgreenwell/xleak/blob/ef6560c8e16815e2e74acf3973c0a5958a2c6523/README.md",
       "stars": 1534,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:10.646Z"
+      "checkedAt": "2026-12-16T17:14:57.253Z"
     },
     {
       "slug": "afar1-fieldtheory-cli",
@@ -5776,7 +5776,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/afar1/fieldtheory-cli/blob/542c1167c127a788940731a2ef60493f0f522533/README.md",
       "stars": 2065,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:10.962Z"
+      "checkedAt": "2026-12-16T17:14:57.737Z"
     },
     {
       "slug": "rbardini-resumed",
@@ -5795,7 +5795,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/rbardini/resumed/blob/18d31f04c52f02dd9518b5cf743b4f84e6d75075/README.md",
       "stars": 552,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:11.402Z"
+      "checkedAt": "2026-12-16T17:14:58.042Z"
     },
     {
       "slug": "danburzo-percollate",
@@ -5812,9 +5812,9 @@ window.USECLIS_DATA = {
       "example": "percollate pdf https://example.com -o my-example.pdf",
       "website": "https://github.com/danburzo/percollate",
       "docs": "https://github.com/danburzo/percollate/blob/09932540ae6df6178591a2e5531e1df70ff31c33/README.md",
-      "stars": 4707,
+      "stars": 4706,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:11.831Z"
+      "checkedAt": "2026-12-16T17:14:58.385Z"
     },
     {
       "slug": "pathintegral-institute-mcpm-sh",
@@ -5833,7 +5833,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/pathintegral-institute/mcpm.sh/blob/6a92e54c748766973add4b8c153fcc85738d2d89/README.md",
       "stars": 1033,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:12.443Z"
+      "checkedAt": "2026-12-16T17:14:58.733Z"
     },
     {
       "slug": "vstorm-co-pydantic-deepagents",
@@ -5852,7 +5852,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/vstorm-co/pydantic-deepagents/blob/32b57ba6df24c744537b9b9080394ead6fc02c10/README.md",
       "stars": 1140,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:12.828Z"
+      "checkedAt": "2026-12-16T17:14:59.270Z"
     },
     {
       "slug": "zhengqbbb-cz-git",
@@ -5871,7 +5871,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Zhengqbbb/cz-git/blob/da546923ce5b5ae19c0456c40d3ac708ea60d193/packages/cli/README.md",
       "stars": 1546,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:13.079Z"
+      "checkedAt": "2026-12-16T17:14:59.756Z"
     },
     {
       "slug": "trentm-json",
@@ -5890,7 +5890,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/trentm/json/blob/a8baa02b5d6fc5f0c16521372ee89674a4706d82/README.md",
       "stars": 1562,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:13.558Z"
+      "checkedAt": "2026-12-16T17:15:00.032Z"
     },
     {
       "slug": "abhixdd-ghgrab",
@@ -5907,9 +5907,9 @@ window.USECLIS_DATA = {
       "example": "ghgrab https://github.com/rust-lang/rust",
       "website": "https://github.com/abhixdd/ghgrab",
       "docs": "https://github.com/abhixdd/ghgrab/blob/bd8b4337025d79cd3220768fdde79d1132edf4c0/README.md",
-      "stars": 1647,
+      "stars": 1648,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:14.111Z"
+      "checkedAt": "2026-12-16T17:15:00.348Z"
     },
     {
       "slug": "bgreenwell-doxx",
@@ -5928,7 +5928,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/bgreenwell/doxx/blob/062819a10f423f2b2ce52be6d264e9069b1b9a40/README.md",
       "stars": 3802,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:14.503Z"
+      "checkedAt": "2026-12-16T17:15:00.714Z"
     },
     {
       "slug": "jakepartusch-serverlessui",
@@ -5947,7 +5947,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/JakePartusch/serverlessui/blob/c28e57a72e4428af50dc42997f47a90f5f0dffb7/README.md",
       "stars": 550,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:14.775Z"
+      "checkedAt": "2026-12-16T17:15:01.073Z"
     },
     {
       "slug": "jeremyfa-yaml-js",
@@ -5966,7 +5966,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jeremyfa/yaml.js/blob/efe8ce18704ae43383e4177aa7de1a2619bd4e67/README.md",
       "stars": 880,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:15.231Z"
+      "checkedAt": "2026-12-16T17:15:01.387Z"
     },
     {
       "slug": "kerma-defaultbrowser",
@@ -5985,7 +5985,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kerma/defaultbrowser/blob/ad812c4e678a1e1f04cc44b8ab6d1ed5b8733359/README.md",
       "stars": 365,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:15.742Z"
+      "checkedAt": "2026-12-16T17:15:01.934Z"
     },
     {
       "slug": "vshulcz-deja-vu",
@@ -6002,9 +6002,9 @@ window.USECLIS_DATA = {
       "example": "deja embed",
       "website": "https://github.com/vshulcz/deja-vu",
       "docs": "https://github.com/vshulcz/deja-vu/blob/20d163819ff2f3cde395c94ace23438c961b57b7/README.md",
-      "stars": 1916,
+      "stars": 1927,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:16.212Z"
+      "checkedAt": "2026-12-16T17:15:02.765Z"
     },
     {
       "slug": "jnsahaj-lumen",
@@ -6023,7 +6023,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jnsahaj/lumen/blob/f60038908c66ef25be09d52c76334570fcfb67d0/README.md",
       "stars": 2945,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:16.516Z"
+      "checkedAt": "2026-12-16T17:15:03.139Z"
     },
     {
       "slug": "paulilaaso-lue",
@@ -6042,7 +6042,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/paulilaaso/lue/blob/e7948addadf3e089b97b460e6262074ce8597bf3/README.md",
       "stars": 828,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:16.927Z"
+      "checkedAt": "2026-12-16T17:15:03.538Z"
     },
     {
       "slug": "amir20-dtop",
@@ -6059,9 +6059,9 @@ window.USECLIS_DATA = {
       "example": "dtop --icons nerd",
       "website": "https://github.com/amir20/dtop",
       "docs": "https://github.com/amir20/dtop/blob/1861b18996cdc4daaacb835d097ece8c3456b5cb/README.md",
-      "stars": 1520,
+      "stars": 1521,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:17.436Z"
+      "checkedAt": "2026-12-16T17:15:04.160Z"
     },
     {
       "slug": "massgen-massgen",
@@ -6080,7 +6080,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/massgen/MassGen/blob/007bd8579298d7dc3ff2a43c378e27a284902f22/README.md",
       "stars": 1167,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:17.790Z"
+      "checkedAt": "2026-12-16T17:15:04.720Z"
     },
     {
       "slug": "elio-fm-elio",
@@ -6097,9 +6097,9 @@ window.USECLIS_DATA = {
       "example": "elio shell install",
       "website": "https://github.com/elio-fm/elio",
       "docs": "https://github.com/elio-fm/elio/blob/ff9e89b5ca2bbe1de40d76b7f2e819565cb21181/README.md",
-      "stars": 936,
+      "stars": 937,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:18.168Z"
+      "checkedAt": "2026-12-16T17:15:05.444Z"
     },
     {
       "slug": "sheeki03-tirith",
@@ -6118,7 +6118,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sheeki03/tirith/blob/9bfc275ee6296a32881ca41df924060335b7c8e6/README.md",
       "stars": 2793,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:20:18.729Z"
+      "checkedAt": "2026-12-16T17:15:06.407Z"
     },
     {
       "slug": "fujibee-agmsg",
@@ -6137,7 +6137,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/fujibee/agmsg/blob/a9866620043136a133b9c9ebb0570ce05a035413/README.md",
       "stars": 1628,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:19.353Z"
+      "checkedAt": "2026-12-16T17:15:07.343Z"
     },
     {
       "slug": "taverntesting-tavern",
@@ -6156,7 +6156,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/taverntesting/tavern/blob/b9c6d89c466e1d8065d6ed6f01a9cd3960d9aa68/README.md",
       "stars": 1169,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:19.910Z"
+      "checkedAt": "2026-12-16T17:15:07.718Z"
     },
     {
       "slug": "ezyang-ghstack",
@@ -6175,7 +6175,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ezyang/ghstack/blob/f6e21c56531026a58024cf32eadcbc5c06d1c006/README.md",
       "stars": 1019,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:20.314Z"
+      "checkedAt": "2026-12-16T17:15:08.197Z"
     },
     {
       "slug": "cranot-roam-code",
@@ -6194,7 +6194,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Cranot/roam-code/blob/09cdcb6f19ce5fab1a947d1b32e42d1dfbb5395b/README.md",
       "stars": 518,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:20.636Z"
+      "checkedAt": "2026-12-16T17:15:08.836Z"
     },
     {
       "slug": "ozeranskii-httptap",
@@ -6213,7 +6213,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ozeranskii/httptap/blob/afd0ce726d3cf190fd90c4b58d01885ca94ad5a9/README.md",
       "stars": 854,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:20.930Z"
+      "checkedAt": "2026-12-16T17:15:09.333Z"
     },
     {
       "slug": "grafana-gcx",
@@ -6230,9 +6230,9 @@ window.USECLIS_DATA = {
       "example": "gcx metrics query -d grafanacloud-usage 'grafanacloud_org_metrics_billable_series'  --since 24h  --step 1h",
       "website": "https://github.com/grafana/gcx",
       "docs": "https://github.com/grafana/gcx/blob/5e10fc84a699a1c17518203c5665f71d2fe8c6a7/README.md",
-      "stars": 868,
+      "stars": 869,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:21.611Z"
+      "checkedAt": "2026-12-16T17:15:10.273Z"
     },
     {
       "slug": "skardyy-mcat",
@@ -6249,9 +6249,9 @@ window.USECLIS_DATA = {
       "example": "mcat file.docx file.pdf -o inline",
       "website": "https://github.com/Skardyy/mcat",
       "docs": "https://github.com/Skardyy/mcat/blob/3cdf3e50a71e4cafcb04a7e7538355bf4304a276/README.md",
-      "stars": 1508,
+      "stars": 1511,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:21.931Z"
+      "checkedAt": "2026-12-16T17:15:10.621Z"
     },
     {
       "slug": "unhappychoice-gitlogue",
@@ -6270,7 +6270,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/unhappychoice/gitlogue/blob/db2df596e2dd83b219c3378920460896f30cdb15/README.md",
       "stars": 5307,
       "license": "ISC",
-      "checkedAt": "2026-12-16T02:20:22.635Z"
+      "checkedAt": "2026-12-16T17:15:11.216Z"
     },
     {
       "slug": "ivanmurzak-unity-mcp",
@@ -6287,9 +6287,9 @@ window.USECLIS_DATA = {
       "example": "unity-mcp-cli install-plugin ./MyUnityProject",
       "website": "https://github.com/IvanMurzak/Unity-MCP",
       "docs": "https://github.com/IvanMurzak/Unity-MCP/blob/39a4bb329285523428813cc0a1e79eb8945f6f1f/README.md",
-      "stars": 4854,
+      "stars": 4857,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:23.434Z"
+      "checkedAt": "2026-12-16T17:15:11.798Z"
     },
     {
       "slug": "gitguardian-ggshield",
@@ -6308,7 +6308,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/GitGuardian/ggshield/blob/6f310346304be713f9afa49529f42918d10846c7/README.md",
       "stars": 2032,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:23.940Z"
+      "checkedAt": "2026-12-16T17:15:12.413Z"
     },
     {
       "slug": "gitui-org-gitui",
@@ -6325,9 +6325,9 @@ window.USECLIS_DATA = {
       "example": "gitui -l",
       "website": "https://github.com/gitui-org/gitui",
       "docs": "https://github.com/gitui-org/gitui/blob/2fa693cb6ed431b21ebc300dd02e83c2476699ce/README.md",
-      "stars": 22723,
+      "stars": 22722,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:24.401Z"
+      "checkedAt": "2026-12-16T17:15:12.914Z"
     },
     {
       "slug": "tconbeer-harlequin",
@@ -6344,9 +6344,9 @@ window.USECLIS_DATA = {
       "example": "harlequin \"path/to/duck.db\" \"another_duck.db\"",
       "website": "https://github.com/tconbeer/harlequin",
       "docs": "https://github.com/tconbeer/harlequin/blob/590e16aaada1accfef7fa1e2fbf9f41c130ad4ab/README.md",
-      "stars": 6566,
+      "stars": 6568,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:24.775Z"
+      "checkedAt": "2026-12-16T17:15:13.341Z"
     },
     {
       "slug": "derailed-k9s",
@@ -6363,9 +6363,9 @@ window.USECLIS_DATA = {
       "example": "k9s info",
       "website": "https://github.com/derailed/k9s",
       "docs": "https://github.com/derailed/k9s/blob/bb55b2ab513c5bdae3028c66ec9a01b523aeb08e/README.md",
-      "stars": 35236,
+      "stars": 35245,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:25.248Z"
+      "checkedAt": "2026-12-16T17:15:13.700Z"
     },
     {
       "slug": "kenn-io-kata",
@@ -6382,9 +6382,9 @@ window.USECLIS_DATA = {
       "example": "kata quickstart --format contract",
       "website": "https://github.com/kenn-io/kata",
       "docs": "https://github.com/kenn-io/kata/blob/ee97ebab58bea84cee0063092569b9968da88bac/README.md",
-      "stars": 561,
+      "stars": 564,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:25.753Z"
+      "checkedAt": "2026-12-16T17:15:14.524Z"
     },
     {
       "slug": "keeper-security-commander",
@@ -6403,7 +6403,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Keeper-Security/Commander/blob/faef1b3c9771619e6ed0e7558fc5d98679c95a7c/README.md",
       "stars": 263,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:26.385Z"
+      "checkedAt": "2026-12-16T17:15:15.331Z"
     },
     {
       "slug": "ipfs-kubo",
@@ -6422,7 +6422,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ipfs/kubo/blob/dcde4a4c38c58aad5942e579cbec5ac963fbfea6/README.md",
       "stars": 17206,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:26.862Z"
+      "checkedAt": "2026-12-16T17:15:15.816Z"
     },
     {
       "slug": "gokcehan-lf",
@@ -6439,9 +6439,9 @@ window.USECLIS_DATA = {
       "example": "lf -help",
       "website": "https://github.com/gokcehan/lf",
       "docs": "https://github.com/gokcehan/lf/blob/9ecf9ac6600764a478f8d0f7971e0f5c348773be/README.md",
-      "stars": 9629,
+      "stars": 9630,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:27.313Z"
+      "checkedAt": "2026-12-16T17:15:16.324Z"
     },
     {
       "slug": "janosmiko-lfk",
@@ -6460,7 +6460,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/janosmiko/lfk/blob/9b9ef71b87c230baf248f10b755c7696124fef8b/README.md",
       "stars": 955,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:27.922Z"
+      "checkedAt": "2026-12-16T17:15:16.692Z"
     },
     {
       "slug": "mistralai-mistral-vibe",
@@ -6477,9 +6477,9 @@ window.USECLIS_DATA = {
       "example": "vibe --agent plan",
       "website": "https://github.com/mistralai/mistral-vibe",
       "docs": "https://github.com/mistralai/mistral-vibe/blob/d4b3223bbd74f83cbc08da4b9c3776c8ad196955/README.md",
-      "stars": 5637,
+      "stars": 5639,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:28.530Z"
+      "checkedAt": "2026-12-16T17:15:17.247Z"
     },
     {
       "slug": "google-oauth2l",
@@ -6498,7 +6498,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/google/oauth2l/blob/fca8a31aed945c1f4275fe82bceb08a0a6e05dcc/README.md",
       "stars": 746,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:28.946Z"
+      "checkedAt": "2026-12-16T17:15:17.716Z"
     },
     {
       "slug": "planetscale-cli",
@@ -6517,7 +6517,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/planetscale/cli/blob/1ce2d69f74a829010de40e67a43e4b07471bbeb2/README.md",
       "stars": 676,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:29.435Z"
+      "checkedAt": "2026-12-16T17:15:18.169Z"
     },
     {
       "slug": "achristmascarl-rainfrog",
@@ -6534,9 +6534,9 @@ window.USECLIS_DATA = {
       "example": "rainfrog --url sqlite:///rainfrog.sqlite3",
       "website": "https://github.com/achristmascarl/rainfrog",
       "docs": "https://github.com/achristmascarl/rainfrog/blob/d8b0c8d08e6473415bcab8171159a25049be699c/README.md",
-      "stars": 5439,
+      "stars": 5440,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:29.759Z"
+      "checkedAt": "2026-12-16T17:15:18.606Z"
     },
     {
       "slug": "asamk-signal-cli",
@@ -6553,9 +6553,9 @@ window.USECLIS_DATA = {
       "example": "signal-cli -a ACCOUNT register --voice",
       "website": "https://github.com/AsamK/signal-cli",
       "docs": "https://github.com/AsamK/signal-cli/blob/a255a7fecfe80452fde83c1709086fcbf900716a/README.md",
-      "stars": 5100,
+      "stars": 5099,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:30.215Z"
+      "checkedAt": "2026-12-16T17:15:19.356Z"
     },
     {
       "slug": "microsoft-go-sqlcmd",
@@ -6574,7 +6574,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/microsoft/go-sqlcmd/blob/b359e41049c45e9533fee320e37764096febc3c4/README.md",
       "stars": 622,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:30.719Z"
+      "checkedAt": "2026-12-16T17:15:19.893Z"
     },
     {
       "slug": "max-sixty-worktrunk",
@@ -6591,9 +6591,9 @@ window.USECLIS_DATA = {
       "example": "wt switch --create feature-auth",
       "website": "https://github.com/max-sixty/worktrunk",
       "docs": "https://github.com/max-sixty/worktrunk/blob/acf50b72589f09cba1d2af3cd507d5963ddbf584/README.md",
-      "stars": 13043,
+      "stars": 13052,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:31.261Z"
+      "checkedAt": "2026-12-16T17:15:20.414Z"
     },
     {
       "slug": "ldomaradzki-xcsift",
@@ -6612,7 +6612,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ldomaradzki/xcsift/blob/f9f1228bab78c99c16b1800e12208e7e57c875cb/README.md",
       "stars": 536,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:31.581Z"
+      "checkedAt": "2026-12-16T17:15:20.772Z"
     },
     {
       "slug": "unlinearity-cli-wechat-bridge",
@@ -6629,9 +6629,9 @@ window.USECLIS_DATA = {
       "example": "wechat-codex --timeout-ms 30000",
       "website": "https://github.com/UNLINEARITY/CLI-WeChat-Bridge",
       "docs": "https://github.com/UNLINEARITY/CLI-WeChat-Bridge/blob/abc1bec9e2710be7c712d24894d5c9c2e64f03c8/README.md",
-      "stars": 587,
+      "stars": 588,
       "license": "AGPL-3.0",
-      "checkedAt": "2026-12-16T02:20:32.107Z"
+      "checkedAt": "2026-12-16T17:15:21.113Z"
     },
     {
       "slug": "nostacks-ekphos",
@@ -6650,7 +6650,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/nostacks/ekphos/blob/6520fc0fcd9be8b3200af2c3b11086d54ac6b596/README.md",
       "stars": 1081,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:32.371Z"
+      "checkedAt": "2026-12-16T17:15:21.541Z"
     },
     {
       "slug": "alexpovel-srgn",
@@ -6669,7 +6669,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/alexpovel/srgn/blob/8574ea123ceef25fdbd77245dbbb2986761b6252/README.md",
       "stars": 916,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:32.814Z"
+      "checkedAt": "2026-12-16T17:15:22.038Z"
     },
     {
       "slug": "libimobiledevice-libirecovery",
@@ -6688,7 +6688,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/libimobiledevice/libirecovery/blob/93c117c29b1f6669bc4ceca8b84e1df06449fe33/README.md",
       "stars": 671,
       "license": "LGPL-2.1",
-      "checkedAt": "2026-12-16T02:20:33.254Z"
+      "checkedAt": "2026-12-16T17:15:22.418Z"
     },
     {
       "slug": "orhun-halp",
@@ -6707,7 +6707,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/orhun/halp/blob/80797eaa0706f6fdfcf5d2905bba52961ebda738/README.md",
       "stars": 769,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:33.796Z"
+      "checkedAt": "2026-12-16T17:15:23.067Z"
     },
     {
       "slug": "flatkey-ai-flatkey-cli",
@@ -6726,7 +6726,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/flatkey-ai/flatkey-cli/blob/c3d94ea3c3879c650c9ed8f95e038948010ba649/README.md",
       "stars": 800,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:34.108Z"
+      "checkedAt": "2026-12-16T17:15:23.424Z"
     },
     {
       "slug": "hukkin-mdformat",
@@ -6745,7 +6745,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/hukkin/mdformat/blob/56b24ef0c6cfdab501844925971204f858185547/README.md",
       "stars": 837,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:34.599Z"
+      "checkedAt": "2026-12-16T17:15:23.937Z"
     },
     {
       "slug": "eyeblech-cinecli",
@@ -6764,7 +6764,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/eyeblech/cinecli/blob/1a812e42785eb9f58224f0cc7d8c58fc4b395739/README.md",
       "stars": 783,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:35.054Z"
+      "checkedAt": "2026-12-16T17:15:24.576Z"
     },
     {
       "slug": "libimobiledevice-libplist",
@@ -6783,7 +6783,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/libimobiledevice/libplist/blob/32428abacb909988e8e960a8845a6430b17b6a60/README.md",
       "stars": 647,
       "license": "LGPL-2.1",
-      "checkedAt": "2026-12-16T02:20:35.479Z"
+      "checkedAt": "2026-12-16T17:15:25.018Z"
     },
     {
       "slug": "lightonai-next-plaid",
@@ -6802,7 +6802,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/lightonai/next-plaid/blob/00e26aae0006b322727db277672211d9a0e3ccec/README.md",
       "stars": 632,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:35.743Z"
+      "checkedAt": "2026-12-16T17:15:25.351Z"
     },
     {
       "slug": "ihabunek-twitch-dl",
@@ -6821,7 +6821,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ihabunek/twitch-dl/blob/a8232c6dae5795d52ce4646099fcd3ec03976cda/README.md",
       "stars": 759,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:36.237Z"
+      "checkedAt": "2026-12-16T17:15:25.683Z"
     },
     {
       "slug": "trebornamor-tradingview-machine-learning-gui",
@@ -6840,7 +6840,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/TreborNamor/TradingView-Machine-Learning-GUI/blob/04439529bab93a2b82a6777d3d0e6d28ffc1b19c/README.md",
       "stars": 1031,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:36.936Z"
+      "checkedAt": "2026-12-16T17:15:26.214Z"
     },
     {
       "slug": "supercilex-fuc",
@@ -6859,7 +6859,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/SUPERCILEX/fuc/blob/789ac5dbc11fb5b5df4844274d9e9b7f15536798/cpz/README.md",
       "stars": 539,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:37.439Z"
+      "checkedAt": "2026-12-16T17:15:26.799Z"
     },
     {
       "slug": "mattrobenolt-jinja2-cli",
@@ -6878,7 +6878,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mattrobenolt/jinja2-cli/blob/de1ec69e451f411effe16898e61c7effc4af4529/README.md",
       "stars": 615,
       "license": "BSD-2-Clause",
-      "checkedAt": "2026-12-16T02:20:37.792Z"
+      "checkedAt": "2026-12-16T17:15:27.235Z"
     },
     {
       "slug": "westpoint-io-lazyrsync",
@@ -6897,7 +6897,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/westpoint-io/lazyrsync/blob/e30d96b4c7d167b6db535931db2230afd619aa93/README.md",
       "stars": 1018,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:38.161Z"
+      "checkedAt": "2026-12-16T17:15:27.601Z"
     },
     {
       "slug": "home-assistant-ecosystem-home-assistant-cli",
@@ -6916,7 +6916,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/home-assistant-ecosystem/home-assistant-cli/blob/6174dd8de76ccd034576ba73e295d354a96fd12d/README.rst",
       "stars": 607,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:38.668Z"
+      "checkedAt": "2026-12-16T17:15:27.979Z"
     },
     {
       "slug": "burntsushi-bttf",
@@ -6935,7 +6935,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/BurntSushi/bttf/blob/fa8b5433f5a4d879d5cd3165d460533f91ecd667/README.md",
       "stars": 783,
       "license": "Unlicense",
-      "checkedAt": "2026-12-16T02:20:38.947Z"
+      "checkedAt": "2026-12-16T17:15:28.273Z"
     },
     {
       "slug": "remarshal-project-remarshal",
@@ -6954,7 +6954,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/remarshal-project/remarshal/blob/2300f5dfc39411020c86ade0d202aaea2897ccf0/README.md",
       "stars": 554,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:39.290Z"
+      "checkedAt": "2026-12-16T17:15:28.626Z"
     },
     {
       "slug": "brocode-fw",
@@ -6973,7 +6973,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/brocode/fw/blob/0623107be9590251dc89c71d167bf20292cb339e/doc/usage.md",
       "stars": 565,
       "license": "WTFPL",
-      "checkedAt": "2026-12-16T02:20:39.603Z"
+      "checkedAt": "2026-12-16T17:15:28.968Z"
     },
     {
       "slug": "codesnap-rs-codesnap",
@@ -6992,7 +6992,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/codesnap-rs/codesnap/blob/3f6282fe16601125b72e07d7de5270bd8690a37b/README.md",
       "stars": 578,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:39.869Z"
+      "checkedAt": "2026-12-16T17:15:29.324Z"
     },
     {
       "slug": "esubaalew-run",
@@ -7011,7 +7011,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Esubaalew/run/blob/78210629399e1a0d26488cd5b0df39ff669f9799/README.md",
       "stars": 936,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:40.267Z"
+      "checkedAt": "2026-12-16T17:15:29.915Z"
     },
     {
       "slug": "oskvr37-tiddl",
@@ -7030,7 +7030,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/oskvr37/tiddl/blob/f5c8e9658032d79be61ea1c0a5a782fe310d8546/README.md",
       "stars": 745,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:40.680Z"
+      "checkedAt": "2026-12-16T17:15:30.407Z"
     },
     {
       "slug": "1jehuang-mermaid-rs-renderer",
@@ -7047,9 +7047,9 @@ window.USECLIS_DATA = {
       "example": "mermaid-rs-renderer = \"0.3.1\"",
       "website": "https://github.com/1jehuang/mermaid-rs-renderer",
       "docs": "https://github.com/1jehuang/mermaid-rs-renderer/blob/3726ccbffe0e8032361eb9668694b24f77858060/README.md",
-      "stars": 1846,
+      "stars": 1848,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:41.068Z"
+      "checkedAt": "2026-12-16T17:15:30.940Z"
     },
     {
       "slug": "apconw-aix-db",
@@ -7068,7 +7068,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/apconw/Aix-DB/blob/27aab1ecc2e28f482be6a2f6069a12c44acbebb6/README.md",
       "stars": 2274,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:41.518Z"
+      "checkedAt": "2026-12-16T17:15:31.361Z"
     },
     {
       "slug": "kalil0321-reverse-api-engineer",
@@ -7085,9 +7085,9 @@ window.USECLIS_DATA = {
       "example": "reverse-api-engineer list --json",
       "website": "https://github.com/kalil0321/reverse-api-engineer",
       "docs": "https://github.com/kalil0321/reverse-api-engineer/blob/83308ef3103a4d8d7aa11bb8de7f2cf05ed256d8/README.md",
-      "stars": 5607,
+      "stars": 5722,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:42.176Z"
+      "checkedAt": "2026-12-16T17:15:31.703Z"
     },
     {
       "slug": "chaqchase-lla",
@@ -7106,7 +7106,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/chaqchase/lla/blob/d8c8c7775bd7692e6488fc47fbc6be4759785372/README.md",
       "stars": 1237,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:42.625Z"
+      "checkedAt": "2026-12-16T17:15:32.044Z"
     },
     {
       "slug": "webtorrent-webtorrent-cli",
@@ -7125,7 +7125,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/webtorrent/webtorrent-cli/blob/9f28def6ec0d62e8a0f061c8d31ad1b46cd71c5c/README.md",
       "stars": 1397,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:42.907Z"
+      "checkedAt": "2026-12-16T17:15:32.512Z"
     },
     {
       "slug": "mike-engel-jwt-cli",
@@ -7144,7 +7144,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mike-engel/jwt-cli/blob/6b203a2fc73b09ab50159c2be64939fe76422b6c/README.md",
       "stars": 1522,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:43.293Z"
+      "checkedAt": "2026-12-16T17:15:32.955Z"
     },
     {
       "slug": "helvesec-rmux",
@@ -7163,7 +7163,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Helvesec/rmux/blob/1f4571e74f36be0c033c6294d1616c7d3a6fbda1/README.md",
       "stars": 2725,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:43.728Z"
+      "checkedAt": "2026-12-16T17:15:33.264Z"
     },
     {
       "slug": "wbopan-moffee",
@@ -7180,9 +7180,9 @@ window.USECLIS_DATA = {
       "example": "moffee automatically breaks pages and chooses titles based on context.",
       "website": "https://github.com/wbopan/moffee",
       "docs": "https://github.com/wbopan/moffee/blob/0dbc4e691e9dc455262fdab00a5563b890b7046f/README.md",
-      "stars": 1327,
+      "stars": 1328,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:44.337Z"
+      "checkedAt": "2026-12-16T17:15:33.869Z"
     },
     {
       "slug": "code-with-beto-snapai",
@@ -7201,7 +7201,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Code-with-Beto/snapai/blob/a60d5393287cbf46794507e6ee0ff54d689d5976/README.md",
       "stars": 1957,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:44.795Z"
+      "checkedAt": "2026-12-16T17:15:34.529Z"
     },
     {
       "slug": "plopjs-plop",
@@ -7218,9 +7218,9 @@ window.USECLIS_DATA = {
       "example": "plop component \"my component\" react",
       "website": "https://github.com/plopjs/plop",
       "docs": "https://github.com/plopjs/plop/blob/0c90e7ef93ffa5f40b10fe8f53d3cc23adee5a8e/README.md",
-      "stars": 7688,
+      "stars": 7689,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:45.266Z"
+      "checkedAt": "2026-12-16T17:15:35.074Z"
     },
     {
       "slug": "hatoo-oha",
@@ -7237,9 +7237,9 @@ window.USECLIS_DATA = {
       "example": "oha -n 10 --burst-delay 2s --burst-rate 4",
       "website": "https://github.com/hatoo/oha",
       "docs": "https://github.com/hatoo/oha/blob/0d6d370ed37108385d79a4ce34c0b8a8d7c9b6fe/README.md",
-      "stars": 10813,
+      "stars": 10816,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:46.030Z"
+      "checkedAt": "2026-12-16T17:15:35.610Z"
     },
     {
       "slug": "sindresorhus-np",
@@ -7258,7 +7258,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sindresorhus/np/blob/591e003bfc57371cfb8236694e8d784ae5d6fe5f/readme.md",
       "stars": 7711,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:46.380Z"
+      "checkedAt": "2026-12-16T17:15:36.059Z"
     },
     {
       "slug": "sloria-doitlive",
@@ -7277,7 +7277,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sloria/doitlive/blob/168333b454bc4bf95c1a9f0e4c3aa3f07c1768d1/README.rst",
       "stars": 3576,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:46.701Z"
+      "checkedAt": "2026-12-16T17:15:36.407Z"
     },
     {
       "slug": "xampprocky-tokei",
@@ -7294,9 +7294,9 @@ window.USECLIS_DATA = {
       "example": "tokei ./foo",
       "website": "https://github.com/XAMPPRocky/tokei",
       "docs": "https://github.com/XAMPPRocky/tokei/blob/c14f744716272fadeb27a74443cdffa0af35f82f/README.md",
-      "stars": 15221,
+      "stars": 15222,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:47.115Z"
+      "checkedAt": "2026-12-16T17:15:36.928Z"
     },
     {
       "slug": "ducaale-xh",
@@ -7315,7 +7315,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ducaale/xh/blob/2404aceecc08b0b2d100fedc96f57745cd5904dc/README.md",
       "stars": 8315,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:47.661Z"
+      "checkedAt": "2026-12-16T17:15:37.597Z"
     },
     {
       "slug": "jhspetersson-fselect",
@@ -7334,7 +7334,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jhspetersson/fselect/blob/e5919213058e239eb3dfa36bfbe1e70d56d3341c/docs/usage.md",
       "stars": 4485,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:48.125Z"
+      "checkedAt": "2026-12-16T17:15:38.013Z"
     },
     {
       "slug": "kuberwastaken-claurst",
@@ -7351,9 +7351,9 @@ window.USECLIS_DATA = {
       "example": "claurst -p \"explain this codebase\"",
       "website": "https://github.com/Kuberwastaken/claurst",
       "docs": "https://github.com/Kuberwastaken/claurst/blob/b0637c97ec34144387cbf2f74f65df6d16a6cef1/README.md",
-      "stars": 10370,
+      "stars": 10371,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:48.739Z"
+      "checkedAt": "2026-12-16T17:15:38.563Z"
     },
     {
       "slug": "pycqa-isort",
@@ -7372,7 +7372,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/PyCQA/isort/blob/131f4adcd5582bfc53928ab0d740eceb8b506b6c/README.md",
       "stars": 6966,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:49.165Z"
+      "checkedAt": "2026-12-16T17:15:38.917Z"
     },
     {
       "slug": "svg-svgo",
@@ -7389,9 +7389,9 @@ window.USECLIS_DATA = {
       "example": "svgo one.svg two.svg -o one.min.svg two.min.svg",
       "website": "https://github.com/svg/svgo",
       "docs": "https://github.com/svg/svgo/blob/e4cb29bebcc9820ac979dfc05106b512cc5de986/README.md",
-      "stars": 22876,
+      "stars": 22878,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:49.464Z"
+      "checkedAt": "2026-12-16T17:15:39.290Z"
     },
     {
       "slug": "str4d-rage",
@@ -7408,9 +7408,9 @@ window.USECLIS_DATA = {
       "example": "rage -p -o example.png.age example.png",
       "website": "https://github.com/str4d/rage",
       "docs": "https://github.com/str4d/rage/blob/b5b68c4f4f7ea5c368bc060f6fe0237549c3a13f/README.md",
-      "stars": 3797,
+      "stars": 3799,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:50.110Z"
+      "checkedAt": "2026-12-16T17:15:39.882Z"
     },
     {
       "slug": "google-zx",
@@ -7427,9 +7427,9 @@ window.USECLIS_DATA = {
       "example": "zx ./script.mjs",
       "website": "https://github.com/google/zx",
       "docs": "https://github.com/google/zx/blob/65fc542d88baac578967e22bea28cb610976578c/docs/getting-started.md",
-      "stars": 45892,
+      "stars": 45893,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:50.500Z"
+      "checkedAt": "2026-12-16T17:15:40.364Z"
     },
     {
       "slug": "vi-websocat",
@@ -7446,9 +7446,9 @@ window.USECLIS_DATA = {
       "example": "websocat ws://ws.vi-server.org/mirror",
       "website": "https://github.com/vi/websocat",
       "docs": "https://github.com/vi/websocat/blob/3a3574cd2f5d17857d87f3982e72c3ede159dde0/README.md",
-      "stars": 8776,
+      "stars": 8777,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:51.012Z"
+      "checkedAt": "2026-12-16T17:15:40.667Z"
     },
     {
       "slug": "veirt-weathr",
@@ -7465,9 +7465,9 @@ window.USECLIS_DATA = {
       "example": "weathr --simulate rain",
       "website": "https://github.com/Veirt/weathr",
       "docs": "https://github.com/Veirt/weathr/blob/7d403a0c4039aca37ff4609ffe613e39552307f2/README.md",
-      "stars": 3111,
+      "stars": 3112,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:51.374Z"
+      "checkedAt": "2026-12-16T17:15:41.020Z"
     },
     {
       "slug": "conventional-changelog-standard-version",
@@ -7486,7 +7486,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/conventional-changelog/standard-version/blob/d70752c463991d34fa192e0332d7e4efacad78ba/README.md",
       "stars": 7984,
       "license": "ISC",
-      "checkedAt": "2026-12-16T02:20:51.668Z"
+      "checkedAt": "2026-12-16T17:15:41.366Z"
     },
     {
       "slug": "robinmoisson-staticrypt",
@@ -7505,7 +7505,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/robinmoisson/staticrypt/blob/3594426d316af37dcd94f3e0ffb0c9cd6c3c5d9f/README.md",
       "stars": 8084,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:52.130Z"
+      "checkedAt": "2026-12-16T17:15:41.775Z"
     },
     {
       "slug": "campfirein-byterover-cli",
@@ -7524,7 +7524,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/campfirein/byterover-cli/blob/1052ac1a5dd0fde4da8693d4712064f7876c269c/README.md",
       "stars": 4944,
       "license": null,
-      "checkedAt": "2026-12-16T02:20:52.507Z"
+      "checkedAt": "2026-12-16T17:15:42.193Z"
     },
     {
       "slug": "sharkdp-vivid",
@@ -7543,7 +7543,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sharkdp/vivid/blob/cdadaeeda1366ce1979a94192220748e248cde00/README.md",
       "stars": 2296,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:52.822Z"
+      "checkedAt": "2026-12-16T17:15:42.543Z"
     },
     {
       "slug": "pvolok-dekit",
@@ -7560,9 +7560,9 @@ window.USECLIS_DATA = {
       "example": "dekit mprocs ...",
       "website": "https://github.com/pvolok/dekit",
       "docs": "https://github.com/pvolok/dekit/blob/775ac72a1b65f3201f08bb6ac567462df7069a47/README.md",
-      "stars": 2852,
+      "stars": 2853,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:53.147Z"
+      "checkedAt": "2026-12-16T17:15:42.875Z"
     },
     {
       "slug": "whyisdifficult-jiratui",
@@ -7581,7 +7581,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/whyisdifficult/jiratui/blob/de1edf1988e666df778e623efa9d9799cd5863a1/README.md",
       "stars": 1737,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:53.712Z"
+      "checkedAt": "2026-12-16T17:15:43.395Z"
     },
     {
       "slug": "maxcurzi-tplay",
@@ -7598,9 +7598,9 @@ window.USECLIS_DATA = {
       "example": "tplay ./image.png",
       "website": "https://github.com/maxcurzi/tplay",
       "docs": "https://github.com/maxcurzi/tplay/blob/c62dca0da1696e57eb9726cfe08354311587fb7f/README.md",
-      "stars": 711,
+      "stars": 712,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:53.982Z"
+      "checkedAt": "2026-12-16T17:15:43.953Z"
     },
     {
       "slug": "blacknon-hwatch",
@@ -7619,7 +7619,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/blacknon/hwatch/blob/aeed51e5e5d138880e2a473af86effa42bfe3ce6/README.md",
       "stars": 1099,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:54.302Z"
+      "checkedAt": "2026-12-16T17:15:44.306Z"
     },
     {
       "slug": "jacek-kurlit-pik",
@@ -7638,7 +7638,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jacek-kurlit/pik/blob/2d50f78447a758f89b921770e67594dbee08b5d4/README.md",
       "stars": 592,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:54.607Z"
+      "checkedAt": "2026-12-16T17:15:44.736Z"
     },
     {
       "slug": "orhun-systeroid",
@@ -7657,7 +7657,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/orhun/systeroid/blob/ecc9365429ff1564c485a37c2e477723865634e1/README.md",
       "stars": 1477,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:55.045Z"
+      "checkedAt": "2026-12-16T17:15:45.347Z"
     },
     {
       "slug": "kavehtehrani-cloudflare-speed-cli",
@@ -7674,9 +7674,9 @@ window.USECLIS_DATA = {
       "example": "cloudflare-speed-cli --text",
       "website": "https://github.com/kavehtehrani/cloudflare-speed-cli",
       "docs": "https://github.com/kavehtehrani/cloudflare-speed-cli/blob/89c2b2afa0647bbf0d9a09e38c885c52e7234a70/README.md",
-      "stars": 1112,
+      "stars": 1113,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:20:55.305Z"
+      "checkedAt": "2026-12-16T17:15:45.733Z"
     },
     {
       "slug": "josuebarretogit-manga-tui",
@@ -7695,7 +7695,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/josueBarretogit/manga-tui/blob/d0fcc714e0e2ddf885d6f7e1ef61dbb75a29a86e/README.md",
       "stars": 959,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:55.800Z"
+      "checkedAt": "2026-12-16T17:15:46.327Z"
     },
     {
       "slug": "karimknaebel-turm",
@@ -7712,9 +7712,9 @@ window.USECLIS_DATA = {
       "example": "turm --me --sort=-id --states=ALL",
       "website": "https://github.com/karimknaebel/turm",
       "docs": "https://github.com/karimknaebel/turm/blob/4e648dbd500674a55277fd7dfe3357d56228c759/README.md",
-      "stars": 521,
+      "stars": 522,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:56.220Z"
+      "checkedAt": "2026-12-16T17:15:46.924Z"
     },
     {
       "slug": "jrnxf-thokr",
@@ -7733,7 +7733,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jrnxf/thokr/blob/0ebf43b7b1938bfbedddc4fe7ea7f796b1e241e1/README.md",
       "stars": 606,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:56.723Z"
+      "checkedAt": "2026-12-16T17:15:47.442Z"
     },
     {
       "slug": "yassinebridi-serpl",
@@ -7752,7 +7752,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/yassinebridi/serpl/blob/aff9a23223b51b320b6d1f3143f67261c339f4b8/README.md",
       "stars": 866,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:57.215Z"
+      "checkedAt": "2026-12-16T17:15:47.791Z"
     },
     {
       "slug": "ccgauche-ytermusic",
@@ -7771,7 +7771,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ccgauche/ytermusic/blob/0663348365ebf5a5ebb354ecc6544b142c5c478b/README.md",
       "stars": 704,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:57.747Z"
+      "checkedAt": "2026-12-16T17:15:48.390Z"
     },
     {
       "slug": "juftin-browsr",
@@ -7790,7 +7790,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/juftin/browsr/blob/e2423d837c4cb67a3e82152140f16386d967e5bd/README.md",
       "stars": 649,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:58.219Z"
+      "checkedAt": "2026-12-16T17:15:48.884Z"
     },
     {
       "slug": "max-niederman-ttyper",
@@ -7809,7 +7809,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/max-niederman/ttyper/blob/e218bad9d5c546ff31c1b2a141a42c2eebf50d23/README.md",
       "stars": 1623,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:58.759Z"
+      "checkedAt": "2026-12-16T17:15:49.414Z"
     },
     {
       "slug": "zdk-lowfat",
@@ -7828,7 +7828,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/zdk/lowfat/blob/3a0de90cce463a4f5d9c968774507097570b9270/README.md",
       "stars": 590,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:20:59.172Z"
+      "checkedAt": "2026-12-16T17:15:49.888Z"
     },
     {
       "slug": "promptdriven-pdd",
@@ -7845,9 +7845,9 @@ window.USECLIS_DATA = {
       "example": "pdd checkup demo/prompts/prompt_lint_python.prompt --apply",
       "website": "https://github.com/promptdriven/pdd",
       "docs": "https://github.com/promptdriven/pdd/blob/d6730c73bb604da19c496d36263a22a46d96aa22/demo/README.md",
-      "stars": 1538,
+      "stars": 1544,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:20:59.763Z"
+      "checkedAt": "2026-12-16T17:15:50.538Z"
     },
     {
       "slug": "vercel-labs-opensrc",
@@ -7866,7 +7866,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/vercel-labs/opensrc/blob/b51de60867e806da1839b33dd29c29424f12521b/README.md",
       "stars": 3057,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:00.138Z"
+      "checkedAt": "2026-12-16T17:15:51.183Z"
     },
     {
       "slug": "fast-editor-lynkr",
@@ -7883,9 +7883,9 @@ window.USECLIS_DATA = {
       "example": "lynkr wrap claude",
       "website": "https://github.com/Fast-Editor/Lynkr",
       "docs": "https://github.com/Fast-Editor/Lynkr/blob/23cc328c1838451b931309593a55fc6379d8ff24/README.md",
-      "stars": 647,
+      "stars": 648,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:00.726Z"
+      "checkedAt": "2026-12-16T17:15:51.749Z"
     },
     {
       "slug": "xiufengsun-tokentracker",
@@ -7902,9 +7902,9 @@ window.USECLIS_DATA = {
       "example": "tracker serve",
       "website": "https://github.com/xiufengsun/TokenTracker",
       "docs": "https://github.com/xiufengsun/TokenTracker/blob/e889dc3b0507c17ecda9dfa26fe2fa312a8d945d/TokenTrackerWin/README.md",
-      "stars": 2369,
+      "stars": 2374,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:01.280Z"
+      "checkedAt": "2026-12-16T17:15:52.494Z"
     },
     {
       "slug": "manojmallick-sigmap",
@@ -7923,7 +7923,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/manojmallick/sigmap/blob/03d5008bc1e73d36efa7a3f8640493261c680a87/README.md",
       "stars": 653,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:01.578Z"
+      "checkedAt": "2026-12-16T17:15:52.910Z"
     },
     {
       "slug": "eli64s-readme-ai",
@@ -7940,9 +7940,9 @@ window.USECLIS_DATA = {
       "example": "readmeai 1.0.0",
       "website": "https://github.com/eli64s/readme-ai",
       "docs": "https://github.com/eli64s/readme-ai/blob/6f507b5f87795799649cfe5eb78d8644f8c2eac8/README.md",
-      "stars": 3016,
+      "stars": 3017,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:01.994Z"
+      "checkedAt": "2026-12-16T17:15:53.490Z"
     },
     {
       "slug": "ojuschugh1-sqz",
@@ -7961,7 +7961,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ojuschugh1/sqz/blob/9461782e6b5998bda68b49c92c864cf4900848b2/README.md",
       "stars": 685,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:02.266Z"
+      "checkedAt": "2026-12-16T17:15:54.085Z"
     },
     {
       "slug": "liaohch3-claude-tap",
@@ -7978,9 +7978,9 @@ window.USECLIS_DATA = {
       "example": "claude-tap --tap-no-live",
       "website": "https://github.com/liaohch3/claude-tap",
       "docs": "https://github.com/liaohch3/claude-tap/blob/a05e5582a5ab79314fef02244091da776badc707/README.md",
-      "stars": 3391,
+      "stars": 3392,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:02.958Z"
+      "checkedAt": "2026-12-16T17:15:54.623Z"
     },
     {
       "slug": "micahkepe-jsongrep",
@@ -7999,7 +7999,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/micahkepe/jsongrep/blob/2c913fa21c2a264311ff8b1c44ed5fd4f68363e5/README.md",
       "stars": 678,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:03.452Z"
+      "checkedAt": "2026-12-16T17:15:54.974Z"
     },
     {
       "slug": "afc163-fanyi",
@@ -8018,7 +8018,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/afc163/fanyi/blob/c853e6bc9bedef2eb92d948816118f311cd4cacd/README.md",
       "stars": 1555,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:03.768Z"
+      "checkedAt": "2026-12-16T17:15:55.566Z"
     },
     {
       "slug": "commitizen-cz-cli",
@@ -8037,7 +8037,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/commitizen/cz-cli/blob/1a8c49c02c9d52d1b4ef8cdabefb538088ddea03/README.md",
       "stars": 17501,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:04.328Z"
+      "checkedAt": "2026-12-16T17:15:56.120Z"
     },
     {
       "slug": "haidaram-ansible-playbook-grapher",
@@ -8056,7 +8056,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/haidaraM/ansible-playbook-grapher/blob/3bf87a820b939c74301213fb4667fbbf043c2d0e/README.md",
       "stars": 767,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:04.900Z"
+      "checkedAt": "2026-12-16T17:15:56.673Z"
     },
     {
       "slug": "abey79-vpype",
@@ -8073,9 +8073,9 @@ window.USECLIS_DATA = {
       "example": "vpype -I examples/grid.vpy",
       "website": "https://github.com/abey79/vpype",
       "docs": "https://github.com/abey79/vpype/blob/e593ff05c2b13e48be2b3aa10e1c8d71c1b21dc0/README.md",
-      "stars": 993,
+      "stars": 994,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:05.432Z"
+      "checkedAt": "2026-12-16T17:15:57.112Z"
     },
     {
       "slug": "jkfran-killport",
@@ -8094,7 +8094,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jkfran/killport/blob/ca21e877444391b0dfd4846865c545e8f2068533/README.md",
       "stars": 1843,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:05.973Z"
+      "checkedAt": "2026-12-16T17:15:57.602Z"
     },
     {
       "slug": "orhun-menyoki",
@@ -8113,7 +8113,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/orhun/menyoki/blob/1183d7e66956f66fb12e7410cc151ccbe83f7055/README.md",
       "stars": 677,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:06.554Z"
+      "checkedAt": "2026-12-16T17:15:58.263Z"
     },
     {
       "slug": "textualize-rich-cli",
@@ -8132,7 +8132,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Textualize/rich-cli/blob/46f4d2469097be395558768714a5f07ebccf1412/README.md",
       "stars": 3783,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:06.931Z"
+      "checkedAt": "2026-12-16T17:15:58.623Z"
     },
     {
       "slug": "tldr-pages-tldr-python-client",
@@ -8151,7 +8151,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/tldr-pages/tldr-python-client/blob/85eda9793fff693caf0b5c9099950b6b1aec9982/README.md",
       "stars": 762,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:07.337Z"
+      "checkedAt": "2026-12-16T17:15:59.116Z"
     },
     {
       "slug": "glomatico-gamdl",
@@ -8168,9 +8168,9 @@ window.USECLIS_DATA = {
       "example": "gamdl \"https://music.apple.com/us/album/never-gonna-give-you-up-2022-remaster/1624945511?i=1624945512\"",
       "website": "https://github.com/glomatico/gamdl",
       "docs": "https://github.com/glomatico/gamdl/blob/478c3f26464b499f3a6b875c4ceb1d3c9fc2eefc/README.md",
-      "stars": 2819,
+      "stars": 2818,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:07.791Z"
+      "checkedAt": "2026-12-16T17:15:59.610Z"
     },
     {
       "slug": "ttytm-wthrr-the-weathercrab",
@@ -8189,7 +8189,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ttytm/wthrr-the-weathercrab/blob/8c71fe8930f534f12ad66e0bcb119667717e2a0f/README.md",
       "stars": 500,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:08.348Z"
+      "checkedAt": "2026-12-16T17:16:00.109Z"
     },
     {
       "slug": "usewhale-whale",
@@ -8206,9 +8206,9 @@ window.USECLIS_DATA = {
       "example": "whale setup",
       "website": "https://github.com/usewhale/Whale",
       "docs": "https://github.com/usewhale/Whale/blob/676a0a228882c457ff4dc00d9d285d972aea4a43/README.md",
-      "stars": 903,
+      "stars": 904,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:08.985Z"
+      "checkedAt": "2026-12-16T17:16:00.427Z"
     },
     {
       "slug": "sassman-t-rec-rs",
@@ -8227,7 +8227,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sassman/t-rec-rs/blob/c46cbb5bf5b296f36dfc7dbae530b47128364660/README.md",
       "stars": 1261,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:09.438Z"
+      "checkedAt": "2026-12-16T17:16:01.078Z"
     },
     {
       "slug": "opendev-to-opendev",
@@ -8244,9 +8244,9 @@ window.USECLIS_DATA = {
       "example": "opendev run ui",
       "website": "https://github.com/opendev-to/opendev",
       "docs": "https://github.com/opendev-to/opendev/blob/d32c660e4eed1a8e988d1fd58da88e41ba641d08/README.md",
-      "stars": 858,
+      "stars": 859,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:09.785Z"
+      "checkedAt": "2026-12-16T17:16:01.552Z"
     },
     {
       "slug": "dtnewman-zev",
@@ -8265,7 +8265,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/dtnewman/zev/blob/af4f098d8805226fde5f8f15ea2cb540f8293128/README.md",
       "stars": 723,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:10.183Z"
+      "checkedAt": "2026-12-16T17:16:01.910Z"
     },
     {
       "slug": "lsd-rs-lsd",
@@ -8282,9 +8282,9 @@ window.USECLIS_DATA = {
       "example": "lsd --icon never --ignore-config",
       "website": "https://github.com/lsd-rs/lsd",
       "docs": "https://github.com/lsd-rs/lsd/blob/4b6c14a110fe0fd544ec0204501b5fd3a5d6218f/README.md",
-      "stars": 16395,
+      "stars": 16398,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:10.968Z"
+      "checkedAt": "2026-12-16T17:16:02.845Z"
     },
     {
       "slug": "lsof-org-lsof",
@@ -8303,7 +8303,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/lsof-org/lsof/blob/1ebf257c64db1b2ece5e4d5e922ed711c692f161/README.md",
       "stars": 580,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:11.255Z"
+      "checkedAt": "2026-12-16T17:16:03.415Z"
     },
     {
       "slug": "dannote-figma-use",
@@ -8322,7 +8322,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/dannote/figma-use/blob/7bfa9ba3ea7c56c5c8ca6cd5085c6e56a0735027/README.md",
       "stars": 619,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:11.609Z"
+      "checkedAt": "2026-12-16T17:16:03.743Z"
     },
     {
       "slug": "openresty-luajit2",
@@ -8341,7 +8341,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/openresty/luajit2/blob/f75bf45e8b869a8ee4562ab0183322c3ebf2d9f3/README.md",
       "stars": 1462,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:12.026Z"
+      "checkedAt": "2026-12-16T17:16:04.437Z"
     },
     {
       "slug": "lycheeverse-lychee",
@@ -8360,7 +8360,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/lycheeverse/lychee/blob/694caf580f2bd7c4497565ca8f26f4dcd8d5da6d/README.md",
       "stars": 4210,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:12.724Z"
+      "checkedAt": "2026-12-16T17:16:04.924Z"
     },
     {
       "slug": "waydabber-m1ddc",
@@ -8377,9 +8377,9 @@ window.USECLIS_DATA = {
       "example": "m1ddc set contrast 5",
       "website": "https://github.com/waydabber/m1ddc",
       "docs": "https://github.com/waydabber/m1ddc/blob/04d949794102eb8df01ad3681afff6464a3eede2/README.md",
-      "stars": 792,
+      "stars": 793,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:13.124Z"
+      "checkedAt": "2026-12-16T17:16:05.485Z"
     },
     {
       "slug": "lra-mackup",
@@ -8396,9 +8396,9 @@ window.USECLIS_DATA = {
       "example": "mackup backup",
       "website": "https://github.com/lra/mackup",
       "docs": "https://github.com/lra/mackup/blob/9fc154052c2b026e4e912ef73fb6d396e4993699/README.md",
-      "stars": 15370,
+      "stars": 15372,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:13.625Z"
+      "checkedAt": "2026-12-16T17:16:05.990Z"
     },
     {
       "slug": "soxoj-maigret",
@@ -8415,9 +8415,9 @@ window.USECLIS_DATA = {
       "example": "maigret username",
       "website": "https://github.com/soxoj/maigret",
       "docs": "https://github.com/soxoj/maigret/blob/38bbf5cc735439bb0a3c8d8d60e4f900ade7cf96/README.md",
-      "stars": 41985,
+      "stars": 42008,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:14.426Z"
+      "checkedAt": "2026-12-16T17:16:06.892Z"
     },
     {
       "slug": "kovetskiy-mark",
@@ -8436,7 +8436,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kovetskiy/mark/blob/2d69a795ecd0073abad5d4f2670c681b1137988e/README.md",
       "stars": 1633,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:14.889Z"
+      "checkedAt": "2026-12-16T17:16:07.250Z"
     },
     {
       "slug": "arcangel0-eva",
@@ -8455,7 +8455,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ARCANGEL0/EVA/blob/3651649b955103e0ea044106bb218ca7ab4c546a/README.md",
       "stars": 548,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:15.503Z"
+      "checkedAt": "2026-12-16T17:16:08.011Z"
     },
     {
       "slug": "enulus-openpackage",
@@ -8472,9 +8472,9 @@ window.USECLIS_DATA = {
       "example": "opkg new",
       "website": "https://github.com/enulus/OpenPackage",
       "docs": "https://github.com/enulus/OpenPackage/blob/399187d6cc4f4c86391fa07ff23b5387f898d2bf/specs/README.md",
-      "stars": 622,
+      "stars": 621,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:16.247Z"
+      "checkedAt": "2026-12-16T17:16:08.336Z"
     },
     {
       "slug": "afshinm-zerobox",
@@ -8493,7 +8493,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/afshinm/zerobox/blob/9a7affd6c68fb2541c7c709559c40e08ba0a1872/README.md",
       "stars": 736,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:16.698Z"
+      "checkedAt": "2026-12-16T17:16:08.884Z"
     },
     {
       "slug": "kaifcodec-ytconverter",
@@ -8512,7 +8512,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kaifcodec/ytconverter/blob/a5017652d358cc939db98232002b2e0754c091fe/README.md",
       "stars": 692,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:17.114Z"
+      "checkedAt": "2026-12-16T17:16:09.280Z"
     },
     {
       "slug": "glomatico-votify",
@@ -8531,7 +8531,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/glomatico/votify/blob/db14e4d1aa01456e0ec3b55d6f7268787ba2e2c4/README.md",
       "stars": 948,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:17.576Z"
+      "checkedAt": "2026-12-16T17:16:09.953Z"
     },
     {
       "slug": "ferrislucas-promptr",
@@ -8550,7 +8550,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ferrislucas/promptr/blob/1459f515ff27905e53df0291ffd72664e3ee10d1/README.md",
       "stars": 953,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:17.899Z"
+      "checkedAt": "2026-12-16T17:16:10.260Z"
     },
     {
       "slug": "str4d-age-plugin-yubikey",
@@ -8567,9 +8567,9 @@ window.USECLIS_DATA = {
       "example": "age-plugin-yubikey --generate",
       "website": "https://github.com/str4d/age-plugin-yubikey",
       "docs": "https://github.com/str4d/age-plugin-yubikey/blob/cafbc75fbd309e6f7ab62749052f98a91a89764e/README.md",
-      "stars": 1066,
+      "stars": 1067,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:18.273Z"
+      "checkedAt": "2026-12-16T17:16:10.772Z"
     },
     {
       "slug": "svetlitski-fcp",
@@ -8588,7 +8588,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Svetlitski/fcp/blob/f8db0603ff0fb66d34d3c461b8e6239b72e1cad2/README.md",
       "stars": 865,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:21:18.561Z"
+      "checkedAt": "2026-12-16T17:16:11.091Z"
     },
     {
       "slug": "jackwener-xhs-cli",
@@ -8605,9 +8605,9 @@ window.USECLIS_DATA = {
       "example": "xhs status",
       "website": "https://github.com/jackwener/xhs-cli",
       "docs": "https://github.com/jackwener/xhs-cli/blob/3ce71415dc0816ebb4c3f547baf6c08fb3d5cb5a/README.md",
-      "stars": 716,
+      "stars": 718,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:19.247Z"
+      "checkedAt": "2026-12-16T17:16:11.643Z"
     },
     {
       "slug": "markserv-markserv",
@@ -8624,9 +8624,9 @@ window.USECLIS_DATA = {
       "example": "markserv README.md",
       "website": "https://github.com/markserv/markserv",
       "docs": "https://github.com/markserv/markserv/blob/f295bf093a79e745af0bf26bcd4a8a08e011eb34/README.md",
-      "stars": 641,
+      "stars": 642,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:19.855Z"
+      "checkedAt": "2026-12-16T17:16:11.937Z"
     },
     {
       "slug": "ynqa-sig",
@@ -8645,7 +8645,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ynqa/sig/blob/e002a10c8334686ab55b4b2e91d442840a6f2923/README.md",
       "stars": 775,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:20.262Z"
+      "checkedAt": "2026-12-16T17:16:12.427Z"
     },
     {
       "slug": "noisrucer-girok",
@@ -8664,7 +8664,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/noisrucer/girok/blob/f645cdfdab97f31eb8adce9cc434a5e030dc849a/README.md",
       "stars": 503,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:20.529Z"
+      "checkedAt": "2026-12-16T17:16:12.795Z"
     },
     {
       "slug": "rtfpessoa-diff2html-cli",
@@ -8683,7 +8683,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/rtfpessoa/diff2html-cli/blob/18add5d220d624022dd24a303c55f4a63547b65b/README.md",
       "stars": 613,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:21.022Z"
+      "checkedAt": "2026-12-16T17:16:13.363Z"
     },
     {
       "slug": "zackees-transcribe-anything",
@@ -8700,9 +8700,9 @@ window.USECLIS_DATA = {
       "example": "transcribe-anything video.mp4 --device xpu",
       "website": "https://github.com/zackees/transcribe-anything",
       "docs": "https://github.com/zackees/transcribe-anything/blob/4bcdcfb8c15ec3f22dea2b6b3fd311fded47abdc/README.md",
-      "stars": 1492,
+      "stars": 1493,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:21.384Z"
+      "checkedAt": "2026-12-16T17:16:13.756Z"
     },
     {
       "slug": "ionic-team-ionic-cli",
@@ -8721,7 +8721,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ionic-team/ionic-cli/blob/54a76b5acccce994946c1cba6603d70918f1513d/README.md",
       "stars": 1999,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:21.920Z"
+      "checkedAt": "2026-12-16T17:16:14.271Z"
     },
     {
       "slug": "inlife-nexrender",
@@ -8740,7 +8740,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/inlife/nexrender/blob/f17a178f61391f744fdd78b25f7ed6e32c196110/README.md",
       "stars": 1868,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:22.171Z"
+      "checkedAt": "2026-12-16T17:16:14.748Z"
     },
     {
       "slug": "randy3k-radian",
@@ -8759,7 +8759,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/randy3k/radian/blob/a7cb91a99b2361404f3baab031cc18b935353660/README.md",
       "stars": 2298,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:22.671Z"
+      "checkedAt": "2026-12-16T17:16:15.137Z"
     },
     {
       "slug": "tencent-feflow",
@@ -8778,7 +8778,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Tencent/feflow/blob/bfc4bd31427bf8add7134802b7b14ab079f9b86c/README.md",
       "stars": 1387,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:23.032Z"
+      "checkedAt": "2026-12-16T17:16:15.554Z"
     },
     {
       "slug": "jakwai01-lurk",
@@ -8797,7 +8797,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/JakWai01/lurk/blob/64a01ebbc71b450ba88f8e41b759aeadd4fcf4fd/README.md",
       "stars": 1161,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:23.370Z"
+      "checkedAt": "2026-12-16T17:16:15.916Z"
     },
     {
       "slug": "statoscope-statoscope",
@@ -8816,7 +8816,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/statoscope/statoscope/blob/f95565b117288719c65ca563ac0c20c508e404f7/packages/cli/README.md",
       "stars": 1579,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:23.797Z"
+      "checkedAt": "2026-12-16T17:16:16.435Z"
     },
     {
       "slug": "dosisod-refurb",
@@ -8835,7 +8835,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/dosisod/refurb/blob/0dbb127465ca9398b6c89c32a7fd86d78ca755c4/README.md",
       "stars": 2533,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:24.229Z"
+      "checkedAt": "2026-12-16T17:16:16.851Z"
     },
     {
       "slug": "whchien-ai-trader",
@@ -8854,7 +8854,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/whchien/ai-trader/blob/7681fe331fb638beab1ae20d3552c802bbaa9174/README.md",
       "stars": 1150,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:24.706Z"
+      "checkedAt": "2026-12-16T17:16:17.286Z"
     },
     {
       "slug": "livecycle-preevy",
@@ -8873,7 +8873,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/livecycle/preevy/blob/4494835434556958b8be85f121e391d6d7968676/README.md",
       "stars": 2241,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:25.268Z"
+      "checkedAt": "2026-12-16T17:16:18.024Z"
     },
     {
       "slug": "notjoemartinez-yt-fts",
@@ -8892,7 +8892,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/NotJoeMartinez/yt-fts/blob/7fbc0088f30672b6fbfe2ea7351fa42bafe1f886/README.md",
       "stars": 1814,
       "license": "Unlicense",
-      "checkedAt": "2026-12-16T02:21:25.672Z"
+      "checkedAt": "2026-12-16T17:16:18.525Z"
     },
     {
       "slug": "splx-ai-agentic-radar",
@@ -8911,7 +8911,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/splx-ai/agentic-radar/blob/65a7e4bd01e2034c7cb52e9620eeed287688cc53/README.md",
       "stars": 1086,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:26.354Z"
+      "checkedAt": "2026-12-16T17:16:19.160Z"
     },
     {
       "slug": "sharkdp-pastel",
@@ -8928,9 +8928,9 @@ window.USECLIS_DATA = {
       "example": "pastel lighten 0.2 orchid orange lawngreen",
       "website": "https://github.com/sharkdp/pastel",
       "docs": "https://github.com/sharkdp/pastel/blob/01d4252aa794f1331834948f133e75c64532be46/README.md",
-      "stars": 6663,
+      "stars": 6667,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:26.917Z"
+      "checkedAt": "2026-12-16T17:16:19.750Z"
     },
     {
       "slug": "reorx-httpstat",
@@ -8949,7 +8949,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/reorx/httpstat/blob/b37cd4655c0b0595dbf5be4466abd1dcbc202b84/README.md",
       "stars": 6222,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:27.231Z"
+      "checkedAt": "2026-12-16T17:16:20.079Z"
     },
     {
       "slug": "sindresorhus-create-dmg",
@@ -8968,7 +8968,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sindresorhus/create-dmg/blob/0da89d104885daf019498a17da6e1c0203c2a9ed/readme.md",
       "stars": 5400,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:27.648Z"
+      "checkedAt": "2026-12-16T17:16:20.607Z"
     },
     {
       "slug": "nexe-nexe",
@@ -8987,7 +8987,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/nexe/nexe/blob/6220bf052223d5347ae656f0f680f33303b6a874/README.md",
       "stars": 13566,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:27.975Z"
+      "checkedAt": "2026-12-16T17:16:20.921Z"
     },
     {
       "slug": "ekzhang-bore",
@@ -9006,7 +9006,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ekzhang/bore/blob/00a735a89917642df62d84336a90d9476fa175b5/README.md",
       "stars": 11674,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:28.396Z"
+      "checkedAt": "2026-12-16T17:16:21.407Z"
     },
     {
       "slug": "atanunq-viu",
@@ -9025,7 +9025,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/atanunq/viu/blob/5733be5f8b18c54495123725e7f13cc5ec23ee68/README.md",
       "stars": 3325,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:28.830Z"
+      "checkedAt": "2026-12-16T17:16:22.527Z"
     },
     {
       "slug": "infinitered-gluegun",
@@ -9044,7 +9044,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/infinitered/gluegun/blob/a343d0f256187ec810c67162ec1edb9cc7640f73/docs/getting-started.md",
       "stars": 3134,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:29.151Z"
+      "checkedAt": "2026-12-16T17:16:22.861Z"
     },
     {
       "slug": "sindresorhus-fkill-cli",
@@ -9063,7 +9063,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sindresorhus/fkill-cli/blob/2afe64c9110612ef377d0aa8fdcf8c0ba8d940a1/readme.md",
       "stars": 7013,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:29.532Z"
+      "checkedAt": "2026-12-16T17:16:23.281Z"
     },
     {
       "slug": "klaudiosinani-taskbook",
@@ -9080,9 +9080,9 @@ window.USECLIS_DATA = {
       "example": "tb --archive",
       "website": "https://github.com/klaudiosinani/taskbook",
       "docs": "https://github.com/klaudiosinani/taskbook/blob/49b760a76c5b96caf4a3abd821fffa9b819092a0/readme.md",
-      "stars": 9353,
+      "stars": 9354,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:29.803Z"
+      "checkedAt": "2026-12-16T17:16:23.617Z"
     },
     {
       "slug": "pomber-git-history",
@@ -9101,7 +9101,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/pomber/git-history/blob/a20f6085cf9055b350a4db13cea6e013936da9cd/cli/readme.md",
       "stars": 13679,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:30.082Z"
+      "checkedAt": "2026-12-16T17:16:24.177Z"
     },
     {
       "slug": "mysticatea-npm-run-all",
@@ -9120,7 +9120,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mysticatea/npm-run-all/blob/bf91f94ce597aa61da37d2e4208ce8c48bc86673/README.md",
       "stars": 5833,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:30.401Z"
+      "checkedAt": "2026-12-16T17:16:24.755Z"
     },
     {
       "slug": "formidablelabs-webpack-dashboard",
@@ -9139,7 +9139,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/FormidableLabs/webpack-dashboard/blob/9333a27e4b8f784fee13132df4f88e73aca3ca31/README.md",
       "stars": 13942,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:30.771Z"
+      "checkedAt": "2026-12-16T17:16:25.170Z"
     },
     {
       "slug": "niklashigi-apk-mitm",
@@ -9156,9 +9156,9 @@ window.USECLIS_DATA = {
       "example": "apk-mitm example.apk",
       "website": "https://github.com/niklashigi/apk-mitm",
       "docs": "https://github.com/niklashigi/apk-mitm/blob/5a96363fc9112b97d60fc2bd3799d6bbfd8e4e00/README.md",
-      "stars": 5155,
+      "stars": 5154,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:31.085Z"
+      "checkedAt": "2026-12-16T17:16:25.645Z"
     },
     {
       "slug": "jondot-hygen",
@@ -9177,7 +9177,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/jondot/hygen/blob/26f76d8dede565b2bf38d0b9e9f3009ee2c8f9ae/README.md",
       "stars": 5919,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:31.349Z"
+      "checkedAt": "2026-12-16T17:16:26.003Z"
     },
     {
       "slug": "rigellute-spotify-tui",
@@ -9196,7 +9196,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Rigellute/spotify-tui/blob/c4dcf6b9fd8318017acbdd7ec005955e26cf2794/README.md",
       "stars": 19459,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:31.700Z"
+      "checkedAt": "2026-12-16T17:16:26.416Z"
     },
     {
       "slug": "imsnif-diskonaut",
@@ -9215,7 +9215,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/imsnif/diskonaut/blob/65cd829069e275dc8a3e4493d0da7f8f08055d82/README.md",
       "stars": 3171,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:32.199Z"
+      "checkedAt": "2026-12-16T17:16:26.968Z"
     },
     {
       "slug": "amantus-ai-vibetunnel",
@@ -9234,7 +9234,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/amantus-ai/vibetunnel/blob/f78324f5a6f5617711581cf5b119651094b2d9bc/README.md",
       "stars": 4710,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:32.554Z"
+      "checkedAt": "2026-12-16T17:16:27.457Z"
     },
     {
       "slug": "mgunyho-tere",
@@ -9253,7 +9253,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mgunyho/tere/blob/3c63ed36d1bc6f1fe74c7fb2122642bbb5107b2d/README.md",
       "stars": 1808,
       "license": "EUPL-1.2",
-      "checkedAt": "2026-12-16T02:21:33.068Z"
+      "checkedAt": "2026-12-16T17:16:28.049Z"
     },
     {
       "slug": "cretezy-lazyjj",
@@ -9270,9 +9270,9 @@ window.USECLIS_DATA = {
       "example": "lazyjj -r '::@'",
       "website": "https://github.com/Cretezy/lazyjj",
       "docs": "https://github.com/Cretezy/lazyjj/blob/1be13be98e9dd62a27fe3c93037de223b3615d32/README.md",
-      "stars": 1237,
+      "stars": 1238,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:33.447Z"
+      "checkedAt": "2026-12-16T17:16:28.390Z"
     },
     {
       "slug": "samtay-so",
@@ -9291,7 +9291,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/samtay/so/blob/4969956b4aab1bb3aa8705627f71a1ad269ffe31/README.md",
       "stars": 1423,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:33.766Z"
+      "checkedAt": "2026-12-16T17:16:28.699Z"
     },
     {
       "slug": "textualize-toolong",
@@ -9310,7 +9310,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Textualize/toolong/blob/5aa22ee878026f46d4d265905c4e1df4d37842ae/README.md",
       "stars": 3972,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:34.039Z"
+      "checkedAt": "2026-12-16T17:16:29.074Z"
     },
     {
       "slug": "textualize-frogmouth",
@@ -9329,7 +9329,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Textualize/frogmouth/blob/15c3e85a6e84b2e4a6845723acf12beb54c81eb2/README.md",
       "stars": 3330,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:34.354Z"
+      "checkedAt": "2026-12-16T17:16:29.396Z"
     },
     {
       "slug": "samyak2-toipe",
@@ -9348,7 +9348,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Samyak2/toipe/blob/93a0fb69b6ee70fc66a858add92cee5177cc42c8/README.md",
       "stars": 665,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:34.664Z"
+      "checkedAt": "2026-12-16T17:16:29.749Z"
     },
     {
       "slug": "wustho-baca",
@@ -9367,7 +9367,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/wustho/baca/blob/13ee794b08a4852f63002e7b0ca6a5c82b4239d4/README.md",
       "stars": 530,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:35.048Z"
+      "checkedAt": "2026-12-16T17:16:30.101Z"
     },
     {
       "slug": "2akouwu-reverify",
@@ -9384,9 +9384,9 @@ window.USECLIS_DATA = {
       "example": "reverify auto sample.bin --json",
       "website": "https://github.com/2akouwu/reverify",
       "docs": "https://github.com/2akouwu/reverify/blob/f32ea84ccd6bb2aff90eca711ccfdbf04e6b8923/README.md",
-      "stars": 1366,
+      "stars": 1368,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:35.442Z"
+      "checkedAt": "2026-12-16T17:16:30.436Z"
     },
     {
       "slug": "michael-a-kuykendall-shimmy",
@@ -9405,7 +9405,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Michael-A-Kuykendall/shimmy/blob/4895730a700cb164ac2855d2ad35cb3ce59e557e/README.md",
       "stars": 6055,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:35.975Z"
+      "checkedAt": "2026-12-16T17:16:30.776Z"
     },
     {
       "slug": "googlechromelabs-bubblewrap",
@@ -9424,7 +9424,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/GoogleChromeLabs/bubblewrap/blob/a5ffe214c3b03d2d19fbce6d40097a78aa043f66/packages/cli/README.md",
       "stars": 3197,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:36.424Z"
+      "checkedAt": "2026-12-16T17:16:31.275Z"
     },
     {
       "slug": "clitic-vsd",
@@ -9443,7 +9443,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/clitic/vsd/blob/24cd681114d425605db5b6c5fbf8e5ffc803716b/docs/usage.md",
       "stars": 558,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:37.193Z"
+      "checkedAt": "2026-12-16T17:16:31.748Z"
     },
     {
       "slug": "kaplanelad-shellfirm",
@@ -9462,7 +9462,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kaplanelad/shellfirm/blob/7ebf869770c197bf5591bdcf4003f6373af6c211/README.md",
       "stars": 956,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:37.733Z"
+      "checkedAt": "2026-12-16T17:16:32.269Z"
     },
     {
       "slug": "gautamkrishnar-socli",
@@ -9481,7 +9481,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/gautamkrishnar/socli/blob/131d4d930da0991d173689674db82cf49ffc2d5a/README.md",
       "stars": 1112,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:21:38.128Z"
+      "checkedAt": "2026-12-16T17:16:32.731Z"
     },
     {
       "slug": "ndd7xv-heh",
@@ -9500,7 +9500,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ndd7xv/heh/blob/89b1e99695069e4caaa3dfb55f90815963a2c3a2/README.md",
       "stars": 506,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:38.545Z"
+      "checkedAt": "2026-12-16T17:16:33.286Z"
     },
     {
       "slug": "ahmadawais-chartli",
@@ -9519,7 +9519,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ahmadawais/chartli/blob/3b39b97aeb564646437b2b7501b60541994d7575/rust/README.md",
       "stars": 836,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:38.822Z"
+      "checkedAt": "2026-12-16T17:16:33.714Z"
     },
     {
       "slug": "cesarferreira-rip",
@@ -9538,7 +9538,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/cesarferreira/rip/blob/83f0260229489cd3db2f60316bf2a9939b87c4a6/README.md",
       "stars": 524,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:39.273Z"
+      "checkedAt": "2026-12-16T17:16:34.145Z"
     },
     {
       "slug": "trehn-termtrack",
@@ -9557,7 +9557,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/trehn/termtrack/blob/11b75d76bd81bab5151e79706804866b8a8c3c52/README.md",
       "stars": 553,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:39.742Z"
+      "checkedAt": "2026-12-16T17:16:34.444Z"
     },
     {
       "slug": "ravikiranvm-aws-finops-dashboard",
@@ -9576,7 +9576,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ravikiranvm/aws-finops-dashboard/blob/3b2606495a57708ce73b25ffa24bd0a6fe5c7e52/README.md",
       "stars": 1280,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:40.094Z"
+      "checkedAt": "2026-12-16T17:16:34.865Z"
     },
     {
       "slug": "pyo3-maturin",
@@ -9595,7 +9595,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/PyO3/maturin/blob/9ad0e183016dcd785fa6143d883c33fcf8271294/README.md",
       "stars": 5987,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:40.597Z"
+      "checkedAt": "2026-12-16T17:16:35.298Z"
     },
     {
       "slug": "zerosumquant-claude-conversation-extractor",
@@ -9614,7 +9614,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ZeroSumQuant/claude-conversation-extractor/blob/a12b72e3be2e23d4ed1956fd67a09472b311e783/README.md",
       "stars": 698,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:41.036Z"
+      "checkedAt": "2026-12-16T17:16:35.892Z"
     },
     {
       "slug": "grafana-mcp-grafana",
@@ -9631,9 +9631,9 @@ window.USECLIS_DATA = {
       "example": "mcp-grafana --usage-stats=enabled",
       "website": "https://github.com/grafana/mcp-grafana",
       "docs": "https://github.com/grafana/mcp-grafana/blob/65bd38b61bd5e9edc3883be5824f4b7494e20366/README.md",
-      "stars": 3785,
+      "stars": 3790,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:41.958Z"
+      "checkedAt": "2026-12-16T17:16:36.802Z"
     },
     {
       "slug": "googleapis-mcp-toolbox",
@@ -9650,9 +9650,9 @@ window.USECLIS_DATA = {
       "example": "toolbox --config \"tools.yaml\"",
       "website": "https://github.com/googleapis/mcp-toolbox",
       "docs": "https://github.com/googleapis/mcp-toolbox/blob/4b7a44d6052137c912a15aea44fed4e826173ce9/README.md",
-      "stars": 17264,
+      "stars": 17270,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:42.521Z"
+      "checkedAt": "2026-12-16T17:16:37.401Z"
     },
     {
       "slug": "birsax2-mdcat",
@@ -9671,7 +9671,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/BIRSAx2/mdcat/blob/66bf14fb22c53857a548d759c20c71686370d928/README.md",
       "stars": 200,
       "license": "MPL-2.0",
-      "checkedAt": "2026-12-16T02:21:42.800Z"
+      "checkedAt": "2026-12-16T17:16:37.733Z"
     },
     {
       "slug": "chainguard-dev-melange",
@@ -9690,7 +9690,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/chainguard-dev/melange/blob/d062cf25ce373bf8045d79b9897878ab207d8d36/README.md",
       "stars": 635,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:43.359Z"
+      "checkedAt": "2026-12-16T17:16:38.321Z"
     },
     {
       "slug": "clemlesne-scrape-it-now",
@@ -9709,7 +9709,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/clemlesne/scrape-it-now/blob/4ffc517f1297fc57b043b138c28c86b2ab415f09/README.md",
       "stars": 541,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:43.757Z"
+      "checkedAt": "2026-12-16T17:16:38.837Z"
     },
     {
       "slug": "mesonbuild-meson",
@@ -9728,7 +9728,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mesonbuild/meson/blob/d1c7b4dae011e13a695c3303a050460f02655ccc/README.md",
       "stars": 6695,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:44.178Z"
+      "checkedAt": "2026-12-16T17:16:39.417Z"
     },
     {
       "slug": "kdeldycke-meta-package-manager",
@@ -9747,7 +9747,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kdeldycke/meta-package-manager/blob/598d3089ed3f43242eb465c90395ae8de8933a80/readme.md",
       "stars": 636,
       "license": "GPL-2.0",
-      "checkedAt": "2026-12-16T02:21:44.709Z"
+      "checkedAt": "2026-12-16T17:16:39.814Z"
     },
     {
       "slug": "micro-editor-micro",
@@ -9764,9 +9764,9 @@ window.USECLIS_DATA = {
       "example": "micro -version",
       "website": "https://github.com/micro-editor/micro",
       "docs": "https://github.com/micro-editor/micro/blob/7484d5f5fa95d3dfb025a01b09f31a1b0e7f9b1b/README.md",
-      "stars": 30120,
+      "stars": 30121,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:45.415Z"
+      "checkedAt": "2026-12-16T17:16:40.159Z"
     },
     {
       "slug": "mamba-org-mamba",
@@ -9785,7 +9785,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mamba-org/mamba/blob/46a63edd422bf412c044c98962562eb5cca1c40d/README.md",
       "stars": 8129,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:21:45.935Z"
+      "checkedAt": "2026-12-16T17:16:40.671Z"
     },
     {
       "slug": "mololab-json-translator",
@@ -9802,9 +9802,9 @@ window.USECLIS_DATA = {
       "example": "jsontt file.json",
       "website": "https://github.com/mololab/json-translator",
       "docs": "https://github.com/mololab/json-translator/blob/749e602a1e19dfc194750a543d3db40ca8820a33/README.md",
-      "stars": 613,
+      "stars": 612,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:46.508Z"
+      "checkedAt": "2026-12-16T17:16:41.228Z"
     },
     {
       "slug": "tdewolff-minify",
@@ -9823,7 +9823,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/tdewolff/minify/blob/bc8705359b222873a4e8f9fec94e37103853ab4e/README.md",
       "stars": 4164,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:46.949Z"
+      "checkedAt": "2026-12-16T17:16:42.012Z"
     },
     {
       "slug": "aibox22-readmex",
@@ -9842,7 +9842,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/aibox22/readmeX/blob/b83df6104cffacc0dabfa33e93c533bbd5b00fae/README.md",
       "stars": 659,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:47.516Z"
+      "checkedAt": "2026-12-16T17:16:42.481Z"
     },
     {
       "slug": "oppiliappan-eva",
@@ -9861,7 +9861,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/oppiliappan/eva/blob/41ae2455085c10978c5d93be4e6b139682396eb0/readme.md",
       "stars": 918,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:47.978Z"
+      "checkedAt": "2026-12-16T17:16:43.081Z"
     },
     {
       "slug": "manparvesh-yoda",
@@ -9880,7 +9880,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/manparvesh/yoda/blob/e8fdbb20961d525e0b26e5e87dc09e55e79afadf/README.md",
       "stars": 750,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:48.309Z"
+      "checkedAt": "2026-12-16T17:16:43.627Z"
     },
     {
       "slug": "kharvd-gpt-cli",
@@ -9899,7 +9899,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/kharvd/gpt-cli/blob/bff5d87311abf00a900fb17595d443953750e29c/README.md",
       "stars": 721,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:48.811Z"
+      "checkedAt": "2026-12-16T17:16:44.190Z"
     },
     {
       "slug": "piqnt-svgexport",
@@ -9918,7 +9918,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/piqnt/svgexport/blob/7465da7765ba3439739ade3060456d3bc6b597aa/README.md",
       "stars": 952,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:49.139Z"
+      "checkedAt": "2026-12-16T17:16:44.544Z"
     },
     {
       "slug": "efugier-smartcat",
@@ -9937,7 +9937,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/efugier/smartcat/blob/30d992fc3da13249fa072911411cce00e0b5b5f2/README.md",
       "stars": 582,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:49.562Z"
+      "checkedAt": "2026-12-16T17:16:45.037Z"
     },
     {
       "slug": "ruyadorno-ipt",
@@ -9956,7 +9956,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ruyadorno/ipt/blob/a3c931f6a791cf6a32aa4d5cf12d9c0f36341927/README.md",
       "stars": 857,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:50.043Z"
+      "checkedAt": "2026-12-16T17:16:45.585Z"
     },
     {
       "slug": "addyosmani-git2txt",
@@ -9975,7 +9975,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/addyosmani/git2txt/blob/e8db771b976d1f463d6b5492beb5ec1c9687328d/README.md",
       "stars": 571,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:50.328Z"
+      "checkedAt": "2026-12-16T17:16:45.939Z"
     },
     {
       "slug": "hyde46-hoard",
@@ -9994,7 +9994,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Hyde46/hoard/blob/03349b7cc504f39cb49771b235e4a6344e92013e/README.md",
       "stars": 659,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:50.882Z"
+      "checkedAt": "2026-12-16T17:16:46.271Z"
     },
     {
       "slug": "rajasegar-alacritty-themes",
@@ -10013,7 +10013,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/rajasegar/alacritty-themes/blob/a6f1cbc9c6c6a6ff2bc2ebe83e176e5a959ca421/README.md",
       "stars": 733,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:51.399Z"
+      "checkedAt": "2026-12-16T17:16:46.993Z"
     },
     {
       "slug": "infinitered-solidarity",
@@ -10032,7 +10032,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/infinitered/solidarity/blob/47470cff106808a629bcf5755460265f97d5b73d/README.md",
       "stars": 641,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:51.919Z"
+      "checkedAt": "2026-12-16T17:16:47.467Z"
     },
     {
       "slug": "soft-xcolor",
@@ -10051,7 +10051,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Soft/xcolor/blob/969d6525c4568a2fafd321fcd72a95481c5f3c7b/README.md",
       "stars": 517,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:52.238Z"
+      "checkedAt": "2026-12-16T17:16:47.820Z"
     },
     {
       "slug": "cutenode-good-first-issue",
@@ -10070,7 +10070,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/cutenode/good-first-issue/blob/af7ccf3c47511cc02c782d9c04d4011c1435cfb9/README.md",
       "stars": 845,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:52.526Z"
+      "checkedAt": "2026-12-16T17:16:48.439Z"
     },
     {
       "slug": "oberblastmeister-trashy",
@@ -10089,7 +10089,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/oberblastmeister/trashy/blob/7c48827e55bca5a3188d3de44afda3028837b34b/README.md",
       "stars": 538,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:52.993Z"
+      "checkedAt": "2026-12-16T17:16:48.866Z"
     },
     {
       "slug": "mov-cli-mov-cli",
@@ -10108,7 +10108,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mov-cli/mov-cli/blob/13399f91b8b4e811afc4f739eb7f0da1cd6acb57/README.md",
       "stars": 1347,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:53.268Z"
+      "checkedAt": "2026-12-16T17:16:49.253Z"
     },
     {
       "slug": "joelibaceta-video-to-ascii",
@@ -10127,7 +10127,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/joelibaceta/video-to-ascii/blob/b04a494e6e1be429d18af2400425cea93f896377/README.md",
       "stars": 1876,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:53.749Z"
+      "checkedAt": "2026-12-16T17:16:49.886Z"
     },
     {
       "slug": "ipfs-shipyard-ipfs-deploy",
@@ -10146,7 +10146,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ipfs-shipyard/ipfs-deploy/blob/79d16bf6edbcc3f023f39c7a38ec929316fc1fba/README.md",
       "stars": 1169,
       "license": null,
-      "checkedAt": "2026-12-16T02:21:54.390Z"
+      "checkedAt": "2026-12-16T17:16:50.538Z"
     },
     {
       "slug": "yinnx-cmd-wrapped",
@@ -10165,7 +10165,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/YiNNx/cmd-wrapped/blob/c150a84c050261a4f8e96daab33f3cdcec7df3dd/README.md",
       "stars": 1287,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:54.706Z"
+      "checkedAt": "2026-12-16T17:16:50.976Z"
     },
     {
       "slug": "toblerity-fiona",
@@ -10184,7 +10184,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Toblerity/Fiona/blob/ec9768a9389530a0570446e3c34ae91448d28cf4/README.rst",
       "stars": 1251,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:21:55.409Z"
+      "checkedAt": "2026-12-16T17:16:51.458Z"
     },
     {
       "slug": "dutiyesh-chrome-extension-cli",
@@ -10203,7 +10203,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/dutiyesh/chrome-extension-cli/blob/83cb2f1cfa598a017f0cb9e010810f7adc744445/README.md",
       "stars": 2458,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:55.734Z"
+      "checkedAt": "2026-12-16T17:16:51.959Z"
     },
     {
       "slug": "hustcer-star",
@@ -10222,7 +10222,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/hustcer/star/blob/2bb8151b3b18437aa495515392994ab2eb2d8b21/README.md",
       "stars": 1065,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:56.148Z"
+      "checkedAt": "2026-12-16T17:16:52.386Z"
     },
     {
       "slug": "hfrost0-bilix",
@@ -10241,7 +10241,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/HFrost0/bilix/blob/bb5b234cdfe3fafc4db9d992b91091f2edf791e5/README.md",
       "stars": 1777,
       "license": "Apache-2.0",
-      "checkedAt": "2026-12-16T02:21:56.512Z"
+      "checkedAt": "2026-12-16T17:16:52.889Z"
     },
     {
       "slug": "freedmand-semantra-python",
@@ -10260,7 +10260,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/freedmand/semantra-python/blob/1aed8fd0057f6b3eb7946e0f351f9c668842774d/README.md",
       "stars": 2709,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:57.001Z"
+      "checkedAt": "2026-12-16T17:16:53.403Z"
     },
     {
       "slug": "swanandx-lemmeknow",
@@ -10277,9 +10277,9 @@ window.USECLIS_DATA = {
       "example": "lemmeknow UC11L3JDgDQMyH8iolKkVZ4w --json",
       "website": "https://github.com/swanandx/lemmeknow",
       "docs": "https://github.com/swanandx/lemmeknow/blob/1ed4a6b75540bae403d834857a0ddc371f1ac2f9/README.md",
-      "stars": 1134,
+      "stars": 1135,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:57.468Z"
+      "checkedAt": "2026-12-16T17:16:53.940Z"
     },
     {
       "slug": "solidiquis-erdtree",
@@ -10298,7 +10298,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/solidiquis/erdtree/blob/77199d97c3f14cfaf66a3c0c54c06d1f28d7e7ca/README.md",
       "stars": 2606,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:57.861Z"
+      "checkedAt": "2026-12-16T17:16:54.381Z"
     },
     {
       "slug": "zonemeen-musicn",
@@ -10317,7 +10317,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/zonemeen/musicn/blob/14b3faa00aebfdb235022eb255bc4a346ed66c69/README.md",
       "stars": 1766,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:58.313Z"
+      "checkedAt": "2026-12-16T17:16:54.858Z"
     },
     {
       "slug": "ycd-manage-fastapi",
@@ -10336,7 +10336,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/ycd/manage-fastapi/blob/b1c266fb5eb73ce09f6ccc2fcb28b76be9fade4b/README.md",
       "stars": 1906,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:58.606Z"
+      "checkedAt": "2026-12-16T17:16:55.176Z"
     },
     {
       "slug": "abhagsain-ai-cli",
@@ -10355,7 +10355,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/abhagsain/ai-cli/blob/39d1c6f858f95f1193e6a0738bedccb59dc33709/README.md",
       "stars": 1165,
       "license": "GPL-3.0",
-      "checkedAt": "2026-12-16T02:21:58.896Z"
+      "checkedAt": "2026-12-16T17:16:55.809Z"
     },
     {
       "slug": "annihil-github-spray",
@@ -10374,7 +10374,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/Annihil/github-spray/blob/3d03719567563fbc88fc317bf6cf1a41787e9213/readme.md",
       "stars": 1471,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:59.337Z"
+      "checkedAt": "2026-12-16T17:16:56.288Z"
     },
     {
       "slug": "wustho-epr",
@@ -10393,7 +10393,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/wustho/epr/blob/723c77d34d7f149a2c1bcadd99d288d26f66531d/README.md",
       "stars": 1422,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:21:59.769Z"
+      "checkedAt": "2026-12-16T17:16:56.736Z"
     },
     {
       "slug": "manrajgrover-football-cli",
@@ -10412,7 +10412,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/manrajgrover/football-cli/blob/37be3ab26b6e6e683d35b5de2c2608e84f8846e6/README.md",
       "stars": 1081,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:00.070Z"
+      "checkedAt": "2026-12-16T17:16:57.015Z"
     },
     {
       "slug": "c8r-kit",
@@ -10431,7 +10431,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/c8r/kit/blob/bd1e9d9088bf097dfaf007edc46596a7f72d1405/README.md",
       "stars": 1206,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:00.487Z"
+      "checkedAt": "2026-12-16T17:16:57.322Z"
     },
     {
       "slug": "maciek-roboblog-claude-code-usage-monitor",
@@ -10448,9 +10448,9 @@ window.USECLIS_DATA = {
       "example": "claude-monitor --plan pro --theme dark --timezone \"America/New_York\"",
       "website": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
       "docs": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor/blob/c59a83bf943f329f0e61f1a29c760353ee1860a5/README.md",
-      "stars": 8835,
+      "stars": 8834,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:01.123Z"
+      "checkedAt": "2026-12-16T17:16:58.036Z"
     },
     {
       "slug": "hardikvasa-google-images-download",
@@ -10467,9 +10467,9 @@ window.USECLIS_DATA = {
       "example": "googleimagesdownload --keywords \"test\" --limit 1",
       "website": "https://github.com/hardikvasa/google-images-download",
       "docs": "https://github.com/hardikvasa/google-images-download/blob/9057dad76ce4bcdd20e9c332f4172ecb7c6c0559/docs/installation.md",
-      "stars": 8704,
+      "stars": 8703,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:01.497Z"
+      "checkedAt": "2026-12-16T17:16:58.557Z"
     },
     {
       "slug": "orkohunter-keep",
@@ -10488,7 +10488,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/OrkoHunter/keep/blob/6d6823bc5222738e3ea3422871b4b885d140a831/README.md",
       "stars": 631,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:01.895Z"
+      "checkedAt": "2026-12-16T17:16:59.039Z"
     },
     {
       "slug": "mkaz-termgraph",
@@ -10507,7 +10507,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/mkaz/termgraph/blob/8ed81e21ce07db18393c7af9f77238f642546d3a/README.md",
       "stars": 3302,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:02.397Z"
+      "checkedAt": "2026-12-16T17:16:59.536Z"
     },
     {
       "slug": "krzysztof-o-spritesheet-js",
@@ -10526,7 +10526,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/krzysztof-o/spritesheet.js/blob/fa8411dcab0744286fbbd40a3b0fe013c7d54cb5/README.md",
       "stars": 569,
       "license": null,
-      "checkedAt": "2026-12-16T02:22:02.807Z"
+      "checkedAt": "2026-12-16T17:17:00.065Z"
     },
     {
       "slug": "regolith-labs-ore-cli-legacy",
@@ -10545,7 +10545,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/regolith-labs/ore-cli-legacy/blob/63a9c0eb86682949a6f2f3a0155ae9fa6f19acd7/README.md",
       "stars": 1493,
       "license": null,
-      "checkedAt": "2026-12-16T02:22:03.186Z"
+      "checkedAt": "2026-12-16T17:17:00.489Z"
     },
     {
       "slug": "sindresorhus-capture-website-cli",
@@ -10564,7 +10564,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sindresorhus/capture-website-cli/blob/032a6214826c77c099482f8a805326644501113d/readme.md",
       "stars": 857,
       "license": "MIT",
-      "checkedAt": "2026-12-16T02:22:03.638Z"
+      "checkedAt": "2026-12-16T17:17:01.090Z"
     },
     {
       "slug": "sontek-snowmachine",
@@ -10583,7 +10583,7 @@ window.USECLIS_DATA = {
       "docs": "https://github.com/sontek/snowmachine/blob/148abd32190b0a0a43700045e07eb915bdccbd8f/README.md",
       "stars": 609,
       "license": "BSD-3-Clause",
-      "checkedAt": "2026-12-16T02:22:03.944Z"
+      "checkedAt": "2026-12-16T17:17:01.401Z"
     }
   ],
   "categories": [
