@@ -6,10 +6,10 @@
     "bio": null,
     "location": null,
     "website": "https://cli.github.com/",
-    "followers": 1973,
+    "followers": 1995,
     "publicRepos": 11,
     "createdAt": "2020-01-09T18:03:11Z",
-    "checkedAt": "2026-12-20T12:17:29.585Z",
+    "checkedAt": "2026-12-27T13:17:30.880Z",
     "source": "https://github.com/cli"
   },
   "vercel-labs": {
@@ -19,10 +19,10 @@
     "bio": "Develop. Preview. Ship. Creators of Next.js.",
     "location": null,
     "website": "https://vercel.com",
-    "followers": 11553,
-    "publicRepos": 406,
+    "followers": 11685,
+    "publicRepos": 407,
     "createdAt": "2022-07-01T17:46:06Z",
-    "checkedAt": "2026-12-20T12:17:29.926Z",
+    "checkedAt": "2026-12-27T13:17:31.233Z",
     "source": "https://github.com/vercel-labs"
   },
   "burntsushi": {
@@ -32,10 +32,10 @@
     "bio": "I love to code.",
     "location": "Marlborough, MA",
     "website": "https://burntsushi.net",
-    "followers": 13904,
+    "followers": 13968,
     "publicRepos": 182,
     "createdAt": "2010-10-27T16:54:30Z",
-    "checkedAt": "2026-12-20T12:17:30.329Z",
+    "checkedAt": "2026-12-27T13:17:31.628Z",
     "source": "https://github.com/BurntSushi"
   },
   "jqlang": {
@@ -45,10 +45,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 594,
+    "followers": 612,
     "publicRepos": 5,
     "createdAt": "2022-05-02T22:42:30Z",
-    "checkedAt": "2026-12-20T12:17:30.666Z",
+    "checkedAt": "2026-12-27T13:17:31.894Z",
     "source": "https://github.com/jqlang"
   },
   "openai": {
@@ -58,10 +58,10 @@
     "bio": null,
     "location": null,
     "website": "https://openai.com/",
-    "followers": 149789,
-    "publicRepos": 283,
+    "followers": 151432,
+    "publicRepos": 284,
     "createdAt": "2015-10-03T19:34:05Z",
-    "checkedAt": "2026-12-20T12:17:31.024Z",
+    "checkedAt": "2026-12-27T13:17:32.199Z",
     "source": "https://github.com/openai"
   },
   "google-gemini": {
@@ -71,10 +71,10 @@
     "bio": "Get started building with the Gemini API",
     "location": "United States of America",
     "website": "https://ai.google.dev/gemini-api/docs",
-    "followers": 17718,
+    "followers": 18117,
     "publicRepos": 52,
     "createdAt": "2024-02-29T23:57:46Z",
-    "checkedAt": "2026-12-20T12:17:31.379Z",
+    "checkedAt": "2026-12-27T13:17:32.581Z",
     "source": "https://github.com/google-gemini"
   },
   "aider-ai": {
@@ -84,10 +84,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://aider.chat/",
-    "followers": 950,
+    "followers": 955,
     "publicRepos": 8,
     "createdAt": "2024-06-08T17:48:56Z",
-    "checkedAt": "2026-12-20T12:17:31.877Z",
+    "checkedAt": "2026-12-27T13:17:32.869Z",
     "source": "https://github.com/Aider-AI"
   },
   "anomalyco": {
@@ -97,10 +97,10 @@
     "bio": "For whatever you build.",
     "location": null,
     "website": "https://anoma.ly",
-    "followers": 8557,
-    "publicRepos": 110,
+    "followers": 9422,
+    "publicRepos": 115,
     "createdAt": "2020-06-07T19:32:58Z",
-    "checkedAt": "2026-12-20T12:17:32.226Z",
+    "checkedAt": "2026-12-27T13:17:33.174Z",
     "source": "https://github.com/anomalyco"
   },
   "simonw": {
@@ -110,10 +110,10 @@
     "bio": null,
     "location": "Half Moon Bay, California",
     "website": "https://simonwillison.net/",
-    "followers": 18485,
-    "publicRepos": 1007,
+    "followers": 18676,
+    "publicRepos": 1008,
     "createdAt": "2008-05-07T17:22:14Z",
-    "checkedAt": "2026-12-20T12:17:32.606Z",
+    "checkedAt": "2026-12-27T13:17:33.617Z",
     "source": "https://github.com/simonw"
   },
   "microsoft": {
@@ -123,23 +123,23 @@
     "bio": "Open source projects and samples from Microsoft",
     "location": "Redmond, WA",
     "website": "https://opensource.microsoft.com",
-    "followers": 136422,
-    "publicRepos": 8542,
+    "followers": 136915,
+    "publicRepos": 8545,
     "createdAt": "2013-12-10T19:06:48Z",
-    "checkedAt": "2026-12-20T12:17:32.901Z",
+    "checkedAt": "2026-12-27T13:17:33.867Z",
     "source": "https://github.com/microsoft"
   },
   "browser-use": {
     "login": "browser-use",
     "name": "Browser Use",
     "type": "Organization",
-    "bio": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+    "bio": "Stealth browser infrastructure for AI agents.",
     "location": "United States of America",
     "website": "https://browser-use.com",
-    "followers": 4848,
+    "followers": 4865,
     "publicRepos": 69,
     "createdAt": "2024-12-17T16:30:16Z",
-    "checkedAt": "2026-12-20T12:17:33.247Z",
+    "checkedAt": "2026-12-27T13:17:34.157Z",
     "source": "https://github.com/browser-use"
   },
   "git": {
@@ -149,10 +149,10 @@
     "bio": null,
     "location": null,
     "website": "https://git-scm.com",
-    "followers": 5961,
+    "followers": 5997,
     "publicRepos": 9,
     "createdAt": "2008-07-23T14:16:55Z",
-    "checkedAt": "2026-12-20T12:17:33.465Z",
+    "checkedAt": "2026-12-27T13:17:34.449Z",
     "source": "https://github.com/git"
   },
   "git-town": {
@@ -165,7 +165,7 @@
     "followers": 22,
     "publicRepos": 2,
     "createdAt": "2020-04-19T22:43:39Z",
-    "checkedAt": "2026-12-20T12:17:33.779Z",
+    "checkedAt": "2026-12-27T13:17:34.772Z",
     "source": "https://github.com/git-town"
   },
   "cloudflare": {
@@ -175,10 +175,10 @@
     "bio": null,
     "location": "San Francisco, London, Austin, Lisbon, Singapore",
     "website": "https://www.cloudflare.com",
-    "followers": 20732,
+    "followers": 20927,
     "publicRepos": 584,
     "createdAt": "2010-06-25T01:24:59Z",
-    "checkedAt": "2026-12-20T12:17:34.191Z",
+    "checkedAt": "2026-12-27T13:17:35.104Z",
     "source": "https://github.com/cloudflare"
   },
   "vercel": {
@@ -188,10 +188,10 @@
     "bio": "Agentic infrastructure for every app and agent.",
     "location": null,
     "website": "https://vercel.com",
-    "followers": 32802,
+    "followers": 32960,
     "publicRepos": 248,
     "createdAt": "2015-10-05T19:40:30Z",
-    "checkedAt": "2026-12-20T12:17:34.573Z",
+    "checkedAt": "2026-12-27T13:17:35.413Z",
     "source": "https://github.com/vercel"
   },
   "supabase": {
@@ -201,10 +201,10 @@
     "bio": "The Postgres Development Platform.",
     "location": "United States of America",
     "website": "https://supabase.com",
-    "followers": 13623,
-    "publicRepos": 184,
+    "followers": 13728,
+    "publicRepos": 183,
     "createdAt": "2019-08-24T09:21:56Z",
-    "checkedAt": "2026-12-20T12:17:34.897Z",
+    "checkedAt": "2026-12-27T13:17:35.717Z",
     "source": "https://github.com/supabase"
   },
   "docker": {
@@ -214,10 +214,10 @@
     "bio": "Docker helps developers bring their ideas to life by conquering the complexity of app development.",
     "location": "United States of America",
     "website": "https://www.docker.com",
-    "followers": 16397,
+    "followers": 16463,
     "publicRepos": 158,
     "createdAt": "2013-09-10T17:53:43Z",
-    "checkedAt": "2026-12-20T12:17:35.254Z",
+    "checkedAt": "2026-12-27T13:17:36.045Z",
     "source": "https://github.com/docker"
   },
   "kubernetes": {
@@ -227,10 +227,10 @@
     "bio": "Production-Grade Container Scheduling and Management",
     "location": null,
     "website": "https://kubernetes.io",
-    "followers": 15112,
+    "followers": 15152,
     "publicRepos": 82,
     "createdAt": "2015-08-03T17:55:43Z",
-    "checkedAt": "2026-12-20T12:17:35.598Z",
+    "checkedAt": "2026-12-27T13:17:36.307Z",
     "source": "https://github.com/kubernetes"
   },
   "sharkdp": {
@@ -240,10 +240,10 @@
     "bio": null,
     "location": "Stuttgart, Germany",
     "website": "https://david-peter.de/",
-    "followers": 8578,
+    "followers": 8632,
     "publicRepos": 124,
     "createdAt": "2013-04-20T11:07:58Z",
-    "checkedAt": "2026-12-20T12:17:35.969Z",
+    "checkedAt": "2026-12-27T13:17:36.793Z",
     "source": "https://github.com/sharkdp"
   },
   "ast-grep": {
@@ -253,10 +253,10 @@
     "bio": "A lightning fast code search/rewrite tool!",
     "location": null,
     "website": "https://ast-grep.github.io",
-    "followers": 177,
+    "followers": 179,
     "publicRepos": 16,
     "createdAt": "2022-09-20T17:31:26Z",
-    "checkedAt": "2026-12-20T12:17:36.302Z",
+    "checkedAt": "2026-12-27T13:17:37.081Z",
     "source": "https://github.com/ast-grep"
   },
   "boyter": {
@@ -266,10 +266,10 @@
     "bio": "Codemonkey",
     "location": "Sydney",
     "website": "https://boyter.org/",
-    "followers": 764,
+    "followers": 765,
     "publicRepos": 108,
     "createdAt": "2011-02-11T03:53:40Z",
-    "checkedAt": "2026-12-20T12:17:36.678Z",
+    "checkedAt": "2026-12-27T13:17:37.392Z",
     "source": "https://github.com/boyter"
   },
   "mikefarah": {
@@ -279,10 +279,10 @@
     "bio": null,
     "location": "Melbourne, Australia",
     "website": "https://www.linkedin.com/in/mike-farah-b5a75b2?trk=hp-identity-name",
-    "followers": 286,
+    "followers": 292,
     "publicRepos": 18,
     "createdAt": "2011-10-25T22:18:17Z",
-    "checkedAt": "2026-12-20T12:17:37.146Z",
+    "checkedAt": "2026-12-27T13:17:37.654Z",
     "source": "https://github.com/mikefarah"
   },
   "httpie": {
@@ -292,10 +292,10 @@
     "bio": "Making APIs simple and intuitive for those building the tools, apps and technologies of our time. ",
     "location": null,
     "website": "https://httpie.io",
-    "followers": 2445,
+    "followers": 2446,
     "publicRepos": 15,
     "createdAt": "2016-12-08T11:43:15Z",
-    "checkedAt": "2026-12-20T12:17:37.486Z",
+    "checkedAt": "2026-12-27T13:17:38.042Z",
     "source": "https://github.com/httpie"
   },
   "curl": {
@@ -305,10 +305,10 @@
     "bio": "groks those URLs",
     "location": null,
     "website": "https://curl.se/",
-    "followers": 1695,
+    "followers": 1725,
     "publicRepos": 25,
     "createdAt": "2016-01-27T22:34:53Z",
-    "checkedAt": "2026-12-20T12:17:37.828Z",
+    "checkedAt": "2026-12-27T13:17:38.327Z",
     "source": "https://github.com/curl"
   },
   "astral-sh": {
@@ -318,10 +318,10 @@
     "bio": "High-performance developer tools for the Python ecosystem, from @OpenAI.",
     "location": "United States of America",
     "website": "https://astral.sh",
-    "followers": 11185,
+    "followers": 11229,
     "publicRepos": 103,
     "createdAt": "2022-10-17T02:12:50Z",
-    "checkedAt": "2026-12-20T12:17:38.150Z",
+    "checkedAt": "2026-12-27T13:17:38.599Z",
     "source": "https://github.com/astral-sh"
   },
   "pnpm": {
@@ -331,10 +331,10 @@
     "bio": "Fast, disk space efficient package manager",
     "location": null,
     "website": "https://pnpm.io",
-    "followers": 1072,
+    "followers": 1075,
     "publicRepos": 122,
     "createdAt": "2016-08-29T21:10:42Z",
-    "checkedAt": "2026-12-20T12:17:38.479Z",
+    "checkedAt": "2026-12-27T13:17:38.917Z",
     "source": "https://github.com/pnpm"
   },
   "oven-sh": {
@@ -344,10 +344,10 @@
     "bio": "The company behind Bun, the incredibly fast JavaScript runtime, bundler, transpiler and package manager.",
     "location": "United States of America",
     "website": "https://bun.com/",
-    "followers": 3862,
+    "followers": 3871,
     "publicRepos": 36,
     "createdAt": "2022-07-08T09:28:16Z",
-    "checkedAt": "2026-12-20T12:17:38.832Z",
+    "checkedAt": "2026-12-27T13:17:39.194Z",
     "source": "https://github.com/oven-sh"
   },
   "jdx": {
@@ -357,10 +357,10 @@
     "bio": null,
     "location": "Dallas, TX",
     "website": "https://jdx.dev",
-    "followers": 4574,
-    "publicRepos": 702,
+    "followers": 4603,
+    "publicRepos": 701,
     "createdAt": "2010-03-04T23:56:27Z",
-    "checkedAt": "2026-12-20T12:17:39.083Z",
+    "checkedAt": "2026-12-27T13:17:39.526Z",
     "source": "https://github.com/jdx"
   },
   "biomejs": {
@@ -370,10 +370,10 @@
     "bio": "Toolchain of the web",
     "location": null,
     "website": "https://biomejs.dev",
-    "followers": 698,
+    "followers": 699,
     "publicRepos": 20,
     "createdAt": "2023-07-21T14:24:32Z",
-    "checkedAt": "2026-12-20T12:17:39.507Z",
+    "checkedAt": "2026-12-27T13:17:39.842Z",
     "source": "https://github.com/biomejs"
   },
   "semgrep": {
@@ -383,10 +383,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://semgrep.dev",
-    "followers": 545,
+    "followers": 549,
     "publicRepos": 199,
     "createdAt": "2017-06-28T19:02:39Z",
-    "checkedAt": "2026-12-20T12:17:39.904Z",
+    "checkedAt": "2026-12-27T13:17:40.153Z",
     "source": "https://github.com/semgrep"
   },
   "gitleaks": {
@@ -396,10 +396,10 @@
     "bio": "Scanning code, past or present, for secrets",
     "location": "United States of America",
     "website": "https://gitleaks.io",
-    "followers": 436,
+    "followers": 443,
     "publicRepos": 6,
     "createdAt": "2021-09-09T12:50:22Z",
-    "checkedAt": "2026-12-20T12:17:40.227Z",
+    "checkedAt": "2026-12-27T13:17:40.446Z",
     "source": "https://github.com/gitleaks"
   },
   "rclone": {
@@ -409,10 +409,10 @@
     "bio": "Github organization for development of rclone and related projects",
     "location": null,
     "website": "https://rclone.org",
-    "followers": 804,
+    "followers": 811,
     "publicRepos": 28,
     "createdAt": "2017-01-05T12:51:15Z",
-    "checkedAt": "2026-12-20T12:17:40.572Z",
+    "checkedAt": "2026-12-27T13:17:40.706Z",
     "source": "https://github.com/rclone"
   },
   "jgm": {
@@ -422,10 +422,10 @@
     "bio": null,
     "location": "Berkeley, CA",
     "website": null,
-    "followers": 3409,
+    "followers": 3425,
     "publicRepos": 104,
     "createdAt": "2008-03-13T21:28:32Z",
-    "checkedAt": "2026-12-20T12:17:40.841Z",
+    "checkedAt": "2026-12-27T13:17:40.948Z",
     "source": "https://github.com/jgm"
   },
   "charmbracelet": {
@@ -435,10 +435,10 @@
     "bio": "We make the command line glamorous.",
     "location": "/dev/tty",
     "website": "https://charm.land/",
-    "followers": 16673,
+    "followers": 16694,
     "publicRepos": 61,
     "createdAt": "2019-11-04T23:27:11Z",
-    "checkedAt": "2026-12-20T12:17:41.317Z",
+    "checkedAt": "2026-12-27T13:17:41.300Z",
     "source": "https://github.com/charmbracelet"
   },
   "firecrawl": {
@@ -448,10 +448,10 @@
     "bio": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. 🔥",
     "location": "United States of America",
     "website": "firecrawl.dev",
-    "followers": 4242,
-    "publicRepos": 127,
+    "followers": 4280,
+    "publicRepos": 128,
     "createdAt": "2023-05-30T17:52:44Z",
-    "checkedAt": "2026-12-20T12:17:41.693Z",
+    "checkedAt": "2026-12-27T13:17:41.588Z",
     "source": "https://github.com/firecrawl"
   },
   "openclaw": {
@@ -461,10 +461,10 @@
     "bio": "Your personal, open source AI assistant.",
     "location": null,
     "website": "https://openclaw.ai",
-    "followers": 24509,
+    "followers": 24552,
     "publicRepos": 100,
     "createdAt": "2026-01-04T02:59:23Z",
-    "checkedAt": "2026-12-20T12:17:42.026Z",
+    "checkedAt": "2026-12-27T13:17:41.873Z",
     "source": "https://github.com/openclaw"
   },
   "tobi": {
@@ -474,10 +474,10 @@
     "bio": null,
     "location": "Ottawa, Canada",
     "website": "tobi.lutke.com",
-    "followers": 6775,
-    "publicRepos": 140,
+    "followers": 6800,
+    "publicRepos": 143,
     "createdAt": "2008-02-17T20:58:38Z",
-    "checkedAt": "2026-12-20T12:17:42.457Z",
+    "checkedAt": "2026-12-27T13:17:42.609Z",
     "source": "https://github.com/tobi"
   },
   "yamadashy": {
@@ -487,10 +487,10 @@
     "bio": "Developer.",
     "location": "Tokyo/Japan",
     "website": null,
-    "followers": 544,
-    "publicRepos": 54,
+    "followers": 549,
+    "publicRepos": 55,
     "createdAt": "2013-07-16T05:55:41Z",
-    "checkedAt": "2026-12-20T12:17:42.833Z",
+    "checkedAt": "2026-12-27T13:17:42.945Z",
     "source": "https://github.com/yamadashy"
   },
   "steipete": {
@@ -500,10 +500,10 @@
     "bio": "Came back from retirement to mess with AI. Clawdfather @OpenClaw\r\n\r\nPreviously: Founder of @PSPDFKit.",
     "location": "London / San Francisco",
     "website": "http://steipete.me",
-    "followers": 53924,
+    "followers": 53972,
     "publicRepos": 229,
     "createdAt": "2009-02-27T08:34:22Z",
-    "checkedAt": "2026-12-20T12:17:43.213Z",
+    "checkedAt": "2026-12-27T13:17:43.271Z",
     "source": "https://github.com/steipete"
   },
   "googleworkspace": {
@@ -513,10 +513,10 @@
     "bio": "Developer samples for Google Workspace APIs ",
     "location": "☁️",
     "website": "https://developers.google.com/workspace",
-    "followers": 5795,
+    "followers": 5823,
     "publicRepos": 61,
     "createdAt": "2013-02-26T19:20:34Z",
-    "checkedAt": "2026-12-20T12:17:43.571Z",
+    "checkedAt": "2026-12-27T13:17:43.579Z",
     "source": "https://github.com/googleworkspace"
   },
   "schpet": {
@@ -529,7 +529,7 @@
     "followers": 65,
     "publicRepos": 107,
     "createdAt": "2011-07-17T22:16:18Z",
-    "checkedAt": "2026-12-20T12:17:44.009Z",
+    "checkedAt": "2026-12-27T13:17:43.968Z",
     "source": "https://github.com/schpet"
   },
   "gastownhall": {
@@ -539,10 +539,10 @@
     "bio": "Building community for Gas Town, your AI agent orchestrator.",
     "location": "United States of America",
     "website": "https://gastownhall.ai",
-    "followers": 701,
+    "followers": 710,
     "publicRepos": 27,
     "createdAt": "2026-01-19T19:46:26Z",
-    "checkedAt": "2026-12-20T12:17:44.362Z",
+    "checkedAt": "2026-12-27T13:17:44.220Z",
     "source": "https://github.com/gastownhall"
   },
   "pimalaya": {
@@ -552,10 +552,10 @@
     "bio": "Pimalaya is an ambitious project that aims to improve open-source tools related to Personal Information Management.",
     "location": null,
     "website": "https://pimalaya.org",
-    "followers": 355,
-    "publicRepos": 93,
+    "followers": 362,
+    "publicRepos": 73,
     "createdAt": "2024-08-25T21:44:11Z",
-    "checkedAt": "2026-12-20T12:17:44.714Z",
+    "checkedAt": "2026-12-27T13:17:44.528Z",
     "source": "https://github.com/pimalaya"
   },
   "railwayapp": {
@@ -565,10 +565,10 @@
     "bio": "Let agents ship products as fast as they write code",
     "location": "Cloud",
     "website": "https://railway.com",
-    "followers": 4601,
+    "followers": 4622,
     "publicRepos": 48,
     "createdAt": "2020-06-10T06:32:12Z",
-    "checkedAt": "2026-12-20T12:17:45.163Z",
+    "checkedAt": "2026-12-27T13:17:44.872Z",
     "source": "https://github.com/railwayapp"
   },
   "aws": {
@@ -591,10 +591,10 @@
     "bio": "APIs, SDKs and open source projects from Microsoft Azure",
     "location": "United States of America",
     "website": "https://docs.microsoft.com/en-us/azure/",
-    "followers": 15758,
-    "publicRepos": 2740,
+    "followers": 15786,
+    "publicRepos": 2739,
     "createdAt": "2014-03-03T22:17:42Z",
-    "checkedAt": "2026-12-20T12:17:45.511Z",
+    "checkedAt": "2026-12-27T13:17:45.149Z",
     "source": "https://github.com/Azure"
   },
   "digitalocean": {
@@ -604,10 +604,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://digitalocean.com",
-    "followers": 2971,
-    "publicRepos": 376,
+    "followers": 2978,
+    "publicRepos": 378,
     "createdAt": "2013-06-08T21:05:06Z",
-    "checkedAt": "2026-12-20T12:17:45.901Z",
+    "checkedAt": "2026-12-27T13:17:45.512Z",
     "source": "https://github.com/digitalocean"
   },
   "hetznercloud": {
@@ -617,10 +617,10 @@
     "bio": "Tools and libraries for Hetzner Cloud",
     "location": "Germany",
     "website": "https://console.hetzner.com/",
-    "followers": 869,
+    "followers": 873,
     "publicRepos": 33,
     "createdAt": "2016-09-12T17:07:15Z",
-    "checkedAt": "2026-12-20T12:17:46.233Z",
+    "checkedAt": "2026-12-27T13:17:45.882Z",
     "source": "https://github.com/hetznercloud"
   },
   "scaleway": {
@@ -630,10 +630,10 @@
     "bio": "APIs, SDKs and open source projects from Scaleway",
     "location": "Paris, France",
     "website": "https://scaleway.com",
-    "followers": 335,
-    "publicRepos": 125,
+    "followers": 336,
+    "publicRepos": 126,
     "createdAt": "2013-08-07T21:43:43Z",
-    "checkedAt": "2026-12-20T12:17:46.579Z",
+    "checkedAt": "2026-12-27T13:17:46.270Z",
     "source": "https://github.com/scaleway"
   },
   "linode": {
@@ -643,10 +643,10 @@
     "bio": null,
     "location": "Philadelphia, PA",
     "website": "https://www.linode.com",
-    "followers": 747,
+    "followers": 748,
     "publicRepos": 122,
     "createdAt": "2013-08-07T18:11:55Z",
-    "checkedAt": "2026-12-20T12:17:46.927Z",
+    "checkedAt": "2026-12-27T13:17:46.657Z",
     "source": "https://github.com/linode"
   },
   "ovh": {
@@ -656,10 +656,10 @@
     "bio": null,
     "location": null,
     "website": "https://www.ovhcloud.com",
-    "followers": 1773,
+    "followers": 1782,
     "publicRepos": 185,
     "createdAt": "2012-05-02T10:26:41Z",
-    "checkedAt": "2026-12-20T12:17:47.282Z",
+    "checkedAt": "2026-12-27T13:17:46.928Z",
     "source": "https://github.com/ovh"
   },
   "netlify": {
@@ -669,10 +669,10 @@
     "bio": "Build with AI or code, deploy instantly. One platform with everything you need to make real apps live.",
     "location": "San Francisco",
     "website": "https://www.netlify.com",
-    "followers": 16543,
-    "publicRepos": 381,
+    "followers": 16647,
+    "publicRepos": 382,
     "createdAt": "2014-06-15T06:49:35Z",
-    "checkedAt": "2026-12-20T12:17:47.736Z",
+    "checkedAt": "2026-12-27T13:17:47.314Z",
     "source": "https://github.com/netlify"
   },
   "render-oss": {
@@ -682,10 +682,10 @@
     "bio": "Render's Public Repos",
     "location": "United States of America",
     "website": "https://render.com",
-    "followers": 241,
+    "followers": 242,
     "publicRepos": 20,
     "createdAt": "2022-09-20T23:19:15Z",
-    "checkedAt": "2026-12-20T12:17:48.065Z",
+    "checkedAt": "2026-12-27T13:17:47.628Z",
     "source": "https://github.com/render-oss"
   },
   "firebase": {
@@ -695,10 +695,10 @@
     "bio": null,
     "location": "San Francisco, CA",
     "website": "firebase.google.com",
-    "followers": 7537,
+    "followers": 7556,
     "publicRepos": 103,
     "createdAt": "2012-01-16T21:44:16Z",
-    "checkedAt": "2026-12-20T12:17:48.449Z",
+    "checkedAt": "2026-12-27T13:17:47.919Z",
     "source": "https://github.com/firebase"
   },
   "neondatabase": {
@@ -708,10 +708,10 @@
     "bio": null,
     "location": null,
     "website": "https://neon.tech",
-    "followers": 2249,
-    "publicRepos": 247,
+    "followers": 2288,
+    "publicRepos": 248,
     "createdAt": "2021-01-19T17:40:35Z",
-    "checkedAt": "2026-12-20T12:17:48.803Z",
+    "checkedAt": "2026-12-27T13:17:48.242Z",
     "source": "https://github.com/neondatabase"
   },
   "elastic": {
@@ -721,10 +721,10 @@
     "bio": null,
     "location": null,
     "website": "https://www.elastic.co/",
-    "followers": 5956,
-    "publicRepos": 990,
+    "followers": 5980,
+    "publicRepos": 989,
     "createdAt": "2014-02-23T17:48:57Z",
-    "checkedAt": "2026-12-20T12:17:49.165Z",
+    "checkedAt": "2026-12-27T13:17:48.545Z",
     "source": "https://github.com/elastic"
   },
   "stripe": {
@@ -734,10 +734,10 @@
     "bio": null,
     "location": "San Francisco, CA",
     "website": "https://stripe.dev",
-    "followers": 3834,
+    "followers": 3855,
     "publicRepos": 105,
     "createdAt": "2011-06-17T15:42:37Z",
-    "checkedAt": "2026-12-20T12:17:49.493Z",
+    "checkedAt": "2026-12-27T13:17:48.832Z",
     "source": "https://github.com/stripe"
   },
   "wp-cli": {
@@ -748,9 +748,9 @@
     "location": null,
     "website": "https://wp-cli.org/",
     "followers": 223,
-    "publicRepos": 68,
+    "publicRepos": 69,
     "createdAt": "2012-03-24T10:42:59Z",
-    "checkedAt": "2026-12-20T12:17:49.922Z",
+    "checkedAt": "2026-12-27T13:17:49.145Z",
     "source": "https://github.com/wp-cli"
   },
   "shopify": {
@@ -760,10 +760,10 @@
     "bio": null,
     "location": "The Internet",
     "website": "https://shopify.engineering/",
-    "followers": 8865,
+    "followers": 8885,
     "publicRepos": 1241,
     "createdAt": "2008-04-21T18:02:10Z",
-    "checkedAt": "2026-12-20T12:17:50.188Z",
+    "checkedAt": "2026-12-27T13:17:49.429Z",
     "source": "https://github.com/Shopify"
   },
   "salesforcecli": {
@@ -773,10 +773,10 @@
     "bio": "The Salesforce CLI is a collection of command line interfaces and tools that simplify development and build automation when working with your Salesforce org",
     "location": null,
     "website": "https://developer.salesforce.com/tools/salesforcecli",
-    "followers": 284,
+    "followers": 286,
     "publicRepos": 79,
     "createdAt": "2020-01-22T17:17:16Z",
-    "checkedAt": "2026-12-20T12:17:50.519Z",
+    "checkedAt": "2026-12-27T13:17:49.700Z",
     "source": "https://github.com/salesforcecli"
   },
   "pnp": {
@@ -786,10 +786,10 @@
     "bio": "Microsoft 365 & Power Platform Community open-source projects and samples",
     "location": "Interweb",
     "website": "http://aka.ms/community/home",
-    "followers": 1951,
+    "followers": 1952,
     "publicRepos": 127,
     "createdAt": "2017-08-29T13:57:13Z",
-    "checkedAt": "2026-12-20T12:17:50.852Z",
+    "checkedAt": "2026-12-27T13:17:50.004Z",
     "source": "https://github.com/pnp"
   },
   "twilio": {
@@ -799,10 +799,10 @@
     "bio": null,
     "location": "San Francisco",
     "website": "http://www.twilio.com",
-    "followers": 1000,
+    "followers": 1002,
     "publicRepos": 240,
     "createdAt": "2009-07-27T17:04:49Z",
-    "checkedAt": "2026-12-20T12:17:51.266Z",
+    "checkedAt": "2026-12-27T13:17:50.334Z",
     "source": "https://github.com/twilio"
   },
   "algolia": {
@@ -812,10 +812,10 @@
     "bio": "Open source tools for building search. Learn more at community.algolia.com",
     "location": "United States of America",
     "website": "https://www.algolia.com",
-    "followers": 877,
-    "publicRepos": 549,
+    "followers": 878,
+    "publicRepos": 550,
     "createdAt": "2012-07-24T14:07:23Z",
-    "checkedAt": "2026-12-20T12:17:51.621Z",
+    "checkedAt": "2026-12-27T13:17:50.604Z",
     "source": "https://github.com/algolia"
   },
   "contentful": {
@@ -825,10 +825,10 @@
     "bio": "The Composable Content Platform ✨ Our API-first technology empowers builders to connect, create, and extend content with ease delivering impactful experiences.",
     "location": null,
     "website": "https://www.contentful.com",
-    "followers": 827,
+    "followers": 829,
     "publicRepos": 273,
     "createdAt": "2010-11-08T10:03:41Z",
-    "checkedAt": "2026-12-20T12:17:51.963Z",
+    "checkedAt": "2026-12-27T13:17:50.890Z",
     "source": "https://github.com/contentful"
   },
   "sanity-io": {
@@ -838,10 +838,10 @@
     "bio": "A fully customizable all-code backend for content-driven websites and apps. Get started for free.",
     "location": "San Francisco / Oslo",
     "website": "https://www.sanity.io/",
-    "followers": 1458,
+    "followers": 1461,
     "publicRepos": 366,
     "createdAt": "2016-02-11T12:41:19Z",
-    "checkedAt": "2026-12-20T12:17:52.300Z",
+    "checkedAt": "2026-12-27T13:17:51.175Z",
     "source": "https://github.com/sanity-io"
   },
   "podman-container-tools": {
@@ -851,10 +851,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 215,
+    "followers": 220,
     "publicRepos": 13,
     "createdAt": "2026-04-20T15:10:12Z",
-    "checkedAt": "2026-12-20T12:17:52.623Z",
+    "checkedAt": "2026-12-27T13:17:51.471Z",
     "source": "https://github.com/podman-container-tools"
   },
   "helm": {
@@ -864,10 +864,10 @@
     "bio": "The package manager for Kubernetes",
     "location": null,
     "website": "https://helm.sh",
-    "followers": 1229,
+    "followers": 1231,
     "publicRepos": 36,
     "createdAt": "2015-11-15T18:03:39Z",
-    "checkedAt": "2026-12-20T12:17:52.955Z",
+    "checkedAt": "2026-12-27T13:17:51.777Z",
     "source": "https://github.com/helm"
   },
   "opentofu": {
@@ -877,10 +877,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://opentofu.org",
-    "followers": 3822,
+    "followers": 3824,
     "publicRepos": 114,
     "createdAt": "2023-08-11T22:55:07Z",
-    "checkedAt": "2026-12-20T12:17:53.334Z",
+    "checkedAt": "2026-12-27T13:17:52.098Z",
     "source": "https://github.com/opentofu"
   },
   "pulumi": {
@@ -890,10 +890,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://pulumi.com/",
-    "followers": 1343,
-    "publicRepos": 444,
+    "followers": 1341,
+    "publicRepos": 446,
     "createdAt": "2016-09-05T00:08:26Z",
-    "checkedAt": "2026-12-20T12:17:53.666Z",
+    "checkedAt": "2026-12-27T13:17:52.391Z",
     "source": "https://github.com/pulumi"
   },
   "ansible": {
@@ -903,10 +903,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://www.ansible.com/",
-    "followers": 4075,
+    "followers": 4098,
     "publicRepos": 308,
     "createdAt": "2012-03-06T14:55:51Z",
-    "checkedAt": "2026-12-20T12:17:53.969Z",
+    "checkedAt": "2026-12-27T13:17:52.618Z",
     "source": "https://github.com/ansible"
   },
   "argoproj": {
@@ -916,10 +916,10 @@
     "bio": "Get stuff done with Kubernetes!",
     "location": "@argoproj",
     "website": "https://argoproj.github.io/",
-    "followers": 4452,
-    "publicRepos": 38,
+    "followers": 4460,
+    "publicRepos": 39,
     "createdAt": "2017-07-18T17:41:31Z",
-    "checkedAt": "2026-12-20T12:17:54.312Z",
+    "checkedAt": "2026-12-27T13:17:52.884Z",
     "source": "https://github.com/argoproj"
   },
   "fluxcd": {
@@ -932,7 +932,7 @@
     "followers": 938,
     "publicRepos": 51,
     "createdAt": "2019-06-24T10:08:50Z",
-    "checkedAt": "2026-12-20T12:17:54.704Z",
+    "checkedAt": "2026-12-27T13:17:53.255Z",
     "source": "https://github.com/fluxcd"
   },
   "kubernetes-sigs": {
@@ -942,10 +942,10 @@
     "bio": "Org for Kubernetes SIG-related work",
     "location": null,
     "website": null,
-    "followers": 4892,
-    "publicRepos": 212,
+    "followers": 4899,
+    "publicRepos": 213,
     "createdAt": "2018-01-31T21:47:56Z",
-    "checkedAt": "2026-12-20T12:17:54.913Z",
+    "checkedAt": "2026-12-27T13:17:53.524Z",
     "source": "https://github.com/kubernetes-sigs"
   },
   "getsops": {
@@ -955,10 +955,10 @@
     "bio": "Simple and flexible tool for managing secrets",
     "location": null,
     "website": "https://getsops.io",
-    "followers": 235,
+    "followers": 237,
     "publicRepos": 7,
     "createdAt": "2023-03-28T13:11:16Z",
-    "checkedAt": "2026-12-20T12:17:55.255Z",
+    "checkedAt": "2026-12-27T13:17:53.807Z",
     "source": "https://github.com/getsops"
   },
   "filosottile": {
@@ -968,10 +968,10 @@
     "bio": "Cryptogopher. @geomys founder. @recursecenter alum.\r\nRC F'13, F2'17.",
     "location": "Rome, Italy",
     "website": "https://filippo.io",
-    "followers": 9786,
-    "publicRepos": 132,
+    "followers": 9832,
+    "publicRepos": 131,
     "createdAt": "2011-11-28T13:06:49Z",
-    "checkedAt": "2026-12-20T12:17:55.701Z",
+    "checkedAt": "2026-12-27T13:17:54.129Z",
     "source": "https://github.com/FiloSottile"
   },
   "bitwarden": {
@@ -981,10 +981,10 @@
     "bio": "Open source security solutions for individuals, teams, and business organizations. Explore Password Manager, Secrets Manager, and passkey innovations.",
     "location": "Earth",
     "website": "https://bitwarden.com",
-    "followers": 11726,
+    "followers": 11769,
     "publicRepos": 70,
     "createdAt": "2015-11-23T23:43:05Z",
-    "checkedAt": "2026-12-20T12:17:56.051Z",
+    "checkedAt": "2026-12-27T13:17:54.420Z",
     "source": "https://github.com/bitwarden"
   },
   "dopplerhq": {
@@ -997,7 +997,7 @@
     "followers": 1140,
     "publicRepos": 29,
     "createdAt": "2017-11-27T07:45:39Z",
-    "checkedAt": "2026-12-20T12:17:56.453Z",
+    "checkedAt": "2026-12-27T13:17:54.758Z",
     "source": "https://github.com/DopplerHQ"
   },
   "infisical": {
@@ -1007,10 +1007,10 @@
     "bio": "Infisical is the open-source secrets management platform: Sync secrets across your team/infrastructure, prevent secret leaks, and manage internal PKI",
     "location": "United States of America",
     "website": "https://www.infisical.com",
-    "followers": 659,
+    "followers": 660,
     "publicRepos": 86,
     "createdAt": "2022-06-20T17:29:43Z",
-    "checkedAt": "2026-12-20T12:17:56.770Z",
+    "checkedAt": "2026-12-27T13:17:55.012Z",
     "source": "https://github.com/Infisical"
   },
   "aquasecurity": {
@@ -1020,10 +1020,10 @@
     "bio": "Next-generation cloud native security",
     "location": null,
     "website": "https://aquasec.com",
-    "followers": 2483,
+    "followers": 2496,
     "publicRepos": 216,
     "createdAt": "2015-06-07T11:19:41Z",
-    "checkedAt": "2026-12-20T12:17:57.123Z",
+    "checkedAt": "2026-12-27T13:17:55.352Z",
     "source": "https://github.com/aquasecurity"
   },
   "anchore": {
@@ -1033,10 +1033,10 @@
     "bio": null,
     "location": null,
     "website": "https://anchore.com/",
-    "followers": 636,
+    "followers": 638,
     "publicRepos": 113,
     "createdAt": "2015-12-08T13:35:16Z",
-    "checkedAt": "2026-12-20T12:17:57.474Z",
+    "checkedAt": "2026-12-27T13:17:55.666Z",
     "source": "https://github.com/anchore"
   },
   "trufflesecurity": {
@@ -1046,10 +1046,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://trufflesecurity.com",
-    "followers": 899,
+    "followers": 905,
     "publicRepos": 53,
     "createdAt": "2021-02-17T22:06:28Z",
-    "checkedAt": "2026-12-20T12:17:57.876Z",
+    "checkedAt": "2026-12-27T13:17:55.953Z",
     "source": "https://github.com/trufflesecurity"
   },
   "sigstore": {
@@ -1059,10 +1059,10 @@
     "bio": "Software Supply Chain Security",
     "location": "United States of America",
     "website": "https://sigstore.dev",
-    "followers": 1825,
+    "followers": 1831,
     "publicRepos": 68,
     "createdAt": "2020-09-10T18:28:56Z",
-    "checkedAt": "2026-12-20T12:17:58.317Z",
+    "checkedAt": "2026-12-27T13:17:56.258Z",
     "source": "https://github.com/sigstore"
   },
   "snyk": {
@@ -1072,10 +1072,10 @@
     "bio": "Find and automatically fix vulnerabilities in your code, open source dependencies, containers, and infrastructure as code.",
     "location": "London/Israel",
     "website": "https://snyk.io/",
-    "followers": 2064,
+    "followers": 2075,
     "publicRepos": 242,
     "createdAt": "2015-06-18T22:58:59Z",
-    "checkedAt": "2026-12-20T12:17:58.694Z",
+    "checkedAt": "2026-12-27T13:17:56.540Z",
     "source": "https://github.com/snyk"
   },
   "getsentry": {
@@ -1085,10 +1085,10 @@
     "bio": "Real-time crash reporting for your web apps, mobile apps, and games.",
     "location": "United States of America",
     "website": "https://sentry.io",
-    "followers": 3374,
-    "publicRepos": 848,
+    "followers": 3383,
+    "publicRepos": 852,
     "createdAt": "2012-02-01T06:56:22Z",
-    "checkedAt": "2026-12-20T12:17:59.088Z",
+    "checkedAt": "2026-12-27T13:17:56.929Z",
     "source": "https://github.com/getsentry"
   },
   "grafana": {
@@ -1111,10 +1111,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 7968,
+    "followers": 8009,
     "publicRepos": 51,
     "createdAt": "2012-05-25T18:21:42Z",
-    "checkedAt": "2026-12-20T12:17:59.429Z",
+    "checkedAt": "2026-12-27T13:17:57.223Z",
     "source": "https://github.com/GoogleChrome"
   },
   "dequelabs": {
@@ -1124,10 +1124,10 @@
     "bio": "Build More Accessible Experiences Today",
     "location": "Ann Arbor",
     "website": "https://www.deque.com/",
-    "followers": 374,
+    "followers": 380,
     "publicRepos": 121,
     "createdAt": "2013-04-08T15:11:15Z",
-    "checkedAt": "2026-12-20T12:17:59.812Z",
+    "checkedAt": "2026-12-27T13:17:57.588Z",
     "source": "https://github.com/dequelabs"
   },
   "duckdb": {
@@ -1137,10 +1137,10 @@
     "bio": null,
     "location": "Amsterdam, The Netherlands",
     "website": "https://www.duckdb.org",
-    "followers": 2101,
+    "followers": 2134,
     "publicRepos": 99,
     "createdAt": "2021-04-06T13:31:08Z",
-    "checkedAt": "2026-12-20T12:18:00.143Z",
+    "checkedAt": "2026-12-27T13:17:57.843Z",
     "source": "https://github.com/duckdb"
   },
   "dbt-labs": {
@@ -1150,10 +1150,10 @@
     "bio": "dbt helps data teams work like software engineers—to ship trusted data, faster.",
     "location": "Philadelphia, PA",
     "website": "getdbt.com",
-    "followers": 2457,
+    "followers": 2466,
     "publicRepos": 425,
     "createdAt": "2016-04-08T01:29:30Z",
-    "checkedAt": "2026-12-20T12:18:00.495Z",
+    "checkedAt": "2026-12-27T13:17:58.140Z",
     "source": "https://github.com/dbt-labs"
   },
   "sqlfluff": {
@@ -1166,7 +1166,7 @@
     "followers": 137,
     "publicRepos": 7,
     "createdAt": "2020-09-25T08:50:28Z",
-    "checkedAt": "2026-12-20T12:18:00.884Z",
+    "checkedAt": "2026-12-27T13:17:58.458Z",
     "source": "https://github.com/sqlfluff"
   },
   "golang-migrate": {
@@ -1179,7 +1179,7 @@
     "followers": 94,
     "publicRepos": 2,
     "createdAt": "2018-01-19T09:30:27Z",
-    "checkedAt": "2026-12-20T12:18:01.149Z",
+    "checkedAt": "2026-12-27T13:17:58.650Z",
     "source": "https://github.com/golang-migrate"
   },
   "ariga": {
@@ -1192,7 +1192,7 @@
     "followers": 163,
     "publicRepos": 29,
     "createdAt": "2012-12-17T02:23:25Z",
-    "checkedAt": "2026-12-20T12:18:01.516Z",
+    "checkedAt": "2026-12-27T13:17:58.944Z",
     "source": "https://github.com/ariga"
   },
   "johnkerl": {
@@ -1202,10 +1202,10 @@
     "bio": "Who: Nerd/dad. What: () => {this}\r\n",
     "location": "Washington DC",
     "website": "https://linktr.ee/johnkerl",
-    "followers": 763,
+    "followers": 762,
     "publicRepos": 67,
     "createdAt": "2012-07-20T00:51:39Z",
-    "checkedAt": "2026-12-20T12:18:01.907Z",
+    "checkedAt": "2026-12-27T13:17:59.239Z",
     "source": "https://github.com/johnkerl"
   },
   "dolthub": {
@@ -1218,7 +1218,7 @@
     "followers": 404,
     "publicRepos": 180,
     "createdAt": "2018-08-06T22:10:46Z",
-    "checkedAt": "2026-12-20T12:18:02.239Z",
+    "checkedAt": "2026-12-27T13:17:59.535Z",
     "source": "https://github.com/dolthub"
   },
   "yt-dlp": {
@@ -1228,10 +1228,10 @@
     "bio": null,
     "location": null,
     "website": "https://discord.gg/H5MNcFW63r",
-    "followers": 5131,
+    "followers": 5197,
     "publicRepos": 15,
     "createdAt": "2021-02-24T14:52:59Z",
-    "checkedAt": "2026-12-20T12:18:02.590Z",
+    "checkedAt": "2026-12-27T13:17:59.813Z",
     "source": "https://github.com/yt-dlp"
   },
   "ffmpeg": {
@@ -1241,10 +1241,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 2661,
+    "followers": 2699,
     "publicRepos": 9,
     "createdAt": "2011-04-14T14:08:39Z",
-    "checkedAt": "2026-12-20T12:18:02.958Z",
+    "checkedAt": "2026-12-27T13:18:00.150Z",
     "source": "https://github.com/FFmpeg"
   },
   "imagemagick": {
@@ -1254,10 +1254,10 @@
     "bio": "© 1999 ImageMagick Studio LLC",
     "location": "Lost Springs, Wyoming 82224",
     "website": "https://imagemagick.org/",
-    "followers": 572,
+    "followers": 578,
     "publicRepos": 76,
     "createdAt": "2015-05-17T19:57:23Z",
-    "checkedAt": "2026-12-20T12:18:03.373Z",
+    "checkedAt": "2026-12-27T13:18:00.440Z",
     "source": "https://github.com/ImageMagick"
   },
   "tesseract-ocr": {
@@ -1267,10 +1267,10 @@
     "bio": "Tesseract OCR",
     "location": null,
     "website": "https://github.com/tesseract-ocr/",
-    "followers": 2888,
+    "followers": 2895,
     "publicRepos": 15,
     "createdAt": "2014-08-09T09:33:12Z",
-    "checkedAt": "2026-12-20T12:18:03.631Z",
+    "checkedAt": "2026-12-27T13:18:00.646Z",
     "source": "https://github.com/tesseract-ocr"
   },
   "ocrmypdf": {
@@ -1280,10 +1280,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 234,
+    "followers": 235,
     "publicRepos": 4,
     "createdAt": "2021-12-12T23:15:05Z",
-    "checkedAt": "2026-12-20T12:18:04.051Z",
+    "checkedAt": "2026-12-27T13:18:00.903Z",
     "source": "https://github.com/ocrmypdf"
   },
   "qpdf": {
@@ -1296,7 +1296,7 @@
     "followers": 70,
     "publicRepos": 5,
     "createdAt": "2012-06-03T12:29:45Z",
-    "checkedAt": "2026-12-20T12:18:04.393Z",
+    "checkedAt": "2026-12-27T13:18:01.188Z",
     "source": "https://github.com/qpdf"
   },
   "restic": {
@@ -1306,10 +1306,10 @@
     "bio": null,
     "location": null,
     "website": "https://restic.net",
-    "followers": 360,
+    "followers": 364,
     "publicRepos": 13,
     "createdAt": "2014-12-04T10:51:46Z",
-    "checkedAt": "2026-12-20T12:18:04.870Z",
+    "checkedAt": "2026-12-27T13:18:01.623Z",
     "source": "https://github.com/restic"
   },
   "casey": {
@@ -1332,10 +1332,10 @@
     "bio": "We're on a mission to make integrating Philips Hue smart lighting easier than ever",
     "location": "France",
     "website": "https://www.openhue.io",
-    "followers": 52,
+    "followers": 53,
     "publicRepos": 6,
     "createdAt": "2023-10-02T09:25:16Z",
-    "checkedAt": "2026-12-20T12:18:05.313Z",
+    "checkedAt": "2026-12-27T13:18:02.024Z",
     "source": "https://github.com/openhue"
   },
   "public-clis": {
@@ -1348,20 +1348,20 @@
     "followers": 115,
     "publicRepos": 0,
     "createdAt": "2026-03-20T09:26:08Z",
-    "checkedAt": "2026-12-20T12:18:05.710Z",
+    "checkedAt": "2026-12-27T13:18:02.349Z",
     "source": "https://github.com/public-clis"
   },
   "jackwener": {
     "login": "jackwener",
     "name": "jakevin",
     "type": "User",
-    "bio": "Building OpenCLI & Maka & Raft.\r\nAI enthusiast! Love Open Source! PMC member & Committer of @apache Arrow & Datafusion & Doris\r\n",
+    "bio": "卡比卡比 (jakevin) · Creator of OpenCLI and Kaze · Co-creator of Apache Maka (Incubating) · Building Raft · PMC member of Apache Arrow, DataFusion and Doris",
     "location": "Hangzhou, China",
     "website": "https://jakevin.ai",
-    "followers": 3366,
+    "followers": 3394,
     "publicRepos": 54,
     "createdAt": "2017-07-28T11:06:31Z",
-    "checkedAt": "2026-12-20T12:18:06.083Z",
+    "checkedAt": "2026-12-27T13:18:02.627Z",
     "source": "https://github.com/jackwener"
   },
   "yakitrak": {
@@ -1374,7 +1374,7 @@
     "followers": 30,
     "publicRepos": 11,
     "createdAt": "2015-10-15T19:39:41Z",
-    "checkedAt": "2026-12-20T12:18:06.475Z",
+    "checkedAt": "2026-12-27T13:18:02.947Z",
     "source": "https://github.com/Yakitrak"
   },
   "ankitpokhrel": {
@@ -1384,10 +1384,10 @@
     "bio": "I have no idea what I do",
     "location": "127.0.0.1",
     "website": "blog.ankit.pl",
-    "followers": 292,
+    "followers": 293,
     "publicRepos": 19,
     "createdAt": "2012-09-17T18:30:54Z",
-    "checkedAt": "2026-12-20T12:18:06.778Z",
+    "checkedAt": "2026-12-27T13:18:03.199Z",
     "source": "https://github.com/ankitpokhrel"
   },
   "sachaos": {
@@ -1400,7 +1400,7 @@
     "followers": 330,
     "publicRepos": 135,
     "createdAt": "2013-12-06T08:45:53Z",
-    "checkedAt": "2026-12-20T12:18:07.209Z",
+    "checkedAt": "2026-12-27T13:18:03.655Z",
     "source": "https://github.com/sachaos"
   },
   "gothenburgbitfactory": {
@@ -1413,7 +1413,7 @@
     "followers": 306,
     "publicRepos": 32,
     "createdAt": "2018-02-03T09:56:34Z",
-    "checkedAt": "2026-12-20T12:18:07.574Z",
+    "checkedAt": "2026-12-27T13:18:04.049Z",
     "source": "https://github.com/GothenburgBitFactory"
   },
   "pimutils": {
@@ -1426,7 +1426,7 @@
     "followers": 90,
     "publicRepos": 7,
     "createdAt": "2016-03-15T14:10:56Z",
-    "checkedAt": "2026-12-20T12:18:08.135Z",
+    "checkedAt": "2026-12-27T13:18:04.473Z",
     "source": "https://github.com/pimutils"
   },
   "insanum": {
@@ -1439,7 +1439,7 @@
     "followers": 94,
     "publicRepos": 68,
     "createdAt": "2010-12-09T04:39:16Z",
-    "checkedAt": "2026-12-20T12:18:08.578Z",
+    "checkedAt": "2026-12-27T13:18:04.805Z",
     "source": "https://github.com/insanum"
   },
   "jarun": {
@@ -1449,10 +1449,10 @@
     "bio": "Writing terminal utilities (often GUI-integrated) for efficient workflows. I am looking for sponsors.",
     "location": null,
     "website": null,
-    "followers": 2620,
+    "followers": 2625,
     "publicRepos": 26,
     "createdAt": "2013-11-17T05:30:04Z",
-    "checkedAt": "2026-12-20T12:18:09.085Z",
+    "checkedAt": "2026-12-27T13:18:05.144Z",
     "source": "https://github.com/jarun"
   },
   "xwmx": {
@@ -1462,10 +1462,10 @@
     "bio": "|/|//|/| • ☠️💖 ☠️💖",
     "location": null,
     "website": "www.williammelody.com",
-    "followers": 424,
+    "followers": 423,
     "publicRepos": 133,
     "createdAt": "2008-02-27T22:54:17Z",
-    "checkedAt": "2026-12-20T12:18:09.469Z",
+    "checkedAt": "2026-12-27T13:18:05.497Z",
     "source": "https://github.com/xwmx"
   },
   "devxoul": {
@@ -1475,10 +1475,10 @@
     "bio": "A lazy hacker 😴",
     "location": "Seoul, Korea",
     "website": null,
-    "followers": 4042,
+    "followers": 4041,
     "publicRepos": 242,
     "createdAt": "2011-07-22T03:42:52Z",
-    "checkedAt": "2026-12-20T12:18:09.963Z",
+    "checkedAt": "2026-12-27T13:18:05.904Z",
     "source": "https://github.com/devxoul"
   },
   "dyoshikawa": {
@@ -1488,10 +1488,10 @@
     "bio": "Software developer. A student of Open University of Japan.",
     "location": null,
     "website": null,
-    "followers": 59,
+    "followers": 60,
     "publicRepos": 53,
     "createdAt": "2017-12-01T05:33:39Z",
-    "checkedAt": "2026-12-20T12:18:10.360Z",
+    "checkedAt": "2026-12-27T13:18:06.254Z",
     "source": "https://github.com/dyoshikawa"
   },
   "stablyai": {
@@ -1501,10 +1501,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://stably.ai",
-    "followers": 1132,
+    "followers": 1230,
     "publicRepos": 26,
     "createdAt": "2023-03-07T21:50:31Z",
-    "checkedAt": "2026-12-20T12:18:10.705Z",
+    "checkedAt": "2026-12-27T13:18:06.520Z",
     "source": "https://github.com/stablyai"
   },
   "auth0": {
@@ -1514,10 +1514,10 @@
     "bio": null,
     "location": "Seattle",
     "website": "https://auth0.com",
-    "followers": 2204,
+    "followers": 2208,
     "publicRepos": 347,
     "createdAt": "2012-11-17T23:55:00Z",
-    "checkedAt": "2026-12-20T12:18:11.097Z",
+    "checkedAt": "2026-12-27T13:18:06.816Z",
     "source": "https://github.com/auth0"
   },
   "okta": {
@@ -1527,10 +1527,10 @@
     "bio": null,
     "location": null,
     "website": "okta.com",
-    "followers": 699,
-    "publicRepos": 90,
+    "followers": 700,
+    "publicRepos": 91,
     "createdAt": "2010-08-12T17:21:53Z",
-    "checkedAt": "2026-12-20T12:18:11.526Z",
+    "checkedAt": "2026-12-27T13:18:07.266Z",
     "source": "https://github.com/okta"
   },
   "tailscale": {
@@ -1540,10 +1540,10 @@
     "bio": "Tailscale is a WireGuard-based app that makes secure, private networks easy for teams of any scale.",
     "location": "Canada",
     "website": "https://tailscale.com",
-    "followers": 5400,
-    "publicRepos": 142,
+    "followers": 5484,
+    "publicRepos": 143,
     "createdAt": "2019-03-26T00:25:42Z",
-    "checkedAt": "2026-12-20T12:18:11.864Z",
+    "checkedAt": "2026-12-27T13:18:07.460Z",
     "source": "https://github.com/tailscale"
   },
   "heroku": {
@@ -1556,7 +1556,7 @@
     "followers": 1978,
     "publicRepos": 874,
     "createdAt": "2008-09-04T20:53:06Z",
-    "checkedAt": "2026-12-20T12:18:12.208Z",
+    "checkedAt": "2026-12-27T13:18:07.734Z",
     "source": "https://github.com/heroku"
   },
   "superfly": {
@@ -1566,10 +1566,10 @@
     "bio": null,
     "location": null,
     "website": "https://fly.io",
-    "followers": 2432,
-    "publicRepos": 310,
+    "followers": 2444,
+    "publicRepos": 313,
     "createdAt": "2016-09-29T15:14:32Z",
-    "checkedAt": "2026-12-20T12:18:12.565Z",
+    "checkedAt": "2026-12-27T13:18:08.021Z",
     "source": "https://github.com/superfly"
   },
   "fastly": {
@@ -1582,7 +1582,7 @@
     "followers": 461,
     "publicRepos": 301,
     "createdAt": "2011-05-09T14:55:55Z",
-    "checkedAt": "2026-12-20T12:18:12.932Z",
+    "checkedAt": "2026-12-27T13:18:08.444Z",
     "source": "https://github.com/fastly"
   },
   "akamai": {
@@ -1592,10 +1592,10 @@
     "bio": "A collection of official Akamai tools, community projects, and other goodies.",
     "location": null,
     "website": "https://techdocs.akamai.com",
-    "followers": 651,
-    "publicRepos": 209,
+    "followers": 653,
+    "publicRepos": 210,
     "createdAt": "2013-09-19T20:32:01Z",
-    "checkedAt": "2026-12-20T12:18:13.229Z",
+    "checkedAt": "2026-12-27T13:18:08.745Z",
     "source": "https://github.com/akamai"
   },
   "kong": {
@@ -1605,10 +1605,10 @@
     "bio": "Powering the API world. No AI without APIs.",
     "location": "San Francisco",
     "website": "https://konghq.com",
-    "followers": 1861,
+    "followers": 1864,
     "publicRepos": 589,
     "createdAt": "2011-08-06T02:08:16Z",
-    "checkedAt": "2026-12-20T12:18:13.558Z",
+    "checkedAt": "2026-12-27T13:18:09.018Z",
     "source": "https://github.com/Kong"
   },
   "temporalio": {
@@ -1618,10 +1618,10 @@
     "bio": "Open source durable execution system. Write code that’s fault tolerant, durable, and simple.",
     "location": "Bellevue",
     "website": "https://temporal.io",
-    "followers": 4219,
+    "followers": 4245,
     "publicRepos": 249,
     "createdAt": "2019-10-13T00:36:27Z",
-    "checkedAt": "2026-12-20T12:18:13.902Z",
+    "checkedAt": "2026-12-27T13:18:09.366Z",
     "source": "https://github.com/temporalio"
   },
   "nats-io": {
@@ -1631,10 +1631,10 @@
     "bio": "NATS is a simple, secure and performant communications system and data layer for digital systems, services and devices.",
     "location": null,
     "website": "https://nats.io",
-    "followers": 2649,
+    "followers": 2658,
     "publicRepos": 135,
     "createdAt": "2014-12-16T02:38:52Z",
-    "checkedAt": "2026-12-20T12:18:14.238Z",
+    "checkedAt": "2026-12-27T13:18:09.624Z",
     "source": "https://github.com/nats-io"
   },
   "n8n-io": {
@@ -1644,10 +1644,10 @@
     "bio": "Free and open fair-code licensed node based Workflow Automation Tool.",
     "location": "Germany",
     "website": "https://n8n.io",
-    "followers": 15905,
-    "publicRepos": 58,
+    "followers": 15990,
+    "publicRepos": 60,
     "createdAt": "2018-11-30T12:19:59Z",
-    "checkedAt": "2026-12-20T12:18:14.586Z",
+    "checkedAt": "2026-12-27T13:18:09.901Z",
     "source": "https://github.com/n8n-io"
   },
   "appwrite": {
@@ -1657,10 +1657,10 @@
     "bio": "Build like a team of hundreds_",
     "location": "Planet Earth, Milky Way",
     "website": "https://appwrite.io",
-    "followers": 4442,
+    "followers": 4449,
     "publicRepos": 170,
     "createdAt": "2017-01-09T09:05:24Z",
-    "checkedAt": "2026-12-20T12:18:15.031Z",
+    "checkedAt": "2026-12-27T13:18:10.276Z",
     "source": "https://github.com/appwrite"
   },
   "postgres": {
@@ -1670,10 +1670,10 @@
     "bio": null,
     "location": "Worldwide",
     "website": "https://www.postgresql.org/",
-    "followers": 2705,
+    "followers": 2734,
     "publicRepos": 6,
     "createdAt": "2010-01-06T18:43:48Z",
-    "checkedAt": "2026-12-20T12:18:15.319Z",
+    "checkedAt": "2026-12-27T13:18:10.492Z",
     "source": "https://github.com/postgres"
   },
   "redis": {
@@ -1683,10 +1683,10 @@
     "bio": null,
     "location": null,
     "website": "https://redis.io",
-    "followers": 3293,
+    "followers": 3318,
     "publicRepos": 85,
     "createdAt": "2012-03-12T18:05:54Z",
-    "checkedAt": "2026-12-20T12:18:15.703Z",
+    "checkedAt": "2026-12-27T13:18:10.796Z",
     "source": "https://github.com/redis"
   },
   "mongodb-js": {
@@ -1699,7 +1699,7 @@
     "followers": 331,
     "publicRepos": 256,
     "createdAt": "2015-02-26T16:22:07Z",
-    "checkedAt": "2026-12-20T12:18:16.065Z",
+    "checkedAt": "2026-12-27T13:18:11.069Z",
     "source": "https://github.com/mongodb-js"
   },
   "mongodb": {
@@ -1709,10 +1709,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "http://www.mongodb.com/",
-    "followers": 4860,
+    "followers": 4872,
     "publicRepos": 315,
     "createdAt": "2009-01-08T17:02:04Z",
-    "checkedAt": "2026-12-20T12:18:16.415Z",
+    "checkedAt": "2026-12-27T13:18:11.341Z",
     "source": "https://github.com/mongodb"
   },
   "snowflakedb": {
@@ -1722,10 +1722,10 @@
     "bio": null,
     "location": "In the ☁",
     "website": "https://snowflake.com",
-    "followers": 1701,
+    "followers": 1712,
     "publicRepos": 66,
     "createdAt": "2014-01-20T19:36:18Z",
-    "checkedAt": "2026-12-20T12:18:16.854Z",
+    "checkedAt": "2026-12-27T13:18:11.630Z",
     "source": "https://github.com/snowflakedb"
   },
   "databricks": {
@@ -1735,10 +1735,10 @@
     "bio": "Helping data teams solve the world’s toughest problems using data and AI",
     "location": "United States of America",
     "website": "https://databricks.com",
-    "followers": 4384,
+    "followers": 4411,
     "publicRepos": 260,
     "createdAt": "2013-07-12T15:30:49Z",
-    "checkedAt": "2026-12-20T12:18:17.213Z",
+    "checkedAt": "2026-12-27T13:18:11.980Z",
     "source": "https://github.com/databricks"
   },
   "confluentinc": {
@@ -1748,10 +1748,10 @@
     "bio": "Real-time streams powered by Apache Kafka®",
     "location": "Mountain View, CA",
     "website": "https://confluent.io",
-    "followers": 2716,
-    "publicRepos": 434,
+    "followers": 2725,
+    "publicRepos": 435,
     "createdAt": "2014-10-28T23:16:31Z",
-    "checkedAt": "2026-12-20T12:18:17.565Z",
+    "checkedAt": "2026-12-27T13:18:12.344Z",
     "source": "https://github.com/confluentinc"
   },
   "clickhouse": {
@@ -1761,10 +1761,10 @@
     "bio": "The leading database for AI",
     "location": "United States of America",
     "website": "https://clickhouse.com",
-    "followers": 2186,
-    "publicRepos": 410,
+    "followers": 2190,
+    "publicRepos": 412,
     "createdAt": "2019-09-02T10:22:35Z",
-    "checkedAt": "2026-12-20T12:18:17.948Z",
+    "checkedAt": "2026-12-27T13:18:12.691Z",
     "source": "https://github.com/ClickHouse"
   },
   "influxdata": {
@@ -1777,7 +1777,7 @@
     "followers": 1096,
     "publicRepos": 232,
     "createdAt": "2013-10-17T21:07:39Z",
-    "checkedAt": "2026-12-20T12:18:18.354Z",
+    "checkedAt": "2026-12-27T13:18:13.023Z",
     "source": "https://github.com/influxdata"
   },
   "xo": {
@@ -1787,10 +1787,10 @@
     "bio": "Cross-platform database, language, and platform tools",
     "location": null,
     "website": "https://xoxo.sh",
-    "followers": 70,
-    "publicRepos": 48,
+    "followers": 71,
+    "publicRepos": 49,
     "createdAt": "2017-08-05T23:54:18Z",
-    "checkedAt": "2026-12-20T12:18:18.732Z",
+    "checkedAt": "2026-12-27T13:18:13.318Z",
     "source": "https://github.com/xo"
   },
   "dbcli": {
@@ -1800,10 +1800,10 @@
     "bio": "Better CLIs for Databases",
     "location": "United States",
     "website": "http://dbcli.com",
-    "followers": 374,
+    "followers": 375,
     "publicRepos": 19,
     "createdAt": "2015-04-05T22:38:14Z",
-    "checkedAt": "2026-12-20T12:18:19.157Z",
+    "checkedAt": "2026-12-27T13:18:13.643Z",
     "source": "https://github.com/dbcli"
   },
   "wireservice": {
@@ -1816,7 +1816,7 @@
     "followers": 67,
     "publicRepos": 16,
     "createdAt": "2016-02-07T18:26:02Z",
-    "checkedAt": "2026-12-20T12:18:19.498Z",
+    "checkedAt": "2026-12-27T13:18:13.939Z",
     "source": "https://github.com/wireservice"
   },
   "dathere": {
@@ -1827,9 +1827,9 @@
     "location": "United States of America",
     "website": "https://datHere.com",
     "followers": 32,
-    "publicRepos": 129,
+    "publicRepos": 132,
     "createdAt": "2020-03-02T15:54:09Z",
-    "checkedAt": "2026-12-20T12:18:19.828Z",
+    "checkedAt": "2026-12-27T13:18:14.244Z",
     "source": "https://github.com/dathere"
   },
   "jj-vcs": {
@@ -1839,10 +1839,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 339,
+    "followers": 346,
     "publicRepos": 5,
     "createdAt": "2024-04-06T06:36:34Z",
-    "checkedAt": "2026-12-20T12:18:20.210Z",
+    "checkedAt": "2026-12-27T13:18:14.783Z",
     "source": "https://github.com/jj-vcs"
   },
   "git-lfs": {
@@ -1852,10 +1852,10 @@
     "bio": null,
     "location": null,
     "website": "https://git-lfs.com",
-    "followers": 402,
+    "followers": 405,
     "publicRepos": 12,
     "createdAt": "2016-07-01T17:32:15Z",
-    "checkedAt": "2026-12-20T12:18:20.573Z",
+    "checkedAt": "2026-12-27T13:18:15.105Z",
     "source": "https://github.com/git-lfs"
   },
   "goreleaser": {
@@ -1868,7 +1868,7 @@
     "followers": 313,
     "publicRepos": 67,
     "createdAt": "2016-12-21T11:52:53Z",
-    "checkedAt": "2026-12-20T12:18:20.946Z",
+    "checkedAt": "2026-12-27T13:18:15.419Z",
     "source": "https://github.com/goreleaser"
   },
   "nektos": {
@@ -1881,7 +1881,7 @@
     "followers": 265,
     "publicRepos": 17,
     "createdAt": "2013-03-09T00:11:28Z",
-    "checkedAt": "2026-12-20T12:18:21.276Z",
+    "checkedAt": "2026-12-27T13:18:15.735Z",
     "source": "https://github.com/nektos"
   },
   "dagger": {
@@ -1892,9 +1892,9 @@
     "location": null,
     "website": "dagger.io",
     "followers": 505,
-    "publicRepos": 76,
+    "publicRepos": 80,
     "createdAt": "2021-02-09T20:57:44Z",
-    "checkedAt": "2026-12-20T12:18:21.633Z",
+    "checkedAt": "2026-12-27T13:18:16.094Z",
     "source": "https://github.com/dagger"
   },
   "devcontainers": {
@@ -1904,10 +1904,10 @@
     "bio": "Official organization for the Development Containers Specification and dev container resources.",
     "location": null,
     "website": "https://containers.dev",
-    "followers": 3619,
+    "followers": 3621,
     "publicRepos": 13,
     "createdAt": "2022-03-30T18:48:31Z",
-    "checkedAt": "2026-12-20T12:18:21.953Z",
+    "checkedAt": "2026-12-27T13:18:16.415Z",
     "source": "https://github.com/devcontainers"
   },
   "devspace-sh": {
@@ -1920,7 +1920,7 @@
     "followers": 45,
     "publicRepos": 3,
     "createdAt": "2020-01-21T21:25:25Z",
-    "checkedAt": "2026-12-20T12:18:22.312Z",
+    "checkedAt": "2026-12-27T13:18:16.725Z",
     "source": "https://github.com/devspace-sh"
   },
   "garden-io": {
@@ -1933,7 +1933,7 @@
     "followers": 63,
     "publicRepos": 58,
     "createdAt": "2017-12-20T19:23:53Z",
-    "checkedAt": "2026-12-20T12:18:22.727Z",
+    "checkedAt": "2026-12-27T13:18:16.999Z",
     "source": "https://github.com/garden-io"
   },
   "k3d-io": {
@@ -1946,7 +1946,7 @@
     "followers": 120,
     "publicRepos": 4,
     "createdAt": "2022-02-02T20:50:00Z",
-    "checkedAt": "2026-12-20T12:18:23.128Z",
+    "checkedAt": "2026-12-27T13:18:17.286Z",
     "source": "https://github.com/k3d-io"
   },
   "googlecontainertools": {
@@ -1956,10 +1956,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 1549,
+    "followers": 1550,
     "publicRepos": 21,
     "createdAt": "2018-04-16T22:47:20Z",
-    "checkedAt": "2026-12-20T12:18:23.484Z",
+    "checkedAt": "2026-12-27T13:18:17.585Z",
     "source": "https://github.com/GoogleContainerTools"
   },
   "helmfile": {
@@ -1972,7 +1972,7 @@
     "followers": 64,
     "publicRepos": 7,
     "createdAt": "2021-04-25T23:59:52Z",
-    "checkedAt": "2026-12-20T12:18:23.829Z",
+    "checkedAt": "2026-12-27T13:18:17.866Z",
     "source": "https://github.com/helmfile"
   },
   "ahmetb": {
@@ -1982,10 +1982,10 @@
     "bio": "infrastructure @ baseten",
     "location": "Seattle, WA",
     "website": "https://ahmet.dev",
-    "followers": 8970,
+    "followers": 8974,
     "publicRepos": 240,
     "createdAt": "2009-11-28T14:59:59Z",
-    "checkedAt": "2026-12-20T12:18:24.215Z",
+    "checkedAt": "2026-12-27T13:18:18.194Z",
     "source": "https://github.com/ahmetb"
   },
   "stern": {
@@ -1998,7 +1998,7 @@
     "followers": 30,
     "publicRepos": 3,
     "createdAt": "2020-10-20T11:59:06Z",
-    "checkedAt": "2026-12-20T12:18:24.584Z",
+    "checkedAt": "2026-12-27T13:18:18.469Z",
     "source": "https://github.com/stern"
   },
   "eslint": {
@@ -2008,10 +2008,10 @@
     "bio": "Find and fix problems in your JavaScript code.",
     "location": null,
     "website": "https://eslint.org",
-    "followers": 1032,
+    "followers": 1033,
     "publicRepos": 38,
     "createdAt": "2013-11-23T19:50:40Z",
-    "checkedAt": "2026-12-20T12:18:24.908Z",
+    "checkedAt": "2026-12-27T13:18:18.768Z",
     "source": "https://github.com/eslint"
   },
   "prettier": {
@@ -2021,10 +2021,10 @@
     "bio": " Prettier is an opinionated code formatter",
     "location": null,
     "website": "https://prettier.io",
-    "followers": 998,
+    "followers": 1002,
     "publicRepos": 47,
     "createdAt": "2017-02-16T14:37:13Z",
-    "checkedAt": "2026-12-20T12:18:25.284Z",
+    "checkedAt": "2026-12-27T13:18:19.050Z",
     "source": "https://github.com/prettier"
   },
   "denoland": {
@@ -2034,10 +2034,10 @@
     "bio": "Uncomplicate JavaScript",
     "location": null,
     "website": "https://deno.land",
-    "followers": 6294,
+    "followers": 6307,
     "publicRepos": 236,
     "createdAt": "2018-08-02T22:47:41Z",
-    "checkedAt": "2026-12-20T12:18:25.712Z",
+    "checkedAt": "2026-12-27T13:18:19.388Z",
     "source": "https://github.com/denoland"
   },
   "npm": {
@@ -2047,10 +2047,10 @@
     "bio": "JavaScript Package Manager, Registry & Website",
     "location": "United States of America",
     "website": "https://npmjs.com",
-    "followers": 5401,
+    "followers": 5415,
     "publicRepos": 358,
     "createdAt": "2013-12-01T14:43:53Z",
-    "checkedAt": "2026-12-20T12:18:26.049Z",
+    "checkedAt": "2026-12-27T13:18:19.696Z",
     "source": "https://github.com/npm"
   },
   "python-poetry": {
@@ -2063,7 +2063,7 @@
     "followers": 935,
     "publicRepos": 14,
     "createdAt": "2019-03-19T13:46:32Z",
-    "checkedAt": "2026-12-20T12:18:26.405Z",
+    "checkedAt": "2026-12-27T13:18:20.030Z",
     "source": "https://github.com/python-poetry"
   },
   "pypa": {
@@ -2073,10 +2073,10 @@
     "bio": null,
     "location": "United States of America",
     "website": "https://www.pypa.io",
-    "followers": 2495,
+    "followers": 2497,
     "publicRepos": 59,
     "createdAt": "2011-03-02T14:17:18Z",
-    "checkedAt": "2026-12-20T12:18:26.743Z",
+    "checkedAt": "2026-12-27T13:18:20.306Z",
     "source": "https://github.com/pypa"
   },
   "go-task": {
@@ -2089,7 +2089,7 @@
     "followers": 187,
     "publicRepos": 12,
     "createdAt": "2017-02-26T23:44:19Z",
-    "checkedAt": "2026-12-20T12:18:27.078Z",
+    "checkedAt": "2026-12-27T13:18:20.643Z",
     "source": "https://github.com/go-task"
   },
   "watchexec": {
@@ -2102,7 +2102,7 @@
     "followers": 68,
     "publicRepos": 7,
     "createdAt": "2018-08-15T15:04:50Z",
-    "checkedAt": "2026-12-20T12:18:27.420Z",
+    "checkedAt": "2026-12-27T13:18:20.965Z",
     "source": "https://github.com/watchexec"
   },
   "docling-project": {
@@ -2112,10 +2112,10 @@
     "bio": null,
     "location": "Switzerland",
     "website": null,
-    "followers": 1465,
+    "followers": 1480,
     "publicRepos": 30,
     "createdAt": "2024-11-14T10:15:54Z",
-    "checkedAt": "2026-12-20T12:18:27.814Z",
+    "checkedAt": "2026-12-27T13:18:21.296Z",
     "source": "https://github.com/docling-project"
   },
   "gohugoio": {
@@ -2125,10 +2125,10 @@
     "bio": "A Fast and Flexible Static Site Generator built with love in GoLang",
     "location": null,
     "website": "gohugo.io",
-    "followers": 1302,
+    "followers": 1306,
     "publicRepos": 42,
     "createdAt": "2017-06-12T19:52:19Z",
-    "checkedAt": "2026-12-20T12:18:28.208Z",
+    "checkedAt": "2026-12-27T13:18:21.650Z",
     "source": "https://github.com/gohugoio"
   },
   "mkdocs": {
@@ -2141,7 +2141,7 @@
     "followers": 414,
     "publicRepos": 15,
     "createdAt": "2014-11-12T09:10:03Z",
-    "checkedAt": "2026-12-20T12:18:28.586Z",
+    "checkedAt": "2026-12-27T13:18:21.956Z",
     "source": "https://github.com/mkdocs"
   },
   "asciidoctor": {
@@ -2151,10 +2151,10 @@
     "bio": "An open source publishing toolchain for the AsciiDoc writing format. Provides tools & extensions for converting AsciiDoc to HTML, DocBook, PDF, & other formats.",
     "location": null,
     "website": "https://asciidoctor.org",
-    "followers": 488,
+    "followers": 491,
     "publicRepos": 83,
     "createdAt": "2012-12-27T21:15:25Z",
-    "checkedAt": "2026-12-20T12:18:29.042Z",
+    "checkedAt": "2026-12-27T13:18:22.268Z",
     "source": "https://github.com/asciidoctor"
   },
   "quarto-dev": {
@@ -2164,10 +2164,10 @@
     "bio": "Open source scientific and technical publishing system",
     "location": "United States of America",
     "website": "https://quarto.org",
-    "followers": 1351,
+    "followers": 1353,
     "publicRepos": 50,
     "createdAt": "2020-06-25T18:55:13Z",
-    "checkedAt": "2026-12-20T12:18:29.387Z",
+    "checkedAt": "2026-12-27T13:18:22.549Z",
     "source": "https://github.com/quarto-dev"
   },
   "marp-team": {
@@ -2180,7 +2180,7 @@
     "followers": 504,
     "publicRepos": 14,
     "createdAt": "2016-07-27T15:26:27Z",
-    "checkedAt": "2026-12-20T12:18:29.718Z",
+    "checkedAt": "2026-12-27T13:18:22.798Z",
     "source": "https://github.com/marp-team"
   },
   "mermaid-js": {
@@ -2190,10 +2190,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 1648,
+    "followers": 1657,
     "publicRepos": 14,
     "createdAt": "2019-10-30T07:10:41Z",
-    "checkedAt": "2026-12-20T12:18:30.049Z",
+    "checkedAt": "2026-12-27T13:18:23.061Z",
     "source": "https://github.com/mermaid-js"
   },
   "libvips": {
@@ -2206,7 +2206,7 @@
     "followers": 159,
     "publicRepos": 18,
     "createdAt": "2017-03-30T15:42:44Z",
-    "checkedAt": "2026-12-20T12:18:30.340Z",
+    "checkedAt": "2026-12-27T13:18:23.325Z",
     "source": "https://github.com/libvips"
   },
   "exiftool": {
@@ -2216,10 +2216,10 @@
     "bio": "Making metadata more accessible",
     "location": "Canada",
     "website": "https://exiftool.org/",
-    "followers": 169,
+    "followers": 170,
     "publicRepos": 3,
     "createdAt": "2014-09-04T14:23:14Z",
-    "checkedAt": "2026-12-20T12:18:30.670Z",
+    "checkedAt": "2026-12-27T13:18:23.634Z",
     "source": "https://github.com/exiftool"
   },
   "ggml-org": {
@@ -2229,10 +2229,10 @@
     "bio": "AI inference at the edge",
     "location": null,
     "website": "https://huggingface.co/ggml-org",
-    "followers": 5504,
+    "followers": 5559,
     "publicRepos": 26,
     "createdAt": "2023-05-22T07:00:01Z",
-    "checkedAt": "2026-12-20T12:18:31.009Z",
+    "checkedAt": "2026-12-27T13:18:23.903Z",
     "source": "https://github.com/ggml-org"
   },
   "typst": {
@@ -2242,10 +2242,10 @@
     "bio": "The new foundation for documents: Limitless power to write, create, and automate anything that you can fit on a page.",
     "location": "Berlin",
     "website": "https://typst.app",
-    "followers": 3677,
+    "followers": 3692,
     "publicRepos": 36,
     "createdAt": "2020-06-29T15:08:38Z",
-    "checkedAt": "2026-12-20T12:18:31.383Z",
+    "checkedAt": "2026-12-27T13:18:24.213Z",
     "source": "https://github.com/typst"
   },
   "artifexsoftware": {
@@ -2255,10 +2255,10 @@
     "bio": null,
     "location": null,
     "website": "http://www.artifex.com/",
-    "followers": 299,
+    "followers": 300,
     "publicRepos": 55,
     "createdAt": "2015-06-24T10:20:25Z",
-    "checkedAt": "2026-12-20T12:18:31.709Z",
+    "checkedAt": "2026-12-27T13:18:24.520Z",
     "source": "https://github.com/ArtifexSoftware"
   },
   "pdfcpu": {
@@ -2271,7 +2271,7 @@
     "followers": 47,
     "publicRepos": 1,
     "createdAt": "2019-07-20T20:44:34Z",
-    "checkedAt": "2026-12-20T12:18:32.197Z",
+    "checkedAt": "2026-12-27T13:18:24.857Z",
     "source": "https://github.com/pdfcpu"
   },
   "svenstaro": {
@@ -2281,10 +2281,10 @@
     "bio": "Freelance consultant, DevOps and automation connoisseur, Arch Linux developer, hobbyist game and graphics programmer.\r\n\r\nAvailable for remote contracting.",
     "location": "Germany, Hamburg",
     "website": "https://svenstaro.org",
-    "followers": 1100,
+    "followers": 1102,
     "publicRepos": 180,
     "createdAt": "2008-02-28T22:42:59Z",
-    "checkedAt": "2026-12-20T12:18:32.584Z",
+    "checkedAt": "2026-12-27T13:18:25.191Z",
     "source": "https://github.com/svenstaro"
   },
   "esengine": {
@@ -2294,10 +2294,10 @@
     "bio": null,
     "location": null,
     "website": "esengine.cn",
-    "followers": 1086,
+    "followers": 1088,
     "publicRepos": 122,
     "createdAt": "2016-04-14T14:01:45Z",
-    "checkedAt": "2026-12-20T12:18:32.962Z",
+    "checkedAt": "2026-12-27T13:18:25.576Z",
     "source": "https://github.com/esengine"
   },
   "sigoden": {
@@ -2307,10 +2307,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 1204,
+    "followers": 1207,
     "publicRepos": 91,
     "createdAt": "2013-03-30T11:18:10Z",
-    "checkedAt": "2026-12-20T12:18:33.284Z",
+    "checkedAt": "2026-12-27T13:18:25.824Z",
     "source": "https://github.com/sigoden"
   },
   "aliyun": {
@@ -2320,23 +2320,23 @@
     "bio": "More Than Just Cloud",
     "location": "Hangzhou.China",
     "website": "www.alibabacloud.com",
-    "followers": 2148,
-    "publicRepos": 723,
+    "followers": 2157,
+    "publicRepos": 724,
     "createdAt": "2011-07-27T02:38:58Z",
-    "checkedAt": "2026-12-20T12:18:33.608Z",
+    "checkedAt": "2026-12-27T13:18:26.088Z",
     "source": "https://github.com/aliyun"
   },
   "qwenlm": {
     "login": "QwenLM",
     "name": "Qwen",
     "type": "Organization",
-    "bio": "Alibaba Cloud's general-purpose AI models",
+    "bio": "Alibaba Group's general-purpose AI models",
     "location": "China",
     "website": "https://qwen.ai/",
-    "followers": 21392,
+    "followers": 21544,
     "publicRepos": 62,
     "createdAt": "2023-08-02T08:18:52Z",
-    "checkedAt": "2026-12-20T12:18:33.923Z",
+    "checkedAt": "2026-12-27T13:18:26.454Z",
     "source": "https://github.com/QwenLM"
   },
   "mininglamp-oss": {
@@ -2346,10 +2346,10 @@
     "bio": "Open-source AI-native collaboration platform — where humans and AI Agents work as one team.",
     "location": "China",
     "website": "https://github.com/Mininglamp-OSS",
-    "followers": 242,
+    "followers": 243,
     "publicRepos": 35,
     "createdAt": "2026-05-11T07:40:33Z",
-    "checkedAt": "2026-12-20T12:18:34.331Z",
+    "checkedAt": "2026-12-27T13:18:26.747Z",
     "source": "https://github.com/Mininglamp-OSS"
   },
   "pawamoy": {
@@ -2359,10 +2359,10 @@
     "bio": "I like green lemon :man_shrugging: ",
     "location": "France",
     "website": "http://pawamoy.github.io/",
-    "followers": 625,
+    "followers": 626,
     "publicRepos": 116,
     "createdAt": "2013-03-28T19:04:00Z",
-    "checkedAt": "2026-12-20T12:18:34.746Z",
+    "checkedAt": "2026-12-27T13:18:27.081Z",
     "source": "https://github.com/pawamoy"
   },
   "vinhnx": {
@@ -2372,10 +2372,10 @@
     "bio": "learn by doing",
     "location": "Chau Doc, An Giang. Vietnam",
     "website": "https://vinhnx.github.io",
-    "followers": 625,
+    "followers": 626,
     "publicRepos": 255,
     "createdAt": "2011-10-03T01:05:57Z",
-    "checkedAt": "2026-12-20T12:18:35.119Z",
+    "checkedAt": "2026-12-27T13:18:27.409Z",
     "source": "https://github.com/vinhnx"
   },
   "gptme": {
@@ -3581,10 +3581,10 @@
     "bio": "Google ❤️ Open Source",
     "location": "United States of America",
     "website": "https://opensource.google/",
-    "followers": 84423,
-    "publicRepos": 2987,
+    "followers": 85143,
+    "publicRepos": 2989,
     "createdAt": "2012-01-18T01:30:18Z",
-    "checkedAt": "2026-12-20T12:18:35.464Z",
+    "checkedAt": "2026-12-27T13:18:27.717Z",
     "source": "https://github.com/google"
   },
   "planetscale": {
@@ -3597,7 +3597,7 @@
     "followers": 1486,
     "publicRepos": 150,
     "createdAt": "2018-01-19T20:42:45Z",
-    "checkedAt": "2026-12-20T12:18:35.804Z",
+    "checkedAt": "2026-12-27T13:18:28.035Z",
     "source": "https://github.com/planetscale"
   },
   "achristmascarl": {
@@ -3607,10 +3607,10 @@
     "bio": "`never open your mouth until you know what ${theShot} is`",
     "location": "New York, NY",
     "website": "blog.carl.so",
-    "followers": 71,
+    "followers": 72,
     "publicRepos": 42,
     "createdAt": "2018-10-10T09:11:47Z",
-    "checkedAt": "2026-12-20T12:18:36.231Z",
+    "checkedAt": "2026-12-27T13:18:28.399Z",
     "source": "https://github.com/achristmascarl"
   },
   "asamk": {
@@ -3620,10 +3620,10 @@
     "bio": null,
     "location": null,
     "website": null,
-    "followers": 133,
+    "followers": 134,
     "publicRepos": 50,
     "createdAt": "2012-09-13T16:55:57Z",
-    "checkedAt": "2026-12-20T12:18:36.642Z",
+    "checkedAt": "2026-12-27T13:18:28.738Z",
     "source": "https://github.com/AsamK"
   },
   "max-sixty": {
@@ -3633,10 +3633,10 @@
     "bio": "Developer of worktrunk, prql, xarray & insta.\r\n\r\nAlso pytest-accept and numbagg.\r\n\r\n\r\nYou can give me feedback at feedback.maxroos.com",
     "location": "Los Angeles",
     "website": null,
-    "followers": 2155,
+    "followers": 2181,
     "publicRepos": 102,
     "createdAt": "2013-10-08T05:44:10Z",
-    "checkedAt": "2026-12-20T12:18:37.166Z",
+    "checkedAt": "2026-12-27T13:18:29.065Z",
     "source": "https://github.com/max-sixty"
   },
   "ldomaradzki": {
@@ -3649,7 +3649,7 @@
     "followers": 24,
     "publicRepos": 17,
     "createdAt": "2013-04-22T11:36:20Z",
-    "checkedAt": "2026-12-20T12:18:37.573Z",
+    "checkedAt": "2026-12-27T13:18:29.413Z",
     "source": "https://github.com/ldomaradzki"
   },
   "unlinearity": {
@@ -3659,10 +3659,10 @@
     "bio": "\"The desires of your soul are the prophets of your destiny.\"",
     "location": null,
     "website": "www.unlinearity.top",
-    "followers": 45,
+    "followers": 44,
     "publicRepos": 21,
     "createdAt": "2023-05-28T12:21:49Z",
-    "checkedAt": "2026-12-20T12:18:38.004Z",
+    "checkedAt": "2026-12-27T13:18:29.755Z",
     "source": "https://github.com/UNLINEARITY"
   },
   "nostacks": {
@@ -6025,10 +6025,10 @@
     "bio": null,
     "location": "United States",
     "website": null,
-    "followers": 347,
+    "followers": 348,
     "publicRepos": 30,
     "createdAt": "2015-03-27T22:07:21Z",
-    "checkedAt": "2026-12-20T12:18:38.453Z",
+    "checkedAt": "2026-12-27T13:18:30.074Z",
     "source": "https://github.com/hardikvasa"
   },
   "orkohunter": {
@@ -6041,7 +6041,7 @@
     "followers": 1026,
     "publicRepos": 117,
     "createdAt": "2014-07-04T07:48:24Z",
-    "checkedAt": "2026-12-20T12:18:38.846Z",
+    "checkedAt": "2026-12-27T13:18:30.408Z",
     "source": "https://github.com/OrkoHunter"
   },
   "mkaz": {
@@ -6054,7 +6054,7 @@
     "followers": 430,
     "publicRepos": 44,
     "createdAt": "2009-01-09T16:11:51Z",
-    "checkedAt": "2026-12-20T12:18:39.278Z",
+    "checkedAt": "2026-12-27T13:18:30.759Z",
     "source": "https://github.com/mkaz"
   },
   "krzysztof-o": {
@@ -6067,7 +6067,7 @@
     "followers": 19,
     "publicRepos": 22,
     "createdAt": "2010-08-30T21:01:42Z",
-    "checkedAt": "2026-12-20T12:18:39.599Z",
+    "checkedAt": "2026-12-27T13:18:31.010Z",
     "source": "https://github.com/krzysztof-o"
   },
   "regolith-labs": {
@@ -6077,10 +6077,10 @@
     "bio": null,
     "location": null,
     "website": "https://ore.com",
-    "followers": 215,
+    "followers": 216,
     "publicRepos": 42,
     "createdAt": "2024-02-06T18:42:58Z",
-    "checkedAt": "2026-12-20T12:18:39.983Z",
+    "checkedAt": "2026-12-27T13:18:31.282Z",
     "source": "https://github.com/regolith-labs"
   },
   "sontek": {
@@ -6090,10 +6090,10 @@
     "bio": null,
     "location": "Gurabo, PR",
     "website": "http://sontek.net",
-    "followers": 382,
+    "followers": 384,
     "publicRepos": 128,
     "createdAt": "2009-11-11T19:13:37Z",
-    "checkedAt": "2026-12-20T12:18:40.420Z",
+    "checkedAt": "2026-12-27T13:18:31.674Z",
     "source": "https://github.com/sontek"
   }
 }
