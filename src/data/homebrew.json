@@ -3,455 +3,455 @@
     "formula": "gh",
     "repo": "cli/cli",
     "source": "https://formulae.brew.sh/api/formula/gh.json",
-    "attemptedAt": "2026-12-30T14:23:38.725Z",
+    "attemptedAt": "2026-12-31T14:35:01.230Z",
     "counts": {
-      "30d": 503360,
-      "90d": 1127503,
-      "365d": 3603899
+      "30d": 511823,
+      "90d": 1133460,
+      "365d": 3621022
     },
-    "checkedAt": "2026-12-30T14:23:38.725Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.230Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "agent-browser": {
     "formula": "agent-browser",
     "repo": "vercel-labs/agent-browser",
     "source": "https://formulae.brew.sh/api/formula/agent-browser.json",
-    "attemptedAt": "2026-12-30T14:23:38.727Z",
+    "attemptedAt": "2026-12-31T14:35:01.232Z",
     "counts": {
-      "30d": 6012,
-      "90d": 20334,
-      "365d": 57809
+      "30d": 6035,
+      "90d": 20501,
+      "365d": 58029
     },
-    "checkedAt": "2026-12-30T14:23:38.727Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.232Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ripgrep": {
     "formula": "ripgrep",
     "repo": "BurntSushi/ripgrep",
     "source": "https://formulae.brew.sh/api/formula/ripgrep.json",
-    "attemptedAt": "2026-12-30T14:23:38.727Z",
+    "attemptedAt": "2026-12-31T14:35:01.232Z",
     "counts": {
-      "30d": 78175,
-      "90d": 173932,
-      "365d": 586631
+      "30d": 79315,
+      "90d": 176410,
+      "365d": 589895
     },
-    "checkedAt": "2026-12-30T14:23:38.727Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.232Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "jq": {
     "formula": "jq",
     "repo": "jqlang/jq",
     "source": "https://formulae.brew.sh/api/formula/jq.json",
-    "attemptedAt": "2026-12-30T14:23:38.728Z",
+    "attemptedAt": "2026-12-31T14:35:01.233Z",
     "counts": {
-      "30d": 60669,
-      "90d": 171346,
-      "365d": 822844
+      "30d": 62678,
+      "90d": 172329,
+      "365d": 825184
     },
-    "checkedAt": "2026-12-30T14:23:38.728Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.233Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "aider": {
     "formula": "aider",
     "repo": "Aider-AI/aider",
     "source": "https://formulae.brew.sh/api/formula/aider.json",
-    "attemptedAt": "2026-12-30T14:23:38.820Z",
+    "attemptedAt": "2026-12-31T14:35:01.493Z",
     "counts": {
-      "30d": 2645,
-      "90d": 3393,
-      "365d": 11132
+      "30d": 2835,
+      "90d": 3585,
+      "365d": 11319
     },
-    "checkedAt": "2026-12-30T14:23:38.820Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.493Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "opencode": {
     "formula": "opencode",
     "repo": "anomalyco/opencode",
     "source": "https://formulae.brew.sh/api/formula/opencode.json",
-    "attemptedAt": "2026-12-30T14:23:38.820Z",
+    "attemptedAt": "2026-12-31T14:35:01.493Z",
     "counts": {
-      "30d": 47989,
-      "90d": 133929,
-      "365d": 433807
+      "30d": 46662,
+      "90d": 135212,
+      "365d": 432780
     },
-    "checkedAt": "2026-12-30T14:23:38.820Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.493Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "git-town": {
     "formula": "git-town",
     "repo": "git-town/git-town",
     "source": "https://formulae.brew.sh/api/formula/git-town.json",
-    "attemptedAt": "2026-12-30T14:23:38.820Z",
+    "attemptedAt": "2026-12-31T14:35:01.493Z",
     "counts": {
-      "30d": 304,
-      "90d": 751,
-      "365d": 3421
+      "30d": 303,
+      "90d": 750,
+      "365d": 3420
     },
-    "checkedAt": "2026-12-30T14:23:38.820Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.493Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "fd": {
     "formula": "fd",
     "repo": "sharkdp/fd",
     "source": "https://formulae.brew.sh/api/formula/fd.json",
-    "attemptedAt": "2026-12-30T14:23:38.820Z",
+    "attemptedAt": "2026-12-31T14:35:01.493Z",
     "counts": {
-      "30d": 36247,
-      "90d": 113848,
-      "365d": 298875
+      "30d": 37129,
+      "90d": 114772,
+      "365d": 300280
     },
-    "checkedAt": "2026-12-30T14:23:38.820Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.493Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ast-grep": {
     "formula": "ast-grep",
     "repo": "ast-grep/ast-grep",
     "source": "https://formulae.brew.sh/api/formula/ast-grep.json",
-    "attemptedAt": "2026-12-30T14:23:38.912Z",
+    "attemptedAt": "2026-12-31T14:35:01.576Z",
     "counts": {
-      "30d": 11972,
-      "90d": 37306,
-      "365d": 106321
+      "30d": 12011,
+      "90d": 37255,
+      "365d": 106624
     },
-    "checkedAt": "2026-12-30T14:23:38.912Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.576Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "scc": {
     "formula": "scc",
     "repo": "boyter/scc",
     "source": "https://formulae.brew.sh/api/formula/scc.json",
-    "attemptedAt": "2026-12-30T14:23:38.912Z",
+    "attemptedAt": "2026-12-31T14:35:01.576Z",
     "counts": {
-      "30d": 968,
-      "90d": 2422,
-      "365d": 8241
+      "30d": 990,
+      "90d": 2377,
+      "365d": 8268
     },
-    "checkedAt": "2026-12-30T14:23:38.912Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.576Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "yq": {
     "formula": "yq",
     "repo": "mikefarah/yq",
     "source": "https://formulae.brew.sh/api/formula/yq.json",
-    "attemptedAt": "2026-12-30T14:23:38.912Z",
+    "attemptedAt": "2026-12-31T14:35:01.576Z",
     "counts": {
-      "30d": 78395,
-      "90d": 195192,
-      "365d": 658119
+      "30d": 79911,
+      "90d": 195282,
+      "365d": 660432
     },
-    "checkedAt": "2026-12-30T14:23:38.912Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.576Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "httpie": {
     "formula": "httpie",
     "repo": "httpie/cli",
     "source": "https://formulae.brew.sh/api/formula/httpie.json",
-    "attemptedAt": "2026-12-30T14:23:38.912Z",
+    "attemptedAt": "2026-12-31T14:35:01.577Z",
     "counts": {
-      "30d": 3602,
-      "90d": 17364,
-      "365d": 71552
+      "30d": 3682,
+      "90d": 17437,
+      "365d": 71583
     },
-    "checkedAt": "2026-12-30T14:23:38.912Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.577Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "curl": {
     "formula": "curl",
     "repo": "curl/curl",
     "source": "https://formulae.brew.sh/api/formula/curl.json",
-    "attemptedAt": "2026-12-30T14:23:39.010Z",
+    "attemptedAt": "2026-12-31T14:35:01.654Z",
     "counts": {
-      "30d": 38874,
-      "90d": 83982,
-      "365d": 317824
+      "30d": 39935,
+      "90d": 84990,
+      "365d": 318793
     },
-    "checkedAt": "2026-12-30T14:23:39.010Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.654Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "uv": {
     "formula": "uv",
     "repo": "astral-sh/uv",
     "source": "https://formulae.brew.sh/api/formula/uv.json",
-    "attemptedAt": "2026-12-30T14:23:39.010Z",
+    "attemptedAt": "2026-12-31T14:35:01.655Z",
     "counts": {
-      "30d": 350929,
-      "90d": 758450,
-      "365d": 2355103
+      "30d": 357400,
+      "90d": 760521,
+      "365d": 2360737
     },
-    "checkedAt": "2026-12-30T14:23:39.010Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.655Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "pnpm": {
     "formula": "pnpm",
     "repo": "pnpm/pnpm",
     "source": "https://formulae.brew.sh/api/formula/pnpm.json",
-    "attemptedAt": "2026-12-30T14:23:39.010Z",
+    "attemptedAt": "2026-12-31T14:35:01.655Z",
     "counts": {
-      "30d": 84207,
-      "90d": 173740,
-      "365d": 659372
+      "30d": 87080,
+      "90d": 174853,
+      "365d": 662269
     },
-    "checkedAt": "2026-12-30T14:23:39.010Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.655Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "bun": {
     "formula": "bun",
     "repo": "oven-sh/bun",
     "source": "https://formulae.brew.sh/api/formula/bun.json",
-    "attemptedAt": "2026-12-30T14:23:39.010Z",
+    "attemptedAt": "2026-12-31T14:35:01.655Z",
     "counts": {
-      "30d": 11258,
-      "90d": 34057,
-      "365d": 57475
+      "30d": 11432,
+      "90d": 34344,
+      "365d": 58006
     },
-    "checkedAt": "2026-12-30T14:23:39.010Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.655Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "mise": {
     "formula": "mise",
     "repo": "jdx/mise",
     "source": "https://formulae.brew.sh/api/formula/mise.json",
-    "attemptedAt": "2026-12-30T14:23:39.105Z",
+    "attemptedAt": "2026-12-31T14:35:01.722Z",
     "counts": {
-      "30d": 161271,
-      "90d": 328945,
-      "365d": 973127
+      "30d": 164014,
+      "90d": 335681,
+      "365d": 979709
     },
-    "checkedAt": "2026-12-30T14:23:39.105Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.722Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ruff": {
     "formula": "ruff",
     "repo": "astral-sh/ruff",
     "source": "https://formulae.brew.sh/api/formula/ruff.json",
-    "attemptedAt": "2026-12-30T14:23:39.105Z",
+    "attemptedAt": "2026-12-31T14:35:01.722Z",
     "counts": {
-      "30d": 16892,
-      "90d": 44591,
-      "365d": 140282
+      "30d": 17184,
+      "90d": 44729,
+      "365d": 140697
     },
-    "checkedAt": "2026-12-30T14:23:39.105Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.722Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "biome": {
     "formula": "biome",
     "repo": "biomejs/biome",
     "source": "https://formulae.brew.sh/api/formula/biome.json",
-    "attemptedAt": "2026-12-30T14:23:39.105Z",
+    "attemptedAt": "2026-12-31T14:35:01.722Z",
     "counts": {
-      "30d": 6264,
-      "90d": 14355,
-      "365d": 47716
+      "30d": 6293,
+      "90d": 14293,
+      "365d": 47855
     },
-    "checkedAt": "2026-12-30T14:23:39.105Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.722Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "semgrep": {
     "formula": "semgrep",
     "repo": "semgrep/semgrep",
     "source": "https://formulae.brew.sh/api/formula/semgrep.json",
-    "attemptedAt": "2026-12-30T14:23:39.105Z",
+    "attemptedAt": "2026-12-31T14:35:01.722Z",
     "counts": {
-      "30d": 14372,
-      "90d": 32181,
-      "365d": 85345
+      "30d": 14632,
+      "90d": 32669,
+      "365d": 85568
     },
-    "checkedAt": "2026-12-30T14:23:39.105Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.722Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gitleaks": {
     "formula": "gitleaks",
     "repo": "gitleaks/gitleaks",
     "source": "https://formulae.brew.sh/api/formula/gitleaks.json",
-    "attemptedAt": "2026-12-30T14:23:39.211Z",
+    "attemptedAt": "2026-12-31T14:35:01.780Z",
     "counts": {
-      "30d": 34837,
-      "90d": 74495,
-      "365d": 165537
+      "30d": 36444,
+      "90d": 76325,
+      "365d": 167724
     },
-    "checkedAt": "2026-12-30T14:23:39.211Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.780Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "rclone": {
     "formula": "rclone",
     "repo": "rclone/rclone",
     "source": "https://formulae.brew.sh/api/formula/rclone.json",
-    "attemptedAt": "2026-12-30T14:23:39.211Z",
+    "attemptedAt": "2026-12-31T14:35:01.781Z",
     "counts": {
-      "30d": 44361,
-      "90d": 88521,
-      "365d": 261545
+      "30d": 46301,
+      "90d": 90831,
+      "365d": 263967
     },
-    "checkedAt": "2026-12-30T14:23:39.211Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.781Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "pandoc": {
     "formula": "pandoc",
     "repo": "jgm/pandoc",
     "source": "https://formulae.brew.sh/api/formula/pandoc.json",
-    "attemptedAt": "2026-12-30T14:23:39.211Z",
+    "attemptedAt": "2026-12-31T14:35:01.781Z",
     "counts": {
-      "30d": 57410,
-      "90d": 141617,
-      "365d": 448571
+      "30d": 59378,
+      "90d": 143677,
+      "365d": 450669
     },
-    "checkedAt": "2026-12-30T14:23:39.211Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.781Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "bat": {
     "formula": "bat",
     "repo": "sharkdp/bat",
     "source": "https://formulae.brew.sh/api/formula/bat.json",
-    "attemptedAt": "2026-12-30T14:23:39.211Z",
+    "attemptedAt": "2026-12-31T14:35:01.781Z",
     "counts": {
-      "30d": 51879,
-      "90d": 95976,
-      "365d": 224400
+      "30d": 48913,
+      "90d": 97290,
+      "365d": 225877
     },
-    "checkedAt": "2026-12-30T14:23:39.211Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.781Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "glow": {
     "formula": "glow",
     "repo": "charmbracelet/glow",
     "source": "https://formulae.brew.sh/api/formula/glow.json",
-    "attemptedAt": "2026-12-30T14:23:39.303Z",
+    "attemptedAt": "2026-12-31T14:35:01.859Z",
     "counts": {
-      "30d": 26875,
-      "90d": 39557,
-      "365d": 89873
+      "30d": 30423,
+      "90d": 43179,
+      "365d": 93684
     },
-    "checkedAt": "2026-12-30T14:23:39.303Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.859Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "summarize": {
     "formula": "summarize",
     "repo": "steipete/summarize",
     "source": "https://formulae.brew.sh/api/formula/summarize.json",
-    "attemptedAt": "2026-12-30T14:23:39.303Z",
+    "attemptedAt": "2026-12-31T14:35:01.859Z",
     "counts": {
-      "30d": 12904,
-      "90d": 23789,
-      "365d": 73575
+      "30d": 13333,
+      "90d": 24169,
+      "365d": 74071
     },
-    "checkedAt": "2026-12-30T14:23:39.303Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.859Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "google-workspace-cli": {
     "formula": "googleworkspace-cli",
     "repo": "googleworkspace/cli",
     "source": "https://formulae.brew.sh/api/formula/googleworkspace-cli.json",
-    "attemptedAt": "2026-12-30T14:23:39.303Z",
+    "attemptedAt": "2026-12-31T14:35:01.860Z",
     "counts": {
-      "30d": 1280,
-      "90d": 3764,
-      "365d": 19899
+      "30d": 1322,
+      "90d": 3812,
+      "365d": 19991
     },
-    "checkedAt": "2026-12-30T14:23:39.303Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.860Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gogcli": {
     "formula": "gogcli",
     "repo": "openclaw/gogcli",
     "source": "https://formulae.brew.sh/api/formula/gogcli.json",
-    "attemptedAt": "2026-12-30T14:23:39.303Z",
+    "attemptedAt": "2026-12-31T14:35:01.860Z",
     "counts": {
-      "30d": 7325,
-      "90d": 15484,
-      "365d": 52061
+      "30d": 7343,
+      "90d": 15452,
+      "365d": 52264
     },
-    "checkedAt": "2026-12-30T14:23:39.303Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.860Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "beads": {
     "formula": "beads",
     "repo": "gastownhall/beads",
     "source": "https://formulae.brew.sh/api/formula/beads.json",
-    "attemptedAt": "2026-12-30T14:23:39.394Z",
+    "attemptedAt": "2026-12-31T14:35:01.941Z",
     "counts": {
-      "30d": 7537,
-      "90d": 14540,
-      "365d": 35160
+      "30d": 8350,
+      "90d": 15157,
+      "365d": 36054
     },
-    "checkedAt": "2026-12-30T14:23:39.394Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.941Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "himalaya": {
     "formula": "himalaya",
     "repo": "pimalaya/himalaya",
     "source": "https://formulae.brew.sh/api/formula/himalaya.json",
-    "attemptedAt": "2026-12-30T14:23:39.394Z",
+    "attemptedAt": "2026-12-31T14:35:01.941Z",
     "counts": {
-      "30d": 2984,
-      "90d": 8062,
-      "365d": 119543
+      "30d": 2954,
+      "90d": 8149,
+      "365d": 119670
     },
-    "checkedAt": "2026-12-30T14:23:39.394Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.941Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "railway-cli": {
     "formula": "railway",
     "repo": "railwayapp/cli",
     "source": "https://formulae.brew.sh/api/formula/railway.json",
-    "attemptedAt": "2026-12-30T14:23:39.394Z",
+    "attemptedAt": "2026-12-31T14:35:01.941Z",
     "counts": {
-      "30d": 11944,
-      "90d": 22740,
-      "365d": 79424
+      "30d": 12148,
+      "90d": 23047,
+      "365d": 79753
     },
-    "checkedAt": "2026-12-30T14:23:39.394Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.941Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "aws-cli": {
     "formula": "awscli",
     "repo": "aws/aws-cli",
     "source": "https://formulae.brew.sh/api/formula/awscli.json",
-    "attemptedAt": "2026-12-30T14:23:39.394Z",
+    "attemptedAt": "2026-12-31T14:35:01.941Z",
     "counts": {
-      "30d": 313000,
-      "90d": 654222,
-      "365d": 2421080
+      "30d": 326925,
+      "90d": 670812,
+      "365d": 2438054
     },
-    "checkedAt": "2026-12-30T14:23:39.394Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:01.941Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "azure-cli": {
     "formula": "azure-cli",
     "repo": "Azure/azure-cli",
     "source": "https://formulae.brew.sh/api/formula/azure-cli.json",
-    "attemptedAt": "2026-12-30T14:23:39.476Z",
+    "attemptedAt": "2026-12-31T14:35:02.015Z",
     "counts": {
       "30d": 12567,
       "90d": 83225,
@@ -465,1302 +465,1302 @@
     "formula": "doctl",
     "repo": "digitalocean/doctl",
     "source": "https://formulae.brew.sh/api/formula/doctl.json",
-    "attemptedAt": "2026-12-30T14:23:39.476Z",
+    "attemptedAt": "2026-12-31T14:35:02.015Z",
     "counts": {
-      "30d": 11860,
-      "90d": 25820,
-      "365d": 58564
+      "30d": 12003,
+      "90d": 25888,
+      "365d": 58813
     },
-    "checkedAt": "2026-12-30T14:23:39.476Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.015Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "hcloud": {
     "formula": "hcloud",
     "repo": "hetznercloud/cli",
     "source": "https://formulae.brew.sh/api/formula/hcloud.json",
-    "attemptedAt": "2026-12-30T14:23:39.476Z",
+    "attemptedAt": "2026-12-31T14:35:02.015Z",
     "counts": {
-      "30d": 3551,
-      "90d": 8821,
-      "365d": 24178
+      "30d": 3576,
+      "90d": 8919,
+      "365d": 24301
     },
-    "checkedAt": "2026-12-30T14:23:39.476Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.015Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "scaleway-cli": {
     "formula": "scw",
     "repo": "scaleway/scaleway-cli",
     "source": "https://formulae.brew.sh/api/formula/scw.json",
-    "attemptedAt": "2026-12-30T14:23:39.476Z",
+    "attemptedAt": "2026-12-31T14:35:02.015Z",
     "counts": {
-      "30d": 1835,
-      "90d": 3805,
-      "365d": 8371
+      "30d": 1889,
+      "90d": 3900,
+      "365d": 8483
     },
-    "checkedAt": "2026-12-30T14:23:39.476Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.015Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "linode-cli": {
     "formula": "linode-cli",
     "repo": "linode/linode-cli",
     "source": "https://formulae.brew.sh/api/formula/linode-cli.json",
-    "attemptedAt": "2026-12-30T14:23:39.562Z",
+    "attemptedAt": "2026-12-31T14:35:02.100Z",
     "counts": {
-      "30d": 401,
-      "90d": 686,
-      "365d": 2252
+      "30d": 416,
+      "90d": 698,
+      "365d": 2264
     },
-    "checkedAt": "2026-12-30T14:23:39.562Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.100Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "render-cli": {
     "formula": "render",
     "repo": "render-oss/cli",
     "source": "https://formulae.brew.sh/api/formula/render.json",
-    "attemptedAt": "2026-12-30T14:23:39.563Z",
+    "attemptedAt": "2026-12-31T14:35:02.101Z",
     "counts": {
-      "30d": 3381,
-      "90d": 6511,
-      "365d": 15812
+      "30d": 3464,
+      "90d": 6604,
+      "365d": 15923
     },
-    "checkedAt": "2026-12-30T14:23:39.563Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.101Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "stripe-cli": {
     "formula": "stripe-cli",
     "repo": "stripe/stripe-cli",
     "source": "https://formulae.brew.sh/api/formula/stripe-cli.json",
-    "attemptedAt": "2026-12-30T14:23:39.563Z",
+    "attemptedAt": "2026-12-31T14:35:02.101Z",
     "counts": {
-      "30d": 5241,
-      "90d": 11877,
-      "365d": 30478
+      "30d": 5306,
+      "90d": 11870,
+      "365d": 30622
     },
-    "checkedAt": "2026-12-30T14:23:39.563Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.101Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "algolia-cli": {
     "formula": "algolia",
     "repo": "algolia/cli",
     "source": "https://formulae.brew.sh/api/formula/algolia.json",
-    "attemptedAt": "2026-12-30T14:23:39.563Z",
+    "attemptedAt": "2026-12-31T14:35:02.101Z",
     "counts": {
       "30d": 12,
       "90d": 59,
-      "365d": 380
+      "365d": 379
     },
-    "checkedAt": "2026-12-30T14:23:39.563Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.101Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "podman": {
     "formula": "podman",
     "repo": "podman-container-tools/podman",
     "source": "https://formulae.brew.sh/api/formula/podman.json",
-    "attemptedAt": "2026-12-30T14:23:39.651Z",
+    "attemptedAt": "2026-12-31T14:35:02.179Z",
     "counts": {
-      "30d": 10066,
-      "90d": 36808,
-      "365d": 194377
+      "30d": 10026,
+      "90d": 36627,
+      "365d": 194595
     },
-    "checkedAt": "2026-12-30T14:23:39.651Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.179Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "helm": {
     "formula": "helm",
     "repo": "helm/helm",
     "source": "https://formulae.brew.sh/api/formula/helm.json",
-    "attemptedAt": "2026-12-30T14:23:39.651Z",
+    "attemptedAt": "2026-12-31T14:35:02.179Z",
     "counts": {
-      "30d": 42954,
-      "90d": 122774,
-      "365d": 490151
+      "30d": 43906,
+      "90d": 123469,
+      "365d": 491087
     },
-    "checkedAt": "2026-12-30T14:23:39.651Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.179Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "opentofu": {
     "formula": "opentofu",
     "repo": "opentofu/opentofu",
     "source": "https://formulae.brew.sh/api/formula/opentofu.json",
-    "attemptedAt": "2026-12-30T14:23:39.652Z",
+    "attemptedAt": "2026-12-31T14:35:02.180Z",
     "counts": {
-      "30d": 28460,
-      "90d": 54752,
-      "365d": 117746
+      "30d": 29752,
+      "90d": 55508,
+      "365d": 119465
     },
-    "checkedAt": "2026-12-30T14:23:39.652Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.180Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "pulumi": {
     "formula": "pulumi",
     "repo": "pulumi/pulumi",
     "source": "https://formulae.brew.sh/api/formula/pulumi.json",
-    "attemptedAt": "2026-12-30T14:23:39.652Z",
+    "attemptedAt": "2026-12-31T14:35:02.180Z",
     "counts": {
-      "30d": 5311,
-      "90d": 11903,
-      "365d": 42677
+      "30d": 5840,
+      "90d": 12294,
+      "365d": 43128
     },
-    "checkedAt": "2026-12-30T14:23:39.652Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.180Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ansible": {
     "formula": "ansible",
     "repo": "ansible/ansible",
     "source": "https://formulae.brew.sh/api/formula/ansible.json",
-    "attemptedAt": "2026-12-30T14:23:39.717Z",
+    "attemptedAt": "2026-12-31T14:35:02.265Z",
     "counts": {
-      "30d": 18701,
-      "90d": 62466,
-      "365d": 238157
+      "30d": 19016,
+      "90d": 61887,
+      "365d": 238639
     },
-    "checkedAt": "2026-12-30T14:23:39.717Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.265Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "argocd": {
     "formula": "argocd",
     "repo": "argoproj/argo-cd",
     "source": "https://formulae.brew.sh/api/formula/argocd.json",
-    "attemptedAt": "2026-12-30T14:23:39.717Z",
+    "attemptedAt": "2026-12-31T14:35:02.265Z",
     "counts": {
-      "30d": 19717,
-      "90d": 47551,
-      "365d": 151244
+      "30d": 19795,
+      "90d": 47904,
+      "365d": 151519
     },
-    "checkedAt": "2026-12-30T14:23:39.717Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.265Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "flux-cli": {
     "formula": "fluxcd",
     "repo": "fluxcd/flux2",
     "source": "https://formulae.brew.sh/api/formula/fluxcd.json",
-    "attemptedAt": "2026-12-30T14:23:39.717Z",
+    "attemptedAt": "2026-12-31T14:35:02.266Z",
     "counts": {
-      "30d": 369,
-      "90d": 837,
-      "365d": 988
+      "30d": 385,
+      "90d": 843,
+      "365d": 1008
     },
-    "checkedAt": "2026-12-30T14:23:39.717Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.266Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "kind": {
     "formula": "kind",
     "repo": "kubernetes-sigs/kind",
     "source": "https://formulae.brew.sh/api/formula/kind.json",
-    "attemptedAt": "2026-12-30T14:23:39.717Z",
+    "attemptedAt": "2026-12-31T14:35:02.266Z",
     "counts": {
-      "30d": 5479,
-      "90d": 13633,
-      "365d": 56591
+      "30d": 5691,
+      "90d": 13844,
+      "365d": 56659
     },
-    "checkedAt": "2026-12-30T14:23:39.717Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.266Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "minikube": {
     "formula": "minikube",
     "repo": "kubernetes/minikube",
     "source": "https://formulae.brew.sh/api/formula/minikube.json",
-    "attemptedAt": "2026-12-30T14:23:39.809Z",
+    "attemptedAt": "2026-12-31T14:35:02.344Z",
     "counts": {
-      "30d": 3731,
-      "90d": 8947,
-      "365d": 52836
+      "30d": 3911,
+      "90d": 9087,
+      "365d": 52928
     },
-    "checkedAt": "2026-12-30T14:23:39.809Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.344Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "sops": {
     "formula": "sops",
     "repo": "getsops/sops",
     "source": "https://formulae.brew.sh/api/formula/sops.json",
-    "attemptedAt": "2026-12-30T14:23:39.810Z",
+    "attemptedAt": "2026-12-31T14:35:02.344Z",
     "counts": {
-      "30d": 6806,
-      "90d": 16314,
-      "365d": 100710
+      "30d": 6921,
+      "90d": 16459,
+      "365d": 100844
     },
-    "checkedAt": "2026-12-30T14:23:39.810Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.344Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "age": {
     "formula": "age",
     "repo": "FiloSottile/age",
     "source": "https://formulae.brew.sh/api/formula/age.json",
-    "attemptedAt": "2026-12-30T14:23:39.810Z",
+    "attemptedAt": "2026-12-31T14:35:02.344Z",
     "counts": {
-      "30d": 32201,
-      "90d": 54244,
-      "365d": 98005
+      "30d": 33869,
+      "90d": 55818,
+      "365d": 99797
     },
-    "checkedAt": "2026-12-30T14:23:39.810Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.344Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "bitwarden-cli": {
     "formula": "bitwarden-cli",
     "repo": "bitwarden/clients",
     "source": "https://formulae.brew.sh/api/formula/bitwarden-cli.json",
-    "attemptedAt": "2026-12-30T14:23:39.810Z",
+    "attemptedAt": "2026-12-31T14:35:02.344Z",
     "counts": {
-      "30d": 8985,
-      "90d": 22419,
-      "365d": 55483
+      "30d": 9150,
+      "90d": 22670,
+      "365d": 55821
     },
-    "checkedAt": "2026-12-30T14:23:39.810Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.344Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "doppler-cli": {
     "formula": "doppler",
     "repo": "DopplerHQ/cli",
     "source": "https://formulae.brew.sh/api/formula/doppler.json",
-    "attemptedAt": "2026-12-30T14:23:39.907Z",
+    "attemptedAt": "2026-12-31T14:35:02.430Z",
     "counts": {
-      "30d": 423,
-      "90d": 1880,
-      "365d": 7710
+      "30d": 429,
+      "90d": 1859,
+      "365d": 7739
     },
-    "checkedAt": "2026-12-30T14:23:39.907Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.430Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "infisical-cli": {
     "formula": "infisical",
     "repo": "Infisical/cli",
     "source": "https://formulae.brew.sh/api/formula/infisical.json",
-    "attemptedAt": "2026-12-30T14:23:39.908Z",
+    "attemptedAt": "2026-12-31T14:35:02.430Z",
     "counts": {
-      "30d": 1619,
-      "90d": 3919,
-      "365d": 9556
+      "30d": 1633,
+      "90d": 3958,
+      "365d": 9604
     },
-    "checkedAt": "2026-12-30T14:23:39.908Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.430Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "trivy": {
     "formula": "trivy",
     "repo": "aquasecurity/trivy",
     "source": "https://formulae.brew.sh/api/formula/trivy.json",
-    "attemptedAt": "2026-12-30T14:23:39.908Z",
+    "attemptedAt": "2026-12-31T14:35:02.430Z",
     "counts": {
-      "30d": 20999,
-      "90d": 51983,
-      "365d": 153919
+      "30d": 21634,
+      "90d": 52524,
+      "365d": 154672
     },
-    "checkedAt": "2026-12-30T14:23:39.908Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.430Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "syft": {
     "formula": "syft",
     "repo": "anchore/syft",
     "source": "https://formulae.brew.sh/api/formula/syft.json",
-    "attemptedAt": "2026-12-30T14:23:39.908Z",
+    "attemptedAt": "2026-12-31T14:35:02.430Z",
     "counts": {
-      "30d": 4437,
-      "90d": 14394,
-      "365d": 41217
+      "30d": 4550,
+      "90d": 14447,
+      "365d": 41364
     },
-    "checkedAt": "2026-12-30T14:23:39.908Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.430Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "grype": {
     "formula": "grype",
     "repo": "anchore/grype",
     "source": "https://formulae.brew.sh/api/formula/grype.json",
-    "attemptedAt": "2026-12-30T14:23:39.994Z",
+    "attemptedAt": "2026-12-31T14:35:02.486Z",
     "counts": {
-      "30d": 4945,
-      "90d": 14429,
-      "365d": 38355
+      "30d": 5002,
+      "90d": 14545,
+      "365d": 38455
     },
-    "checkedAt": "2026-12-30T14:23:39.994Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.486Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "trufflehog": {
     "formula": "trufflehog",
     "repo": "trufflesecurity/trufflehog",
     "source": "https://formulae.brew.sh/api/formula/trufflehog.json",
-    "attemptedAt": "2026-12-30T14:23:39.994Z",
+    "attemptedAt": "2026-12-31T14:35:02.487Z",
     "counts": {
-      "30d": 11617,
-      "90d": 29023,
-      "365d": 70817
+      "30d": 11862,
+      "90d": 29304,
+      "365d": 71266
     },
-    "checkedAt": "2026-12-30T14:23:39.994Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.487Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "cosign": {
     "formula": "cosign",
     "repo": "sigstore/cosign",
     "source": "https://formulae.brew.sh/api/formula/cosign.json",
-    "attemptedAt": "2026-12-30T14:23:39.994Z",
+    "attemptedAt": "2026-12-31T14:35:02.487Z",
     "counts": {
-      "30d": 11054,
-      "90d": 21642,
-      "365d": 61070
+      "30d": 11193,
+      "90d": 22084,
+      "365d": 61352
     },
-    "checkedAt": "2026-12-30T14:23:39.994Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.487Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "k6": {
     "formula": "k6",
     "repo": "grafana/k6",
     "source": "https://formulae.brew.sh/api/formula/k6.json",
-    "attemptedAt": "2026-12-30T14:23:39.994Z",
+    "attemptedAt": "2026-12-31T14:35:02.487Z",
     "counts": {
-      "30d": 6779,
-      "90d": 18027,
-      "365d": 70888
+      "30d": 7006,
+      "90d": 18288,
+      "365d": 71186
     },
-    "checkedAt": "2026-12-30T14:23:39.994Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.487Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "duckdb-cli": {
     "formula": "duckdb",
     "repo": "duckdb/duckdb",
     "source": "https://formulae.brew.sh/api/formula/duckdb.json",
-    "attemptedAt": "2026-12-30T14:23:40.088Z",
+    "attemptedAt": "2026-12-31T14:35:02.574Z",
     "counts": {
-      "30d": 6508,
-      "90d": 22507,
-      "365d": 65262
+      "30d": 6641,
+      "90d": 22751,
+      "365d": 65536
     },
-    "checkedAt": "2026-12-30T14:23:40.088Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.574Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "sqlite-utils": {
     "formula": "sqlite-utils",
     "repo": "simonw/sqlite-utils",
     "source": "https://formulae.brew.sh/api/formula/sqlite-utils.json",
-    "attemptedAt": "2026-12-30T14:23:40.088Z",
+    "attemptedAt": "2026-12-31T14:35:02.574Z",
     "counts": {
-      "30d": 863,
-      "90d": 990,
-      "365d": 2538
+      "30d": 879,
+      "90d": 1007,
+      "365d": 2551
     },
-    "checkedAt": "2026-12-30T14:23:40.088Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.574Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "golang-migrate": {
     "formula": "golang-migrate",
     "repo": "golang-migrate/migrate",
     "source": "https://formulae.brew.sh/api/formula/golang-migrate.json",
-    "attemptedAt": "2026-12-30T14:23:40.088Z",
+    "attemptedAt": "2026-12-31T14:35:02.574Z",
     "counts": {
-      "30d": 1828,
-      "90d": 3788,
-      "365d": 11143
+      "30d": 1932,
+      "90d": 3879,
+      "365d": 11230
     },
-    "checkedAt": "2026-12-30T14:23:40.088Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.574Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "atlas": {
     "formula": "atlas",
     "repo": "ariga/atlas",
     "source": "https://formulae.brew.sh/api/formula/atlas.json",
-    "attemptedAt": "2026-12-30T14:23:40.088Z",
+    "attemptedAt": "2026-12-31T14:35:02.574Z",
     "counts": {
-      "30d": 210,
-      "90d": 568,
-      "365d": 7203
+      "30d": 221,
+      "90d": 580,
+      "365d": 7195
     },
-    "checkedAt": "2026-12-30T14:23:40.088Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.574Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "miller": {
     "formula": "miller",
     "repo": "johnkerl/miller",
     "source": "https://formulae.brew.sh/api/formula/miller.json",
-    "attemptedAt": "2026-12-30T14:23:40.252Z",
+    "attemptedAt": "2026-12-31T14:35:02.641Z",
     "counts": {
-      "30d": 3018,
-      "90d": 4703,
-      "365d": 12042
+      "30d": 2944,
+      "90d": 4715,
+      "365d": 12110
     },
-    "checkedAt": "2026-12-30T14:23:40.252Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.641Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "dolt": {
     "formula": "dolt",
     "repo": "dolthub/dolt",
     "source": "https://formulae.brew.sh/api/formula/dolt.json",
-    "attemptedAt": "2026-12-30T14:23:40.252Z",
+    "attemptedAt": "2026-12-31T14:35:02.641Z",
     "counts": {
-      "30d": 2531,
-      "90d": 5342,
-      "365d": 18800
+      "30d": 2574,
+      "90d": 5364,
+      "365d": 18860
     },
-    "checkedAt": "2026-12-30T14:23:40.252Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.641Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "yt-dlp": {
     "formula": "yt-dlp",
     "repo": "yt-dlp/yt-dlp",
     "source": "https://formulae.brew.sh/api/formula/yt-dlp.json",
-    "attemptedAt": "2026-12-30T14:23:40.252Z",
+    "attemptedAt": "2026-12-31T14:35:02.641Z",
     "counts": {
-      "30d": 126275,
-      "90d": 250796,
-      "365d": 714590
+      "30d": 130154,
+      "90d": 256098,
+      "365d": 719781
     },
-    "checkedAt": "2026-12-30T14:23:40.252Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.641Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "tesseract": {
     "formula": "tesseract",
     "repo": "tesseract-ocr/tesseract",
     "source": "https://formulae.brew.sh/api/formula/tesseract.json",
-    "attemptedAt": "2026-12-30T14:23:40.252Z",
+    "attemptedAt": "2026-12-31T14:35:02.641Z",
     "counts": {
-      "30d": 55280,
-      "90d": 104465,
-      "365d": 300069
+      "30d": 56515,
+      "90d": 106797,
+      "365d": 301324
     },
-    "checkedAt": "2026-12-30T14:23:40.252Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.641Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "qpdf": {
     "formula": "qpdf",
     "repo": "qpdf/qpdf",
     "source": "https://formulae.brew.sh/api/formula/qpdf.json",
-    "attemptedAt": "2026-12-30T14:23:40.445Z",
+    "attemptedAt": "2026-12-31T14:35:02.719Z",
     "counts": {
-      "30d": 23922,
-      "90d": 38853,
-      "365d": 89316
+      "30d": 24677,
+      "90d": 39517,
+      "365d": 90253
     },
-    "checkedAt": "2026-12-30T14:23:40.445Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.719Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "restic": {
     "formula": "restic",
     "repo": "restic/restic",
     "source": "https://formulae.brew.sh/api/formula/restic.json",
-    "attemptedAt": "2026-12-30T14:23:40.445Z",
+    "attemptedAt": "2026-12-31T14:35:02.719Z",
     "counts": {
-      "30d": 15027,
-      "90d": 25067,
-      "365d": 38228
+      "30d": 15907,
+      "90d": 26187,
+      "365d": 39410
     },
-    "checkedAt": "2026-12-30T14:23:40.445Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.719Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "just": {
     "formula": "just",
     "repo": "casey/just",
     "source": "https://formulae.brew.sh/api/formula/just.json",
-    "attemptedAt": "2026-12-30T14:23:40.445Z",
+    "attemptedAt": "2026-12-31T14:35:02.719Z",
     "counts": {
-      "30d": 37687,
-      "90d": 101884,
-      "365d": 459708
+      "30d": 38709,
+      "90d": 102629,
+      "365d": 460852
     },
-    "checkedAt": "2026-12-30T14:23:40.445Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.719Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "git": {
     "formula": "git",
     "repo": "git/git",
     "source": "https://formulae.brew.sh/api/formula/git.json",
-    "attemptedAt": "2026-12-30T14:23:40.445Z",
+    "attemptedAt": "2026-12-31T14:35:02.720Z",
     "counts": {
-      "30d": 245656,
-      "90d": 496948,
-      "365d": 1466881
+      "30d": 253879,
+      "90d": 502001,
+      "365d": 1475069
     },
-    "checkedAt": "2026-12-30T14:23:40.445Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.720Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "docker-cli": {
     "formula": "docker",
     "repo": "docker/cli",
     "source": "https://formulae.brew.sh/api/formula/docker.json",
-    "attemptedAt": "2026-12-30T14:23:40.561Z",
+    "attemptedAt": "2026-12-31T14:35:02.801Z",
     "counts": {
-      "30d": 82742,
-      "90d": 216410,
-      "365d": 760586
+      "30d": 84568,
+      "90d": 215739,
+      "365d": 763482
     },
-    "checkedAt": "2026-12-30T14:23:40.561Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.801Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "wp-cli": {
     "formula": "wp-cli",
     "repo": "wp-cli/wp-cli",
     "source": "https://formulae.brew.sh/api/formula/wp-cli.json",
-    "attemptedAt": "2026-12-30T14:23:40.561Z",
+    "attemptedAt": "2026-12-31T14:35:02.801Z",
     "counts": {
-      "30d": 1565,
-      "90d": 2222,
-      "365d": 6559
+      "30d": 1616,
+      "90d": 2275,
+      "365d": 6614
     },
-    "checkedAt": "2026-12-30T14:23:40.561Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.801Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ffmpeg": {
     "formula": "ffmpeg",
     "repo": "FFmpeg/FFmpeg",
     "source": "https://formulae.brew.sh/api/formula/ffmpeg.json",
-    "attemptedAt": "2026-12-30T14:23:40.561Z",
+    "attemptedAt": "2026-12-31T14:35:02.801Z",
     "counts": {
-      "30d": 304980,
-      "90d": 582509,
-      "365d": 1997210
+      "30d": 317417,
+      "90d": 596658,
+      "365d": 2012534
     },
-    "checkedAt": "2026-12-30T14:23:40.561Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.801Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "imagemagick": {
     "formula": "imagemagick",
     "repo": "ImageMagick/ImageMagick",
     "source": "https://formulae.brew.sh/api/formula/imagemagick.json",
-    "attemptedAt": "2026-12-30T14:23:40.561Z",
+    "attemptedAt": "2026-12-31T14:35:02.801Z",
     "counts": {
-      "30d": 94393,
-      "90d": 201475,
-      "365d": 793393
+      "30d": 98391,
+      "90d": 205150,
+      "365d": 795130
     },
-    "checkedAt": "2026-12-30T14:23:40.561Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.801Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gemini-cli": {
     "formula": "gemini-cli",
     "repo": "google-gemini/gemini-cli",
     "source": "https://formulae.brew.sh/api/formula/gemini-cli.json",
-    "attemptedAt": "2026-12-30T14:23:40.662Z",
+    "attemptedAt": "2026-12-31T14:35:02.825Z",
     "counts": {
-      "30d": 15346,
-      "90d": 51900,
-      "365d": 654358
+      "30d": 14729,
+      "90d": 51738,
+      "365d": 652765
     },
-    "checkedAt": "2026-12-30T14:23:40.662Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.825Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "sigoden-aichat": {
     "formula": "aichat",
     "repo": "sigoden/aichat",
     "source": "https://formulae.brew.sh/api/formula/aichat.json",
-    "attemptedAt": "2026-12-30T14:23:40.662Z",
+    "attemptedAt": "2026-12-31T14:35:02.825Z",
     "counts": {
-      "30d": 260,
-      "90d": 638,
-      "365d": 4504
+      "30d": 270,
+      "90d": 645,
+      "365d": 4509
     },
-    "checkedAt": "2026-12-30T14:23:40.662Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.825Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "aliyun-aliyun-cli": {
     "formula": "aliyun-cli",
     "repo": "aliyun/aliyun-cli",
     "source": "https://formulae.brew.sh/api/formula/aliyun-cli.json",
-    "attemptedAt": "2026-12-30T14:23:40.662Z",
+    "attemptedAt": "2026-12-31T14:35:02.825Z",
     "counts": {
-      "30d": 6793,
-      "90d": 9450,
-      "365d": 21686
+      "30d": 7373,
+      "90d": 10055,
+      "365d": 22287
     },
-    "checkedAt": "2026-12-30T14:23:40.662Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.825Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "rorkai-app-store-connect-cli": {
     "formula": "asc",
     "repo": "rorkai/App-Store-Connect-CLI",
     "source": "https://formulae.brew.sh/api/formula/asc.json",
-    "attemptedAt": "2026-12-30T14:23:40.663Z",
+    "attemptedAt": "2026-12-31T14:35:02.825Z",
     "counts": {
-      "30d": 8650,
-      "90d": 16225,
-      "365d": 28511
+      "30d": 8883,
+      "90d": 16488,
+      "365d": 28918
     },
-    "checkedAt": "2026-12-30T14:23:40.663Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.825Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "astronomer-astro-cli": {
     "formula": "astro",
     "repo": "astronomer/astro-cli",
     "source": "https://formulae.brew.sh/api/formula/astro.json",
-    "attemptedAt": "2026-12-30T14:23:40.806Z",
+    "attemptedAt": "2026-12-31T14:35:02.910Z",
     "counts": {
-      "30d": 598,
-      "90d": 2085,
-      "365d": 8037
+      "30d": 590,
+      "90d": 2075,
+      "365d": 8043
     },
-    "checkedAt": "2026-12-30T14:23:40.806Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.910Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "wez-atomicparsley": {
     "formula": "atomicparsley",
     "repo": "wez/atomicparsley",
     "source": "https://formulae.brew.sh/api/formula/atomicparsley.json",
-    "attemptedAt": "2026-12-30T14:23:40.806Z",
+    "attemptedAt": "2026-12-31T14:35:02.910Z",
     "counts": {
-      "30d": 140,
-      "90d": 320,
-      "365d": 1753
+      "30d": 156,
+      "90d": 336,
+      "365d": 1764
     },
-    "checkedAt": "2026-12-30T14:23:40.806Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.910Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "aws-aws-sam-cli": {
     "formula": "aws-sam-cli",
     "repo": "aws/aws-sam-cli",
     "source": "https://formulae.brew.sh/api/formula/aws-sam-cli.json",
-    "attemptedAt": "2026-12-30T14:23:40.806Z",
+    "attemptedAt": "2026-12-31T14:35:02.910Z",
     "counts": {
-      "30d": 8534,
-      "90d": 25185,
-      "365d": 79919
+      "30d": 8723,
+      "90d": 25164,
+      "365d": 80216
     },
-    "checkedAt": "2026-12-30T14:23:40.806Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.910Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "chenhg5-cc-connect": {
     "formula": "cc-connect",
     "repo": "chenhg5/cc-connect",
     "source": "https://formulae.brew.sh/api/formula/cc-connect.json",
-    "attemptedAt": "2026-12-30T14:23:40.806Z",
+    "attemptedAt": "2026-12-31T14:35:02.910Z",
     "counts": {
-      "30d": 237,
-      "90d": 480,
-      "365d": 2250
+      "30d": 236,
+      "90d": 490,
+      "365d": 2263
     },
-    "checkedAt": "2026-12-30T14:23:40.806Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.910Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "kerma-defaultbrowser": {
     "formula": "defaultbrowser",
     "repo": "kerma/defaultbrowser",
     "source": "https://formulae.brew.sh/api/formula/defaultbrowser.json",
-    "attemptedAt": "2026-12-30T14:23:40.970Z",
+    "attemptedAt": "2026-12-31T14:35:02.985Z",
     "counts": {
-      "30d": 318,
-      "90d": 703,
-      "365d": 2261
+      "30d": 328,
+      "90d": 720,
+      "365d": 2277
     },
-    "checkedAt": "2026-12-30T14:23:40.970Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.985Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "vshulcz-deja-vu": {
     "formula": "deja-vu",
     "repo": "vshulcz/deja-vu",
     "source": "https://formulae.brew.sh/api/formula/deja-vu.json",
-    "attemptedAt": "2026-12-30T14:23:40.970Z",
+    "attemptedAt": "2026-12-31T14:35:02.985Z",
     "counts": {
-      "30d": 669,
-      "90d": 1392,
-      "365d": 1651
+      "30d": 678,
+      "90d": 1413,
+      "365d": 1677
     },
-    "checkedAt": "2026-12-30T14:23:40.970Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.985Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "amir20-dtop": {
     "formula": "dtop",
     "repo": "amir20/dtop",
     "source": "https://formulae.brew.sh/api/formula/dtop.json",
-    "attemptedAt": "2026-12-30T14:23:40.970Z",
+    "attemptedAt": "2026-12-31T14:35:02.985Z",
     "counts": {
-      "30d": 395,
-      "90d": 1327,
-      "365d": 3155
+      "30d": 403,
+      "90d": 1340,
+      "365d": 3177
     },
-    "checkedAt": "2026-12-30T14:23:40.970Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.985Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "elio-fm-elio": {
     "formula": "elio",
     "repo": "elio-fm/elio",
     "source": "https://formulae.brew.sh/api/formula/elio.json",
-    "attemptedAt": "2026-12-30T14:23:40.970Z",
+    "attemptedAt": "2026-12-31T14:35:02.986Z",
     "counts": {
-      "30d": 173,
+      "30d": 174,
       "90d": 472,
-      "365d": 1168
+      "365d": 1172
     },
-    "checkedAt": "2026-12-30T14:23:40.970Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:02.986Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "grafana-gcx": {
     "formula": "gcx",
     "repo": "grafana/gcx",
     "source": "https://formulae.brew.sh/api/formula/gcx.json",
-    "attemptedAt": "2026-12-30T14:23:41.056Z",
+    "attemptedAt": "2026-12-31T14:35:03.050Z",
     "counts": {
-      "30d": 2014,
-      "90d": 3841,
-      "365d": 4737
+      "30d": 2002,
+      "90d": 3886,
+      "365d": 4803
     },
-    "checkedAt": "2026-12-30T14:23:41.056Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.050Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gitguardian-ggshield": {
     "formula": "ggshield",
     "repo": "GitGuardian/ggshield",
     "source": "https://formulae.brew.sh/api/formula/ggshield.json",
-    "attemptedAt": "2026-12-30T14:23:41.056Z",
+    "attemptedAt": "2026-12-31T14:35:03.050Z",
     "counts": {
-      "30d": 387,
-      "90d": 1920,
-      "365d": 7658
+      "30d": 355,
+      "90d": 1905,
+      "365d": 7589
     },
-    "checkedAt": "2026-12-30T14:23:41.056Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.050Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gitui-org-gitui": {
     "formula": "gitui",
     "repo": "gitui-org/gitui",
     "source": "https://formulae.brew.sh/api/formula/gitui.json",
-    "attemptedAt": "2026-12-30T14:23:41.056Z",
+    "attemptedAt": "2026-12-31T14:35:03.050Z",
     "counts": {
-      "30d": 407,
-      "90d": 1012,
-      "365d": 7796
+      "30d": 864,
+      "90d": 1465,
+      "365d": 8217
     },
-    "checkedAt": "2026-12-30T14:23:41.056Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.050Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "tconbeer-harlequin": {
     "formula": "harlequin",
     "repo": "tconbeer/harlequin",
     "source": "https://formulae.brew.sh/api/formula/harlequin.json",
-    "attemptedAt": "2026-12-30T14:23:41.056Z",
+    "attemptedAt": "2026-12-31T14:35:03.050Z",
     "counts": {
-      "30d": 398,
-      "90d": 1156,
-      "365d": 3641
+      "30d": 395,
+      "90d": 1187,
+      "365d": 3670
     },
-    "checkedAt": "2026-12-30T14:23:41.056Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.050Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "derailed-k9s": {
     "formula": "k9s",
     "repo": "derailed/k9s",
     "source": "https://formulae.brew.sh/api/formula/k9s.json",
-    "attemptedAt": "2026-12-30T14:23:41.155Z",
+    "attemptedAt": "2026-12-31T14:35:03.152Z",
     "counts": {
-      "30d": 18216,
-      "90d": 40314,
-      "365d": 164683
+      "30d": 18733,
+      "90d": 40525,
+      "365d": 165170
     },
-    "checkedAt": "2026-12-30T14:23:41.155Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.152Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "kenn-io-kata": {
     "formula": "kata",
     "repo": "kenn-io/kata",
     "source": "https://formulae.brew.sh/api/formula/kata.json",
-    "attemptedAt": "2026-12-30T14:23:41.155Z",
+    "attemptedAt": "2026-12-31T14:35:03.153Z",
     "counts": {
-      "30d": 254,
-      "90d": 487,
-      "365d": 694
+      "30d": 256,
+      "90d": 493,
+      "365d": 701
     },
-    "checkedAt": "2026-12-30T14:23:41.155Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.153Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "keeper-security-commander": {
     "formula": "keeper-commander",
     "repo": "Keeper-Security/Commander",
     "source": "https://formulae.brew.sh/api/formula/keeper-commander.json",
-    "attemptedAt": "2026-12-30T14:23:41.155Z",
+    "attemptedAt": "2026-12-31T14:35:03.153Z",
     "counts": {
-      "30d": 524,
-      "90d": 992,
-      "365d": 3087
+      "30d": 583,
+      "90d": 1052,
+      "365d": 3148
     },
-    "checkedAt": "2026-12-30T14:23:41.155Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.153Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ipfs-kubo": {
     "formula": "kubo",
     "repo": "ipfs/kubo",
     "source": "https://formulae.brew.sh/api/formula/kubo.json",
-    "attemptedAt": "2026-12-30T14:23:41.155Z",
+    "attemptedAt": "2026-12-31T14:35:03.153Z",
     "counts": {
-      "30d": 254,
-      "90d": 639,
-      "365d": 3425
+      "30d": 252,
+      "90d": 646,
+      "365d": 3428
     },
-    "checkedAt": "2026-12-30T14:23:41.155Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.153Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "gokcehan-lf": {
     "formula": "lf",
     "repo": "gokcehan/lf",
     "source": "https://formulae.brew.sh/api/formula/lf.json",
-    "attemptedAt": "2026-12-30T14:23:41.251Z",
+    "attemptedAt": "2026-12-31T14:35:03.225Z",
     "counts": {
-      "30d": 229,
-      "90d": 541,
-      "365d": 4163
+      "30d": 231,
+      "90d": 545,
+      "365d": 4158
     },
-    "checkedAt": "2026-12-30T14:23:41.251Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.225Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "janosmiko-lfk": {
     "formula": "lfk",
     "repo": "janosmiko/lfk",
     "source": "https://formulae.brew.sh/api/formula/lfk.json",
-    "attemptedAt": "2026-12-30T14:23:41.251Z",
+    "attemptedAt": "2026-12-31T14:35:03.225Z",
     "counts": {
-      "30d": 365,
+      "30d": 353,
       "90d": 856,
-      "365d": 1308
+      "365d": 1312
     },
-    "checkedAt": "2026-12-30T14:23:41.251Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.225Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "mistralai-mistral-vibe": {
     "formula": "mistral-vibe",
     "repo": "mistralai/mistral-vibe",
     "source": "https://formulae.brew.sh/api/formula/mistral-vibe.json",
-    "attemptedAt": "2026-12-30T14:23:41.251Z",
+    "attemptedAt": "2026-12-31T14:35:03.225Z",
     "counts": {
-      "30d": 3755,
-      "90d": 6247,
-      "365d": 18203
+      "30d": 3867,
+      "90d": 6369,
+      "365d": 18319
     },
-    "checkedAt": "2026-12-30T14:23:41.251Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.225Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "google-oauth2l": {
     "formula": "oauth2l",
     "repo": "google/oauth2l",
     "source": "https://formulae.brew.sh/api/formula/oauth2l.json",
-    "attemptedAt": "2026-12-30T14:23:41.251Z",
+    "attemptedAt": "2026-12-31T14:35:03.225Z",
     "counts": {
-      "30d": 310,
-      "90d": 833,
-      "365d": 3187
+      "30d": 314,
+      "90d": 832,
+      "365d": 3193
     },
-    "checkedAt": "2026-12-30T14:23:41.251Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.225Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "planetscale-cli": {
     "formula": "pscale",
     "repo": "planetscale/cli",
     "source": "https://formulae.brew.sh/api/formula/pscale.json",
-    "attemptedAt": "2026-12-30T14:23:41.355Z",
+    "attemptedAt": "2026-12-31T14:35:03.320Z",
     "counts": {
-      "30d": 673,
-      "90d": 1373,
-      "365d": 3469
+      "30d": 667,
+      "90d": 1370,
+      "365d": 3480
     },
-    "checkedAt": "2026-12-30T14:23:41.355Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.320Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "achristmascarl-rainfrog": {
     "formula": "rainfrog",
     "repo": "achristmascarl/rainfrog",
     "source": "https://formulae.brew.sh/api/formula/rainfrog.json",
-    "attemptedAt": "2026-12-30T14:23:41.355Z",
+    "attemptedAt": "2026-12-31T14:35:03.320Z",
     "counts": {
-      "30d": 105,
-      "90d": 424,
+      "30d": 100,
+      "90d": 422,
       "365d": 2790
     },
-    "checkedAt": "2026-12-30T14:23:41.355Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.320Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "asamk-signal-cli": {
     "formula": "signal-cli",
     "repo": "AsamK/signal-cli",
     "source": "https://formulae.brew.sh/api/formula/signal-cli.json",
-    "attemptedAt": "2026-12-30T14:23:41.355Z",
+    "attemptedAt": "2026-12-31T14:35:03.320Z",
     "counts": {
-      "30d": 1564,
-      "90d": 3303,
-      "365d": 13493
+      "30d": 1641,
+      "90d": 3384,
+      "365d": 13590
     },
-    "checkedAt": "2026-12-30T14:23:41.355Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.320Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "microsoft-go-sqlcmd": {
     "formula": "sqlcmd",
     "repo": "microsoft/go-sqlcmd",
     "source": "https://formulae.brew.sh/api/formula/sqlcmd.json",
-    "attemptedAt": "2026-12-30T14:23:41.356Z",
+    "attemptedAt": "2026-12-31T14:35:03.321Z",
     "counts": {
-      "30d": 5151,
-      "90d": 13749,
-      "365d": 36367
+      "30d": 5132,
+      "90d": 13838,
+      "365d": 36543
     },
-    "checkedAt": "2026-12-30T14:23:41.356Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.321Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "max-sixty-worktrunk": {
     "formula": "worktrunk",
     "repo": "max-sixty/worktrunk",
     "source": "https://formulae.brew.sh/api/formula/worktrunk.json",
-    "attemptedAt": "2026-12-30T14:23:41.432Z",
+    "attemptedAt": "2026-12-31T14:35:03.404Z",
     "counts": {
-      "30d": 6321,
-      "90d": 13012,
-      "365d": 38547
+      "30d": 6938,
+      "90d": 13687,
+      "365d": 39302
     },
-    "checkedAt": "2026-12-30T14:23:41.432Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.404Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "ldomaradzki-xcsift": {
     "formula": "xcsift",
     "repo": "ldomaradzki/xcsift",
     "source": "https://formulae.brew.sh/api/formula/xcsift.json",
-    "attemptedAt": "2026-12-30T14:23:41.433Z",
+    "attemptedAt": "2026-12-31T14:35:03.404Z",
     "counts": {
-      "30d": 364,
-      "90d": 843,
-      "365d": 1856
+      "30d": 376,
+      "90d": 855,
+      "365d": 1874
     },
-    "checkedAt": "2026-12-30T14:23:41.433Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.404Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "libimobiledevice-libirecovery": {
     "formula": "libirecovery",
     "repo": "libimobiledevice/libirecovery",
     "source": "https://formulae.brew.sh/api/formula/libirecovery.json",
-    "attemptedAt": "2026-12-30T14:23:41.433Z",
+    "attemptedAt": "2026-12-31T14:35:03.404Z",
     "counts": {
-      "30d": 2632,
-      "90d": 5064,
-      "365d": 10421
+      "30d": 2767,
+      "90d": 5200,
+      "365d": 10585
     },
-    "checkedAt": "2026-12-30T14:23:41.433Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.404Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "libimobiledevice-libplist": {
     "formula": "libplist",
     "repo": "libimobiledevice/libplist",
     "source": "https://formulae.brew.sh/api/formula/libplist.json",
-    "attemptedAt": "2026-12-30T14:23:41.433Z",
+    "attemptedAt": "2026-12-31T14:35:03.404Z",
     "counts": {
-      "30d": 2179,
-      "90d": 3861,
-      "365d": 6119
+      "30d": 2302,
+      "90d": 3983,
+      "365d": 6245
     },
-    "checkedAt": "2026-12-30T14:23:41.433Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.404Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "lsd-rs-lsd": {
     "formula": "lsd",
     "repo": "lsd-rs/lsd",
     "source": "https://formulae.brew.sh/api/formula/lsd.json",
-    "attemptedAt": "2026-12-30T14:23:41.539Z",
+    "attemptedAt": "2026-12-31T14:35:03.472Z",
     "counts": {
-      "30d": 1067,
-      "90d": 3223,
-      "365d": 15489
+      "30d": 1107,
+      "90d": 3253,
+      "365d": 15488
     },
-    "checkedAt": "2026-12-30T14:23:41.539Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.472Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "lsof-org-lsof": {
     "formula": "lsof",
     "repo": "lsof-org/lsof",
     "source": "https://formulae.brew.sh/api/formula/lsof.json",
-    "attemptedAt": "2026-12-30T14:23:41.539Z",
+    "attemptedAt": "2026-12-31T14:35:03.472Z",
     "counts": {
-      "30d": 314,
-      "90d": 876,
-      "365d": 7845
+      "30d": 322,
+      "90d": 883,
+      "365d": 7862
     },
-    "checkedAt": "2026-12-30T14:23:41.539Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.472Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "openresty-luajit2": {
     "formula": "luajit-openresty",
     "repo": "openresty/luajit2",
     "source": "https://formulae.brew.sh/api/formula/luajit-openresty.json",
-    "attemptedAt": "2026-12-30T14:23:41.539Z",
+    "attemptedAt": "2026-12-31T14:35:03.472Z",
     "counts": {
-      "30d": 94,
-      "90d": 708,
-      "365d": 3472
+      "30d": 95,
+      "90d": 711,
+      "365d": 3473
     },
-    "checkedAt": "2026-12-30T14:23:41.539Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.472Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "lycheeverse-lychee": {
     "formula": "lychee",
     "repo": "lycheeverse/lychee",
     "source": "https://formulae.brew.sh/api/formula/lychee.json",
-    "attemptedAt": "2026-12-30T14:23:41.539Z",
+    "attemptedAt": "2026-12-31T14:35:03.472Z",
     "counts": {
-      "30d": 1955,
-      "90d": 3844,
-      "365d": 20394
+      "30d": 2110,
+      "90d": 4032,
+      "365d": 20557
     },
-    "checkedAt": "2026-12-30T14:23:41.539Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.472Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "waydabber-m1ddc": {
     "formula": "m1ddc",
     "repo": "waydabber/m1ddc",
     "source": "https://formulae.brew.sh/api/formula/m1ddc.json",
-    "attemptedAt": "2026-12-30T14:23:41.625Z",
+    "attemptedAt": "2026-12-31T14:35:03.547Z",
     "counts": {
-      "30d": 2840,
-      "90d": 5346,
-      "365d": 7331
+      "30d": 2969,
+      "90d": 5511,
+      "365d": 7498
     },
-    "checkedAt": "2026-12-30T14:23:41.625Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.547Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "lra-mackup": {
     "formula": "mackup",
     "repo": "lra/mackup",
     "source": "https://formulae.brew.sh/api/formula/mackup.json",
-    "attemptedAt": "2026-12-30T14:23:41.625Z",
+    "attemptedAt": "2026-12-31T14:35:03.547Z",
     "counts": {
-      "30d": 1619,
-      "90d": 2564,
-      "365d": 7898
+      "30d": 1656,
+      "90d": 2590,
+      "365d": 7931
     },
-    "checkedAt": "2026-12-30T14:23:41.625Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.547Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "soxoj-maigret": {
     "formula": "maigret",
     "repo": "soxoj/maigret",
     "source": "https://formulae.brew.sh/api/formula/maigret.json",
-    "attemptedAt": "2026-12-30T14:23:41.625Z",
+    "attemptedAt": "2026-12-31T14:35:03.547Z",
     "counts": {
-      "30d": 145,
-      "90d": 451,
-      "365d": 2720
+      "30d": 152,
+      "90d": 458,
+      "365d": 2731
     },
-    "checkedAt": "2026-12-30T14:23:41.625Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.547Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "kovetskiy-mark": {
     "formula": "mark",
     "repo": "kovetskiy/mark",
     "source": "https://formulae.brew.sh/api/formula/mark.json",
-    "attemptedAt": "2026-12-30T14:23:41.625Z",
+    "attemptedAt": "2026-12-31T14:35:03.547Z",
     "counts": {
-      "30d": 240,
-      "90d": 848,
-      "365d": 2488
+      "30d": 235,
+      "90d": 841,
+      "365d": 2493
     },
-    "checkedAt": "2026-12-30T14:23:41.625Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.547Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "pyo3-maturin": {
     "formula": "maturin",
     "repo": "PyO3/maturin",
     "source": "https://formulae.brew.sh/api/formula/maturin.json",
-    "attemptedAt": "2026-12-30T14:23:41.725Z",
+    "attemptedAt": "2026-12-31T14:35:03.628Z",
     "counts": {
-      "30d": 701,
-      "90d": 1286,
-      "365d": 3635
+      "30d": 742,
+      "90d": 1332,
+      "365d": 3655
     },
-    "checkedAt": "2026-12-30T14:23:41.725Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.628Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "grafana-mcp-grafana": {
     "formula": "mcp-grafana",
     "repo": "grafana/mcp-grafana",
     "source": "https://formulae.brew.sh/api/formula/mcp-grafana.json",
-    "attemptedAt": "2026-12-30T14:23:41.725Z",
+    "attemptedAt": "2026-12-31T14:35:03.629Z",
     "counts": {
-      "30d": 2869,
-      "90d": 5689,
-      "365d": 9403
+      "30d": 2947,
+      "90d": 5725,
+      "365d": 9530
     },
-    "checkedAt": "2026-12-30T14:23:41.725Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.629Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "googleapis-mcp-toolbox": {
     "formula": "mcp-toolbox",
     "repo": "googleapis/mcp-toolbox",
     "source": "https://formulae.brew.sh/api/formula/mcp-toolbox.json",
-    "attemptedAt": "2026-12-30T14:23:41.725Z",
+    "attemptedAt": "2026-12-31T14:35:03.629Z",
     "counts": {
-      "30d": 1048,
-      "90d": 2295,
-      "365d": 7437
+      "30d": 1076,
+      "90d": 2325,
+      "365d": 7469
     },
-    "checkedAt": "2026-12-30T14:23:41.725Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.629Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "birsax2-mdcat": {
     "formula": "mdcat",
     "repo": "BIRSAx2/mdcat",
     "source": "https://formulae.brew.sh/api/formula/mdcat.json",
-    "attemptedAt": "2026-12-30T14:23:41.725Z",
+    "attemptedAt": "2026-12-31T14:35:03.629Z",
     "counts": {
-      "30d": 1385,
-      "90d": 4439,
-      "365d": 8941
+      "30d": 1404,
+      "90d": 4411,
+      "365d": 8973
     },
-    "checkedAt": "2026-12-30T14:23:41.725Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.629Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "chainguard-dev-melange": {
     "formula": "melange",
     "repo": "chainguard-dev/melange",
     "source": "https://formulae.brew.sh/api/formula/melange.json",
-    "attemptedAt": "2026-12-30T14:23:41.818Z",
+    "attemptedAt": "2026-12-31T14:35:03.706Z",
     "counts": {
-      "30d": 255,
-      "90d": 768,
-      "365d": 3809
+      "30d": 262,
+      "90d": 767,
+      "365d": 3817
     },
-    "checkedAt": "2026-12-30T14:23:41.818Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.706Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "mesonbuild-meson": {
     "formula": "meson",
     "repo": "mesonbuild/meson",
     "source": "https://formulae.brew.sh/api/formula/meson.json",
-    "attemptedAt": "2026-12-30T14:23:41.818Z",
+    "attemptedAt": "2026-12-31T14:35:03.706Z",
     "counts": {
-      "30d": 14392,
-      "90d": 24861,
-      "365d": 67080
+      "30d": 14793,
+      "90d": 25195,
+      "365d": 67559
     },
-    "checkedAt": "2026-12-30T14:23:41.818Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.706Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "kdeldycke-meta-package-manager": {
     "formula": "meta-package-manager",
     "repo": "kdeldycke/meta-package-manager",
     "source": "https://formulae.brew.sh/api/formula/meta-package-manager.json",
-    "attemptedAt": "2026-12-30T14:23:41.818Z",
+    "attemptedAt": "2026-12-31T14:35:03.706Z",
     "counts": {
-      "30d": 244,
-      "90d": 746,
-      "365d": 2751
+      "30d": 257,
+      "90d": 744,
+      "365d": 2766
     },
-    "checkedAt": "2026-12-30T14:23:41.818Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.706Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "micro-editor-micro": {
     "formula": "micro",
     "repo": "micro-editor/micro",
     "source": "https://formulae.brew.sh/api/formula/micro.json",
-    "attemptedAt": "2026-12-30T14:23:41.818Z",
+    "attemptedAt": "2026-12-31T14:35:03.706Z",
     "counts": {
-      "30d": 1188,
-      "90d": 3128,
-      "365d": 16443
+      "30d": 1218,
+      "90d": 3160,
+      "365d": 16459
     },
-    "checkedAt": "2026-12-30T14:23:41.818Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.706Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "mamba-org-mamba": {
     "formula": "micromamba",
     "repo": "mamba-org/mamba",
     "source": "https://formulae.brew.sh/api/formula/micromamba.json",
-    "attemptedAt": "2026-12-30T14:23:41.959Z",
+    "attemptedAt": "2026-12-31T14:35:03.779Z",
     "counts": {
-      "30d": 2552,
-      "90d": 5058,
-      "365d": 13317
+      "30d": 2679,
+      "90d": 5198,
+      "365d": 13436
     },
-    "checkedAt": "2026-12-30T14:23:41.959Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.779Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   },
   "tdewolff-minify": {
     "formula": "minify",
     "repo": "tdewolff/minify",
     "source": "https://formulae.brew.sh/api/formula/minify.json",
-    "attemptedAt": "2026-12-30T14:23:41.959Z",
+    "attemptedAt": "2026-12-31T14:35:03.779Z",
     "counts": {
-      "30d": 299,
-      "90d": 1373,
-      "365d": 4934
+      "30d": 336,
+      "90d": 1418,
+      "365d": 4982
     },
-    "checkedAt": "2026-12-30T14:23:41.959Z",
-    "generatedDate": "2026-12-30",
+    "checkedAt": "2026-12-31T14:35:03.779Z",
+    "generatedDate": "2026-12-31",
     "status": "ok"
   }
 }
